@@ -1,0 +1,69 @@
+{
+  "id": "pfc-rtt-18-weeks",
+  "government": "uk",
+  "title": "92% of patients wait no longer than 18 weeks from referral to treatment",
+  "topic": "health",
+  "geography": "England",
+  "type": "measurable",
+  "source": {
+    "document": "plan-for-change-2024",
+    "location": "p. 29 (PDF p. 31), 'Milestone this Parliament'; overview p. 12; footnote 5, p. 44",
+    "quote": "This Parliament, our health milestone is to end hospital backlogs by delivering our ambitious milestone of meeting the NHS standard that 92% of patients should wait no longer than 18 weeks from referral to start consultant-led treatment of non-urgent health conditions. … Ending hospital backlogs to meet the NHS standard of 92% of patients in England waiting no longer than 18 weeks for elective treatment."
+  },
+  "test": {
+    "metric": "Share of incomplete consultant-led referral-to-treatment (RTT) pathways waiting 18 weeks or less, England",
+    "series": {
+      "publisher": "NHS England",
+      "title": "Consultant-led Referral to Treatment (RTT) waiting times",
+      "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/",
+      "measure": "Percentage of incomplete RTT pathways within 18 weeks (the 92% operational standard)",
+      "unit": "percent",
+      "frequency": "monthly",
+      "geography": "England"
+    },
+    "baseline": {
+      "value": null,
+      "period": "September 2024 (latest month published before 5 December 2024)",
+      "note": "Not confirmed. NHS England's statistics pages returned an empty HTTP 202 response to automated retrieval from this environment on 2026-12-13, so the value could not be read from the publisher. Fill from the September 2024 RTT statistical press notice or full extract on the series page, with its publication date, before locking. The document gives no numeric starting value (Figure 5 is a chart only)."
+    },
+    "target": {
+      "comparator": ">=",
+      "value": 92,
+      "description": "92% or more of incomplete RTT pathways waiting 18 weeks or less, England, by the end of the Parliament"
+    },
+    "deadline": {
+      "date": "2029-07-09",
+      "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022, s. 4 (dissolves 'at the beginning of the day' of the anniversary, so 8 July 2029 is the last full day). Checked against legislation.gov.uk and Hansard (Commons first sat to elect the Speaker on 9 July 2024). The document says 'This Parliament' and gives no earlier date."
+    },
+    "trajectory": "linear",
+    "rationale": "The document cites NHS England RTT waiting times (footnote 5) and Figure 5 plots the 'percentage of patients waiting less than 18 weeks on the elective waiting list', which is the incomplete-pathways measure behind the 92% constitutional standard. No separate government technical note was found on GOV.UK; NHS England planning guidance may set interim or earlier dates (not verified here because the site blocked retrieval). Ambiguities: 'end hospital backlogs' could be read as reducing the total waiting list rather than meeting the 18-week standard, but the document defines the milestone as meeting the standard. The national figure is based on reporting trusts; months with missing trust submissions should be reported as such, not imputed.",
+    "alternatives": [
+      {
+        "metric": "Total RTT waiting list (incomplete pathways), England",
+        "whyNotChosen": "Matches 'hospital backlogs' in everyday language, but the document states the milestone as the 92% standard."
+      },
+      {
+        "metric": "Share of completed (admitted and non-admitted) pathways within 18 weeks",
+        "whyNotChosen": "Figure 5 and the operational standard use the waiting list (incomplete pathways)."
+      },
+      {
+        "metric": "92nd-percentile wait for incomplete pathways",
+        "whyNotChosen": "Equivalent test (92nd percentile at or under 18 weeks) but less familiar; usable as a cross-check."
+      }
+    ],
+    "collector": {
+      "status": "existing",
+      "ref": "scripts/nhs-rtt-parser.mjs (within18WeeksPercent; also feeds/nhs/rtt.js)"
+    }
+  },
+  "related": [],
+  "lock": {
+    "state": "proposed"
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://assets.publishing.service.gov.uk/media/6751af4719e0c816d18d1df3/Plan_for_Change.pdf",
+    "on": "2026-12-13",
+    "notes": "Quote segments separated by ' … ' were each matched verbatim against pdftotext output of the PDF (sha256 f9f12342…b816); page numbers are the printed page numbers (PDF page in brackets)."
+  }
+}

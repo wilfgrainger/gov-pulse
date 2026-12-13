@@ -1,0 +1,70 @@
+{
+  "id": "pfc-clean-power",
+  "government": "uk",
+  "title": "On track to at least 95% low carbon electricity generation by 2030",
+  "topic": "energy",
+  "geography": "UK",
+  "type": "measurable",
+  "source": {
+    "document": "plan-for-change-2024",
+    "location": "pp. 40-41 (PDF pp. 42-43), 'Milestone this Parliament'; overview p. 13 (PDF p. 15); footnote 8, p. 44",
+    "quote": "The Government’s milestone this Parliament is to secure our energy supply with home-grown, clean power. … We will measure this by being on track to achieving at least 95% of low carbon generation by 2030, in line with advice from the National Energy System Operator. … Securing home-grown energy, protecting billpayers and putting us on track to at least 95% clean power by 2030, while accelerating the UK to net zero."
+  },
+  "test": {
+    "metric": "Share of UK electricity generation from low carbon sources (nuclear and renewables: wind, solar, hydro, bioenergy)",
+    "series": {
+      "publisher": "Department for Energy Security and Net Zero",
+      "title": "Energy Trends: UK electricity (section 5), table ET 5.1; annual figures in DUKES chapter 5",
+      "url": "https://www.gov.uk/government/statistics/electricity-section-5-energy-trends",
+      "measure": "Low carbon share of total UK electricity generation",
+      "unit": "percent",
+      "frequency": "quarterly (annual in DUKES)",
+      "geography": "UK"
+    },
+    "baseline": {
+      "value": 60.3,
+      "period": "2023 (calendar year)",
+      "source": "https://assets.publishing.service.gov.uk/media/66a7e14da3c2a28abb50d922/DUKES_2024_Chapters_1-7.pdf",
+      "published": "2024-07-30",
+      "note": "Latest annual official figure before the document (DUKES 2024, chapter 5: 'the share of generation coming from low carbon sources (nuclear plus renewables) rose to 60.3 per cent in 2023'). The document's Figure 8 ends at Q2 2024 (provisional); Energy Trends September 2024 (published 26 September 2024) gives 69.5% for that single quarter, which is seasonal and not comparable with an annual target."
+    },
+    "target": {
+      "comparator": ">=",
+      "value": 95,
+      "description": "At least 95% of UK electricity generation from low carbon sources in 2030, with the share on a straight-line path to it at the end of the Parliament"
+    },
+    "deadline": {
+      "date": "2030-12-31",
+      "basis": "Stated in the milestone: '95% of low carbon generation by 2030', read as the calendar year 2030 (the Clean Power 2030 Action Plan describes the 2030 power system over 'the whole year'). The milestone for this Parliament is to be 'on track', so the linear trajectory checked at 9 July 2029 (end of Parliament) is the Parliament-level test."
+    },
+    "trajectory": "linear",
+    "rationale": "The document cites DESNZ Energy Trends section 5 (footnote 8) and defines low carbon as 'wind, solar, hydro, bioenergy and nuclear'; Figure 8 plots the quarterly share and its annual moving average. The government's Clean Power 2030 Action Plan (13 December 2024) defines the target differently: in a typical weather year, clean sources produce at least 95% of Great Britain's generation and at least as much power as Great Britain consumes; it says the closest official statistic is UK-based and that 'official statistics will be reviewed at a future date'. Ambiguities: UK (document's series) vs GB (Action Plan); outturn vs weather-normalised 'typical weather year'; treatment of gas CHP and energy from waste; and what 'on track' means at the end of the Parliament (we use a straight line from the 2023 baseline to 95% in 2030). If DESNZ publishes an official GB clean power metric, review this test before locking.",
+    "alternatives": [
+      {
+        "metric": "Clean Power 2030 metric 1b: clean sources' share of GB generation (typical weather year)",
+        "whyNotChosen": "The government's later definition, but no regular official series for it was found; switch if DESNZ publishes one."
+      },
+      {
+        "metric": "Clean Power 2030 metric 1a: clean generation as a share of GB consumption",
+        "whyNotChosen": "Second leg of the Action Plan definition, not mentioned in the milestone text."
+      },
+      {
+        "metric": "Four-quarter rolling low carbon share from ET 5.1",
+        "whyNotChosen": "Matches Figure 8's moving average and gives a more current reading; usable for the on-track check between annual figures."
+      }
+    ],
+    "collector": {
+      "status": "missing"
+    }
+  },
+  "related": [],
+  "lock": {
+    "state": "proposed"
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://assets.publishing.service.gov.uk/media/6751af4719e0c816d18d1df3/Plan_for_Change.pdf",
+    "on": "2026-12-13",
+    "notes": "Quote segments separated by ' … ' were each matched verbatim against pdftotext output of the PDF (sha256 f9f12342…b816); page numbers are the printed page numbers (PDF page in brackets)."
+  }
+}

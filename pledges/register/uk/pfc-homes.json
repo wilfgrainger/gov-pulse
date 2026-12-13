@@ -1,0 +1,72 @@
+{
+  "id": "pfc-homes",
+  "government": "uk",
+  "title": "1.5 million homes built in England this Parliament",
+  "topic": "housing",
+  "geography": "England",
+  "type": "measurable",
+  "source": {
+    "document": "plan-for-change-2024",
+    "location": "p. 24 (PDF p. 26), 'Milestone this Parliament'; footnote 4, p. 44; overview p. 12",
+    "quote": "the Government has a hugely ambitious milestone of building 1.5 million safe and decent homes in England this Parliament. … In building 1.5 million homes, we will measure progress through the number of net additional dwellings delivered in England over the course of this Parliament."
+  },
+  "test": {
+    "metric": "Cumulative net additional dwellings in England from 9 July 2024 (MHCLG 'progress towards 1.5 million homes' estimate)",
+    "series": {
+      "publisher": "Ministry of Housing, Communities and Local Government",
+      "title": "Housing supply: net additional dwellings, England (with estimated net additions in this Parliament)",
+      "url": "https://www.gov.uk/government/collections/net-supply-of-housing",
+      "measure": "Net additional dwellings delivered in England since 9 July 2024: annual net additions outturn, with 2024-25 adjusted to exclude homes delivered before 9 July 2024 and periods after the latest outturn estimated from new-build EPC lodgements less a demolitions adjustment",
+      "unit": "dwellings (cumulative)",
+      "frequency": "annual outturn (November) with quarterly EPC-based estimates",
+      "geography": "England"
+    },
+    "baseline": {
+      "value": 0,
+      "period": "9 July 2024 (start of the cumulative count)",
+      "source": "https://www.gov.uk/government/statistics/housing-supply-net-additional-dwellings-england-2025-to-2026/housing-supply-net-additional-dwellings-england-2025-to-2026",
+      "published": "2026-11-26",
+      "note": "Zero is the defined start of a cumulative count (MHCLG counts from 9 July 2024, 'the day the current Parliament first met'), not a missing value. Latest annual outturn before the document: 221,070 net additional dwellings in 2023-24 (Housing supply: net additional dwellings, England: 2023 to 2024, published 28 November 2024, https://www.gov.uk/government/statistics/housing-supply-net-additional-dwellings-england-2023-to-2024). For context only (not part of the baseline): MHCLG estimated 478,500 net additional homes between 9 July 2024 and 22 November 2026 (release of 26 November 2026)."
+    },
+    "target": {
+      "comparator": ">=",
+      "value": 1500000,
+      "description": "At least 1,500,000 net additional dwellings in England delivered between 9 July 2024 and the end of the Parliament"
+    },
+    "deadline": {
+      "date": "2029-07-09",
+      "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022, s. 4 (dissolves 'at the beginning of the day' of the anniversary, so 8 July 2029 is the last full day). Checked against legislation.gov.uk and Hansard (Commons first sat to elect the Speaker on 9 July 2024). The milestone says 'this Parliament'; MHCLG measures 'during the current parliament' from 9 July 2024."
+    },
+    "trajectory": "none",
+    "rationale": "The document names net additional dwellings in England (p. 24; footnote 4 cites the MHCLG net supply of housing collection). MHCLG's own method for tracking this milestone (published in the net additional dwellings releases, e.g. 2025-26 release of 26 November 2026, section 'Estimating net additional dwellings since 1 April 2026') counts from 9 July 2024, removes pre-9-July 2024-25 deliveries using the weekly EPC profile, and estimates periods without outturn from new-build EPC lodgements less a 5-year average demolitions ratio. Those EPC-based figures are labelled official statistics, not accredited; the final judgement should use outturn net additions where available plus MHCLG's adjustment for the part-year at each end. Trajectory 'none' because the document itself expects delivery to back-load ('we expect the number of new homes to start rising significantly in the third year of the Parliament', p. 25). Ambiguities: net additional dwellings count conversions and changes of use, not only new builds ('building'); 'safe and decent' is not measured; financial-year outturn does not align with the Parliament, so the last months are an estimate until the 2029-30 outturn (around November 2030).",
+    "alternatives": [
+      {
+        "metric": "Net additional dwellings for the five financial years 2024-25 to 2028-29",
+        "whyNotChosen": "Simple outturn sum but starts three months before the Parliament and stops three months before its end; MHCLG's own tracking uses 9 July 2024."
+      },
+      {
+        "metric": "Indicators of new supply: permanent dwellings completed (new builds only)",
+        "whyNotChosen": "Undercounts conversions and changes of use, and the document names net additional dwellings."
+      },
+      {
+        "metric": "New-build EPC lodgements only",
+        "whyNotChosen": "A proxy for gross additions; MHCLG uses it only to estimate periods without outturn."
+      }
+    ],
+    "collector": {
+      "status": "missing"
+    }
+  },
+  "related": [
+    "pfc-infrastructure-decisions"
+  ],
+  "lock": {
+    "state": "proposed"
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://assets.publishing.service.gov.uk/media/6751af4719e0c816d18d1df3/Plan_for_Change.pdf",
+    "on": "2026-12-13",
+    "notes": "Quote segments separated by ' … ' were each matched verbatim against pdftotext output of the PDF (sha256 f9f12342…b816); page numbers are the printed page numbers (PDF page in brackets)."
+  }
+}

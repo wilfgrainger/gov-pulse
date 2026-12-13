@@ -53,7 +53,9 @@
       "status": "missing"
     }
   },
-  "related": [],
+  "related": [
+    "pfc-neighbourhood-police"
+  ],
   "lock": {
     "state": "proposed"
   },

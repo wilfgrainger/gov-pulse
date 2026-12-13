@@ -1,0 +1,66 @@
+{
+  "id": "pfc-infrastructure-decisions",
+  "government": "uk",
+  "title": "Fast-track planning decisions on 150 major infrastructure projects this Parliament",
+  "topic": "infrastructure",
+  "geography": "England and Wales",
+  "type": "measurable",
+  "source": {
+    "document": "plan-for-change-2024",
+    "location": "p. 24 (PDF p. 26), 'Milestone this Parliament'; overview p. 12 (PDF p. 14); footnote 3, p. 44",
+    "quote": "We will do this while delivering the infrastructure the country needs: not simply through investment, but by reforming planning rules and fast-tracking 150 planning decisions on major infrastructure by the end of this Parliament – more than double the number decided in the previous Parliament. … Building 1.5 million homes in England and fast-tracking planning decisions on at least 150 major economic infrastructure projects – more than were decided in the last 14 years combined."
+  },
+  "test": {
+    "metric": "Development consent decisions (granted or refused) on Nationally Significant Infrastructure Projects under the Planning Act 2008, issued from 9 July 2024",
+    "series": {
+      "publisher": "Planning Inspectorate",
+      "title": "National Infrastructure Planning: project register and decisions",
+      "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk",
+      "measure": "Count of Secretary of State decisions on development consent order applications, by decision date",
+      "unit": "decisions (cumulative)",
+      "frequency": "continuous (case register)",
+      "geography": "England and Wales"
+    },
+    "baseline": {
+      "value": null,
+      "period": "9 July 2024 to 5 December 2024",
+      "note": "Not confirmed. The document cites the Planning Inspectorate site (footnote 3) but publishes no count, and no official count of decisions made between 9 July and 5 December 2024 was found. Deriving one from the case register would be our own tally, not a published statistic. The document's comparators (decisions in the previous Parliament; decisions in the last 14 years) are also unquantified."
+    },
+    "target": {
+      "comparator": ">=",
+      "value": 150,
+      "description": "At least 150 planning decisions on major (nationally significant) infrastructure projects between 9 July 2024 and the end of the Parliament"
+    },
+    "deadline": {
+      "date": "2029-07-09",
+      "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022, s. 4 (dissolves 'at the beginning of the day' of the anniversary, so 8 July 2029 is the last full day). Checked against legislation.gov.uk and Hansard (Commons first sat to elect the Speaker on 9 July 2024). The document says 'by the end of this Parliament'."
+    },
+    "trajectory": "linear",
+    "rationale": "Footnote 3 points to the Planning Inspectorate's National Infrastructure consenting service, so the document's '150 planning decisions on major infrastructure' is read as Planning Act 2008 development consent decisions. No government technical note defining the count was found. Part of the 'Rebuilding Britain' milestone with 1.5 million homes; recorded separately because it has its own number and source. Ambiguities, to settle before locking: whether refusals count ('decisions' suggests yes); whether decisions on Welsh projects and non-material changes count; whether the count starts on 9 July 2024 or 5 December 2024; and the document's own inconsistency between 'more than double the number decided in the previous Parliament' (p. 24) and 'more than were decided in the last 14 years combined' (p. 12).",
+    "alternatives": [
+      {
+        "metric": "Development consent orders granted only",
+        "whyNotChosen": "The document says 'planning decisions', which includes refusals."
+      },
+      {
+        "metric": "Government-published progress count (press releases or ministerial statements)",
+        "whyNotChosen": "Use if the government publishes an official tally with a stated definition; none was found for this record."
+      }
+    ],
+    "collector": {
+      "status": "missing"
+    }
+  },
+  "related": [
+    "pfc-homes"
+  ],
+  "lock": {
+    "state": "proposed"
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://assets.publishing.service.gov.uk/media/6751af4719e0c816d18d1df3/Plan_for_Change.pdf",
+    "on": "2026-12-13",
+    "notes": "Quote segments separated by ' … ' were each matched verbatim against pdftotext output of the PDF (sha256 f9f12342…b816); page numbers are the printed page numbers (PDF page in brackets)."
+  }
+}

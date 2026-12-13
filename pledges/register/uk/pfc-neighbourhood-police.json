@@ -1,0 +1,72 @@
+{
+  "id": "pfc-neighbourhood-police",
+  "government": "uk",
+  "title": "13,000 additional police officers, PCSOs and special constables in neighbourhood roles",
+  "topic": "policing",
+  "geography": "England and Wales",
+  "type": "measurable",
+  "source": {
+    "document": "plan-for-change-2024",
+    "location": "p. 33 (PDF p. 35), 'Milestone this Parliament'; overview p. 13 (PDF p. 15); footnote 6, p. 44",
+    "quote": "Our milestone over this Parliament is to put police back on the beat in communities, placing 13,000 additional police officers, PCSOs and special constables into neighbourhood policing roles. … We will know we have delivered this when we have 13,000 additional police officers, PCSOs and special constables in dedicated neighbourhood policing roles – demonstrably spending time on visible patrol and not taken off the beat to plug shortages elsewhere. … and 13,000 additional officers, PCSOs and special constables in neighbourhood roles in England and Wales."
+  },
+  "test": {
+    "metric": "Full-time equivalent police officers and PCSOs in neighbourhood policing roles (CIPFA POA function 1a, including those in training destined for those roles), England and Wales",
+    "series": {
+      "publisher": "Home Office",
+      "title": "Police workforce, England and Wales: neighbourhood policing data tables (Neighbourhood Policing Programme)",
+      "url": "https://www.gov.uk/government/collections/police-workforce-england-and-wales",
+      "measure": "FTE police officers and PCSOs in neighbourhood policing roles including trainees destined for them; growth against the 31 March 2025 programme baseline",
+      "unit": "FTE",
+      "frequency": "six-monthly (positions at 31 March and 30 September)",
+      "geography": "England and Wales"
+    },
+    "baseline": {
+      "value": 17175,
+      "period": "31 March 2025",
+      "source": "https://www.gov.uk/government/statistics/police-workforce-england-and-wales-31-march-2026/police-workforce-england-and-wales-31-march-2026",
+      "published": "2026-07-22",
+      "note": "This is the Home Office's official programme baseline, published after the document because the measure did not exist in December 2024: footnote 6 says a new measure 'will be published alongside police workforce statistics at a future date'. The statistics state 17,175 FTE officers and PCSOs in neighbourhood roles at 31 March 2025, 'when funding for the programme began'. The last pre-document figure (Police workforce, 31 March 2024, published 24 July 2024) is not used: the Home Office found it inaccurate and published provisional revisions on 19 March 2025. For context only: 20,989 FTE at 31 March 2026 (+3,814)."
+    },
+    "target": {
+      "comparator": ">=",
+      "value": 30175,
+      "description": "At least 30,175 FTE (17,175 baseline + 13,000) police officers and PCSOs in neighbourhood roles by the end of the Parliament"
+    },
+    "deadline": {
+      "date": "2029-07-09",
+      "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022, s. 4 (dissolves 'at the beginning of the day' of the anniversary, so 8 July 2029 is the last full day). Checked against legislation.gov.uk and Hansard (Commons first sat to elect the Speaker on 9 July 2024). The milestone says 'over this Parliament'; the Home Office statistics refer to 13,000 'by the end of this Parliament'."
+    },
+    "trajectory": "linear",
+    "rationale": "The Home Office built the measure the document promised (footnote 6) and reports it as official statistics in the March and September police workforce releases: growth of police officers and PCSOs in CIPFA function 1a plus officers in training destined for neighbourhood roles, against 31 March 2025. Interim management-information releases (e.g. 'Neighbourhood Policing Programme, as at 28 February 2026') are less certain and are not used for judgement. Ambiguities, to settle before locking: (1) special constables are named in the pledge but excluded from the Home Office measure (they have no function code and are counted by headcount); (2) the baseline date is 31 March 2025, not the start of the Parliament or the document date; (3) trainees not yet deployable are counted; (4) 'demonstrably spending time on visible patrol and not taken off the beat' is not measured by any published series; (5) FTE, not headcount.",
+    "alternatives": [
+      {
+        "metric": "Headcount of officers, PCSOs and special constables in neighbourhood roles",
+        "whyNotChosen": "Matches the pledge wording but no official series includes special constables by function."
+      },
+      {
+        "metric": "CIPFA 1a neighbourhood policing FTE from the annual workforce census only (excluding trainees)",
+        "whyNotChosen": "Stricter and annual only; the government's own progress measure includes trainees."
+      },
+      {
+        "metric": "Growth from 9 July 2024 or 31 March 2024",
+        "whyNotChosen": "No reliable official figure at those dates (the March 2024 data were revised as inaccurate)."
+      }
+    ],
+    "collector": {
+      "status": "missing"
+    }
+  },
+  "related": [
+    "lab24-neighbourhood-police-13000"
+  ],
+  "lock": {
+    "state": "proposed"
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://assets.publishing.service.gov.uk/media/6751af4719e0c816d18d1df3/Plan_for_Change.pdf",
+    "on": "2026-12-13",
+    "notes": "Quote segments separated by ' … ' were each matched verbatim against pdftotext output of the PDF (sha256 f9f12342…b816); page numbers are the printed page numbers (PDF page in brackets)."
+  }
+}

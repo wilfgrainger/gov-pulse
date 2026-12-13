@@ -1,0 +1,71 @@
+{
+  "id": "pfc-rhdi-per-head",
+  "government": "uk",
+  "title": "Higher real household disposable income per person by the end of the Parliament",
+  "topic": "economy",
+  "geography": "UK",
+  "type": "measurable",
+  "source": {
+    "document": "plan-for-change-2024",
+    "location": "p. 21 (PDF p. 23), 'Milestone this Parliament'; statistical source footnote 1, p. 44",
+    "quote": "Through the growth mission, the Government will deliver a milestone of higher living standards in every part of the United Kingdom by the end of the Parliament. We will measure headline progress against this milestone through higher Real Household Disposable Income (RHDI) per person and Gross Domestic Product (GDP) per capita by the end of the Parliament."
+  },
+  "test": {
+    "metric": "Real household disposable income per head, chained volume measure, seasonally adjusted (ONS CDID CRXX)",
+    "series": {
+      "publisher": "Office for National Statistics",
+      "title": "Households: Real disposable income per head: CVM £: SA (CRXX), Quarterly National Accounts (UKEA)",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/crxx/ukea",
+      "measure": "Real household disposable income per head, chained volume measure, seasonally adjusted",
+      "unit": "GBP per head per quarter (chained volume measure)",
+      "frequency": "quarterly",
+      "geography": "UK"
+    },
+    "baseline": {
+      "value": 5954,
+      "period": "2024 Q2",
+      "source": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/crxx/ukea/previous/v33",
+      "published": "2024-09-30",
+      "note": "Vintage current on 5 December 2024: CRXX version released 30 September 2024 (Quarterly National Accounts, Apr-Jun 2024; next release 23 December 2024). 2024 Q2 is the last full quarter before the Parliament first met. Same vintage: annual 2023 = 23,214. National accounts are revised and re-referenced (the June 2024 vintage gave 2024 Q1 = 5,243 against 5,895 in this vintage), so the test compares both quarters within the latest vintage at the time of judging; this stored value is the as-published reference only."
+    },
+    "target": {
+      "comparator": "increase",
+      "description": "RHDI per head in 2029 Q2 higher than in 2024 Q2, both read from the same (latest) ONS vintage"
+    },
+    "deadline": {
+      "date": "2029-07-09",
+      "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022, s. 4 (dissolves 'at the beginning of the day' of the anniversary, so 8 July 2029 is the last full day). Checked against legislation.gov.uk and Hansard (Commons first sat to elect the Speaker on 9 July 2024). The document says 'by the end of the Parliament'."
+    },
+    "trajectory": "none",
+    "rationale": "The document names this series exactly: footnote 1 (p. 44) cites https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/crxx/ukea for RHDI per head. No separate government technical note defining the comparison was found on GOV.UK (Content and Search API, December 2026). The target is directional, so only the end-point is judged. Ambiguities: the document names no comparison point; 'higher … by the end of the Parliament' is read as the last full quarter before the Parliament ends (2029 Q2) against the last full quarter before it first met (2024 Q2). Figure 3 (p. 21) uses annual data to 2023, so an annual comparison (2023 or 2024 calendar year against 2028) is a defensible alternative. 'In every part of the United Kingdom' is tracked through regional GDP per head (p. 21, footnote 2) but no regional test is defined; this record tests the national headline only.",
+    "alternatives": [
+      {
+        "metric": "Annual RHDI per head (CRXX annual), 2023 vs 2028",
+        "whyNotChosen": "Matches Figure 3's annual framing but 2028 is not the end of the Parliament and leaves the final half-year untested; kept as a sensitivity check."
+      },
+      {
+        "metric": "Four-quarter average to 2029 Q2 against four quarters to 2024 Q2",
+        "whyNotChosen": "Smoother, but not named in the document; reported as context if quarterly noise decides the outcome."
+      },
+      {
+        "metric": "Regional gross disposable household income per head (ITL1)",
+        "whyNotChosen": "Would test 'every part of the United Kingdom' but the document tracks only regional GDP per head and sets no regional threshold; annual regional data also lag by about two years."
+      }
+    ],
+    "collector": {
+      "status": "missing"
+    }
+  },
+  "related": [
+    "pfc-gdp-per-head"
+  ],
+  "lock": {
+    "state": "proposed"
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://assets.publishing.service.gov.uk/media/6751af4719e0c816d18d1df3/Plan_for_Change.pdf",
+    "on": "2026-12-13",
+    "notes": "Quote segments separated by ' … ' were each matched verbatim against pdftotext output of the PDF (sha256 f9f12342…b816); page numbers are the printed page numbers (PDF page in brackets)."
+  }
+}
