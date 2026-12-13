@@ -1,0 +1,32 @@
+{
+  "pledge": "lab24-no-rise-income-tax-ni-vat",
+  "retrieved": "2026-12-13",
+  "baselineDate": "2024-07-04",
+  "points": [
+    {
+      "period": "2024-25 (from 4 July 2024)",
+      "date": "2024-07-04",
+      "value": 0,
+      "published": "2024-02-06",
+      "source": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2024-to-2025",
+      "note": "Baseline year: Income Tax 20/40/45%, Class 1 employee 8%, employer 13.8%, Class 4 6%, VAT 20%."
+    },
+    {
+      "period": "2025-26",
+      "date": "2025-04-06",
+      "value": 1,
+      "published": "2025-01-31",
+      "source": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2025-to-2026",
+      "note": "Class 1 employer (secondary) rate 15% from 6 April 2025 (13.8% on 4 July 2024; announced at Autumn Budget 2024, National Insurance Contributions (Secondary Class 1 Contributions) Act 2025). Unchanged: Income Tax basic 20%, higher 40%, additional 45% (England and Northern Ireland, and Wales, same page); Class 1 employee 8%; Class 4 main rate 6% (https://www.gov.uk/government/publications/rates-and-allowances-national-insurance-contributions/rates-and-allowances-national-insurance-contributions); VAT standard rate 20% (https://www.gov.uk/vat-rates)."
+    },
+    {
+      "period": "2026-27",
+      "date": "2026-04-06",
+      "value": 1,
+      "published": "2026-01-30",
+      "source": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+      "note": "Class 1 employer rate still 15%; all other named rates unchanged (same sources; HMRC NIC rates page updated 6 April 2026 shows Class 4 main rate 6% for 2026-27). Rates for the whole tax year are set in law, so the point is dated to the end of the tax year in progress."
+    }
+  ],
+  "notes": "One point per tax year, value = number of the seven named rates above their 4 July 2024 level for that year (count of official statutory rates, read from HMRC rates pages). No in-year change found to any named rate. Announced but not yet in force, and outside the seven named rates as the test defines them: Budget 2025 raised the income tax rates on savings and property income by 2 points from 6 April 2027, and Budget 2026 (28 October 2026, https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html) adds a further 2 points from that date (savings basic, higher and additional rates of 24%, 44% and 49%, England, Wales and Northern Ireland); already in force: the dividend ordinary and upper rates rose by 2 points from 6 April 2026 to 10.75% and 35.75% (additional 39.35% unchanged; https://www.gov.uk/tax-on-dividends), also outside the named rates. Budget 2026 states 'no increase to the headline rates of income tax, National Insurance contributions or VAT'. Whether the separate savings and property rates count as 'the basic, higher, or additional rates of Income Tax' is an editorial question to settle before 6 April 2027 (the test currently names only the main 20/40/45% rates). The employee-only alternative reading gives 0 in every year. Each point is dated from the day those rates took effect (the first point is the position on 4 July 2024), so no point carries a future date."
+}

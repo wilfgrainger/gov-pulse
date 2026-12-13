@@ -41,8 +41,8 @@
       "date": "2029-07-09",
       "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022"
     },
-    "trajectory": "none",
-    "rationale": "Rates in force are a published legal fact, so this is measurable rather than an action. The pledge names 'National Insurance' without qualification, so employer and self-employed main rates are included as written; the narrower 'working people' (employee-only) reading is recorded as an alternative and the page should show the components separately. Thresholds are excluded: the pledge is about rates, so threshold freezes are context, not a breach. Scottish Income Tax rates on non-savings income are set by the Scottish Parliament and are outside the UK government's pledge.",
+    "trajectory": "each-period",
+    "rationale": "Rates in force are a published legal fact, so this is measurable rather than an action. The pledge names 'National Insurance' without qualification, so employer and self-employed main rates are included as written; the narrower 'working people' (employee-only) reading is recorded as an alternative and the page should show the components separately. Thresholds are excluded: the pledge is about rates, so threshold freezes are context, not a breach. Scottish Income Tax rates on non-savings income are set by the Scottish Parliament and are outside the UK government's pledge. Trajectory 'each-period': the pledge is a lock on rates for the whole Parliament, so every tax year (and any in-year change) must meet the target, not only the position at dissolution.",
     "alternatives": [
       {
         "metric": "Employee-side rates only (Income Tax, VAT, Class 1 primary, Class 4)",

@@ -41,8 +41,8 @@
       "date": "2029-07-09",
       "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022"
     },
-    "trajectory": "none",
-    "rationale": "A cap on a statutory rate: the test is whether the rate in force ever exceeds 25%. The second clause ('act if tax changes in other countries pose a risk') is conditional and not separately testable. The 'lowest in the G7' remark is a description, not a commitment, and is not tested.",
+    "trajectory": "each-period",
+    "rationale": "A cap on a statutory rate: the test is whether the rate in force ever exceeds 25%. The second clause ('act if tax changes in other countries pose a risk') is conditional and not separately testable. The 'lowest in the G7' remark is a description, not a commitment, and is not tested. Trajectory 'each-period': a cap 'for the entire parliament' is broken by any year above 25%, so every financial year must meet the target, not only the last.",
     "alternatives": [
       {
         "metric": "Small profits rate (19%) or ring-fence/Energy Profits Levy rates",

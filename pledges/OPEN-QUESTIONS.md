@@ -28,7 +28,13 @@ editor settles them, records the reason in the pledge file and then locks it.
 7. **Infrastructure decisions.** The milestone paper gives two different
    comparisons (p. 12 against p. 24) and does not say whether refusals or
    Welsh projects count.
-8. **Living standards.** The paper names no comparison point; the proposed
+8. **Savings and property income tax.** These rates rise from 6 April 2027
+   (Budget 2026). Do they count as "basic, higher or additional rates of
+   Income Tax" for `lab24-no-rise-income-tax-ni-vat`? Dividend rates, which
+   rose in April 2026, sit outside the seven rates the test names.
+9. **Debt rule moved.** From November 2025 the rule targets 2029-30, no longer
+   the fifth forecast year. The observations give both readings; choose one.
+10. **Living standards.** The paper names no comparison point; the proposed
    test is 2024 Q2 to 2029 Q2 within one vintage, which ONS revises heavily.
 
 ## Values still to confirm by hand
@@ -37,8 +43,6 @@ editor settles them, records the reason in the pledge file and then locks it.
   downloads.
 - Dental and mental health workforce baselines: NHS England Digital blocks
   scripted downloads.
-- OBR debt baseline (`lab24-debt-falling-fifth-year`): read from a summary,
-  not the tables.
 
 ## Coverage gaps
 

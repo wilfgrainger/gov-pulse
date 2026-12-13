@@ -1,0 +1,95 @@
+{
+  "pledge": "lab24-reduce-net-migration",
+  "retrieved": "2026-12-13",
+  "baselineDate": "2023-12-31",
+  "points": [
+    {
+      "period": "YE Dec 2023",
+      "date": "2023-12-31",
+      "value": 848000,
+      "published": "2026-11-26",
+      "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "firstValue": 685000
+    },
+    {
+      "period": "YE Mar 2024",
+      "date": "2024-03-31",
+      "value": 734000,
+      "published": "2026-11-26",
+      "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "firstValue": 824000
+    },
+    {
+      "period": "YE Jun 2024",
+      "date": "2024-06-30",
+      "value": 649000,
+      "published": "2026-11-26",
+      "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "firstValue": 728000
+    },
+    {
+      "period": "YE Sep 2024",
+      "date": "2024-09-30",
+      "value": 497000,
+      "published": "2026-11-26",
+      "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "firstValue": 601000
+    },
+    {
+      "period": "YE Dec 2024",
+      "date": "2024-12-31",
+      "value": 331000,
+      "published": "2026-11-26",
+      "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "firstValue": 431000
+    },
+    {
+      "period": "YE Mar 2025",
+      "date": "2025-03-31",
+      "value": 247000,
+      "published": "2026-11-26",
+      "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "firstValue": 256000
+    },
+    {
+      "period": "YE Jun 2025",
+      "date": "2025-06-30",
+      "value": 204000,
+      "published": "2026-11-26",
+      "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx"
+    },
+    {
+      "period": "YE Sep 2025",
+      "date": "2025-09-30",
+      "value": 204000,
+      "published": "2026-11-26",
+      "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "firstValue": 202000
+    },
+    {
+      "period": "YE Dec 2025",
+      "date": "2025-12-31",
+      "value": 167000,
+      "published": "2026-11-26",
+      "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "firstValue": 171000
+    },
+    {
+      "period": "YE Mar 2026",
+      "date": "2026-03-31",
+      "value": 112000,
+      "published": "2026-11-26",
+      "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "note": "Provisional, first estimate."
+    },
+    {
+      "period": "YE Jun 2026",
+      "date": "2026-06-30",
+      "value": 77000,
+      "published": "2026-11-26",
+      "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "note": "Provisional, first estimate."
+    }
+  ],
+  "notes": "ONS 'Long-term international migration, provisional: year ending June 2026' (released 26 November 2026; next 27 May 2027), dataset Table 1, 'Net migration', All nationalities, UK, rolling 12-month periods ending each quarter (the release's natural periodicity; ONS publishes twice a year, each time revising earlier periods). All values are from that latest release; YE September 2025 to YE June 2026 are provisional. firstValue is the value in the first release containing the period (May 2024, November 2024, May 2025, November 2025 or May 2026 spreadsheets on the same dataset page), omitted where unchanged or not yet revised. The baseline period YE December 2023 was first published as 685,000 and now stands at 848,000; the test compares periods within the same release. The latest bulletin gives a 90% revision interval of 31,000 to 128,000 for YE June 2026."
+}
