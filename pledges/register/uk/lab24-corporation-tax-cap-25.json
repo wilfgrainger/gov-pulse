@@ -1,0 +1,62 @@
+{
+  "government": "uk",
+  "related": [],
+  "lock": {
+    "state": "proposed"
+  },
+  "id": "lab24-corporation-tax-cap-25",
+  "title": "Corporation tax capped at 25% for the entire parliament",
+  "topic": "tax",
+  "geography": "UK",
+  "type": "measurable",
+  "source": {
+    "document": "labour-manifesto-2024",
+    "location": "p. 31",
+    "quote": "Labour will cap corporation tax at the current level of 25 per cent, the lowest in the G7, for the entire parliament, and we will act if tax changes in other countries pose a risk to UK competitiveness."
+  },
+  "test": {
+    "metric": "Corporation Tax main rate (non-ring-fence profits over £250,000) in force",
+    "series": {
+      "publisher": "HM Revenue and Customs",
+      "title": "Corporation Tax rates and allowances",
+      "url": "https://www.gov.uk/government/publications/rates-and-allowances-corporation-tax/rates-and-allowances-corporation-tax",
+      "measure": "Main rate for the financial year starting 1 April",
+      "unit": "percent",
+      "frequency": "annual (financial year)",
+      "geography": "UK"
+    },
+    "baseline": {
+      "value": 25,
+      "period": "Financial year 2024 (from 1 April 2024)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-corporation-tax/rates-and-allowances-corporation-tax",
+      "published": "2024-04-04",
+      "note": "HMRC change history: 'The Corporation Tax Rate tables has been updated for 2024' (4 April 2024). Main rate 25% since 1 April 2023."
+    },
+    "target": {
+      "comparator": "<=",
+      "value": 25,
+      "description": "Main rate no higher than 25% in every financial year of the parliament"
+    },
+    "deadline": {
+      "date": "2029-07-09",
+      "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022"
+    },
+    "trajectory": "none",
+    "rationale": "A cap on a statutory rate: the test is whether the rate in force ever exceeds 25%. The second clause ('act if tax changes in other countries pose a risk') is conditional and not separately testable. The 'lowest in the G7' remark is a description, not a commitment, and is not tested.",
+    "alternatives": [
+      {
+        "metric": "Small profits rate (19%) or ring-fence/Energy Profits Levy rates",
+        "whyNotChosen": "The pledge names 'the current level of 25 per cent', which is the main rate; the Energy Profits Levy is a separate manifesto pledge to raise."
+      }
+    ],
+    "collector": {
+      "status": "missing"
+    }
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://www.government-transformation.com/hubfs/Labour%20Party%20Manifeto.pdf",
+    "on": "2026-12-13",
+    "notes": "Matched verbatim (whitespace-normalised) against pdftotext output of PDF page 31 of the 136-page copy downloaded from the 'against' URL; its text is word-for-word identical to the 13 June 2024 PDF recorded in documents/labour-manifesto-2024.json. labour.org.uk (bot challenge) and the Wayback copy (connection reset) could not be fetched from this environment."
+  }
+}

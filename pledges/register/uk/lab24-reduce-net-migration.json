@@ -1,0 +1,67 @@
+{
+  "government": "uk",
+  "related": [],
+  "lock": {
+    "state": "proposed"
+  },
+  "id": "lab24-reduce-net-migration",
+  "title": "Reduce net migration",
+  "topic": "migration",
+  "geography": "UK",
+  "type": "measurable",
+  "source": {
+    "document": "labour-manifesto-2024",
+    "location": "p. 41",
+    "quote": "So, Labour will reduce net migration."
+  },
+  "test": {
+    "metric": "Long-term net international migration to the UK, 12-month periods",
+    "series": {
+      "publisher": "Office for National Statistics",
+      "title": "Long-term international migration, provisional",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/latest",
+      "measure": "Long-term net migration (immigration minus emigration)",
+      "unit": "people",
+      "frequency": "twice yearly",
+      "geography": "UK"
+    },
+    "baseline": {
+      "value": 685000,
+      "period": "Year ending December 2023",
+      "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2023",
+      "published": "2024-05-23",
+      "note": "Provisional estimate as first published. ONS revises these estimates substantially; the verdict compares the latest 12-month period with the year ending December 2023 as estimated in the same ONS release, so that revisions do not create a false fall or rise. The first-published baseline is kept for the record."
+    },
+    "target": {
+      "comparator": "decrease",
+      "description": "Net migration in the latest 12-month period published before the end of the parliament is lower than in the year ending December 2023 (same release)"
+    },
+    "deadline": {
+      "date": "2029-07-09",
+      "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022"
+    },
+    "trajectory": "none",
+    "rationale": "ONS long-term international migration is the official measure of net migration. The pledge sets direction only, with no level or date, so the end of the parliament is assumed and only a decrease is required.",
+    "alternatives": [
+      {
+        "metric": "Home Office visa grants (entry clearance)",
+        "whyNotChosen": "Administrative flow of permissions, not people arriving and leaving; context only."
+      },
+      {
+        "metric": "Net migration in the year ending June 2024 (closest period to the election)",
+        "whyNotChosen": "Not published until November 2024, after the election; the baseline must predate 4 July 2024. Shown as context."
+      }
+    ],
+    "collector": {
+      "status": "existing",
+      "ref": "feeds/migration/feed.js",
+      "note": "Measure id netMigration in contracts/measure-definitions.json."
+    }
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://www.government-transformation.com/hubfs/Labour%20Party%20Manifeto.pdf",
+    "on": "2026-12-13",
+    "notes": "Matched verbatim (whitespace-normalised) against pdftotext output of PDF page 41 of the 136-page copy downloaded from the 'against' URL; its text is word-for-word identical to the 13 June 2024 PDF recorded in documents/labour-manifesto-2024.json. labour.org.uk (bot challenge) and the Wayback copy (connection reset) could not be fetched from this environment."
+  }
+}

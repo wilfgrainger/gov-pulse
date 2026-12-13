@@ -1,0 +1,30 @@
+{
+  "government": "uk",
+  "related": [
+    "pfc-gdp-per-head",
+    "pfc-rhdi-per-head"
+  ],
+  "lock": {
+    "state": "proposed"
+  },
+  "id": "lab24-highest-sustained-growth-g7",
+  "title": "The highest sustained growth in the G7",
+  "topic": "economy",
+  "geography": "UK",
+  "type": "vague",
+  "source": {
+    "document": "labour-manifesto-2024",
+    "location": "p. 13, mission 1 of 'Labour's five missions to rebuild Britain'",
+    "quote": "Kickstart economic growth to secure the highest sustained growth in the G7 – with good jobs and productivity growth in every part of the country making everyone, not just a few, better off."
+  },
+  "test": {
+    "whyUntestable": "The comparison group is clear (G7) but the test is not: the pledge does not say which growth measure (total GDP, GDP per head, real household income), over what period growth must be 'sustained', or by when. Different, equally reasonable choices give opposite verdicts (the UK can rank first on one measure and quarter and last on another). The qualifiers ('good jobs and productivity growth in every part of the country', 'everyone ... better off') add further undefined terms.",
+    "couldBecomeTestable": "If the government publishes a defined measure and period (for example, average annual real GDP per head growth over the parliament compared with the other G7 members using OECD data), record that definition as a related measurable test with its own source."
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://www.government-transformation.com/hubfs/Labour%20Party%20Manifeto.pdf",
+    "on": "2026-12-13",
+    "notes": "Matched verbatim (whitespace-normalised) against pdftotext output of PDF page 13 of the 136-page copy downloaded from the 'against' URL; its text is word-for-word identical to the 13 June 2024 PDF recorded in documents/labour-manifesto-2024.json. labour.org.uk (bot challenge) and the Wayback copy (connection reset) could not be fetched from this environment."
+  }
+}

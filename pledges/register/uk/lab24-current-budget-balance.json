@@ -1,0 +1,68 @@
+{
+  "government": "uk",
+  "related": [],
+  "lock": {
+    "state": "proposed"
+  },
+  "id": "lab24-current-budget-balance",
+  "title": "The current budget moves into balance",
+  "topic": "public finances",
+  "geography": "UK",
+  "type": "measurable",
+  "source": {
+    "document": "labour-manifesto-2024",
+    "location": "p. 19, first bullet under 'Our fiscal rules are that:'",
+    "quote": "The current budget moves into balance, so that day-to-day costs are met by revenues"
+  },
+  "test": {
+    "metric": "Public sector current budget balance excluding public sector banks, financial year outturn (surplus positive; the negative of ONS series J5II)",
+    "series": {
+      "publisher": "Office for National Statistics",
+      "title": "Public sector finances, UK",
+      "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/latest",
+      "measure": "Public sector current budget deficit excluding public sector banks (J5II), sign reversed",
+      "unit": "£ billion",
+      "frequency": "monthly release; judged on financial-year totals",
+      "geography": "UK"
+    },
+    "baseline": {
+      "value": -51.3,
+      "period": "Financial year ending March 2024",
+      "source": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/may2024",
+      "published": "2024-06-21",
+      "note": "Third provisional estimate: 'the public sector current budget deficit was £51.3 billion' in FYE March 2024. Later ONS releases revise this; the tracker shows revisions separately rather than overwriting the baseline."
+    },
+    "target": {
+      "comparator": ">=",
+      "value": 0,
+      "description": "Current budget in balance or surplus (outturn) in the latest complete financial year reported by ONS before the end of the parliament (expected: FYE March 2029)"
+    },
+    "deadline": {
+      "date": "2029-07-09",
+      "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022"
+    },
+    "trajectory": "none",
+    "rationale": "Judged on ONS OUTTURN, not OBR forecasts: the manifesto says the current budget 'moves into balance', which is an outcome. It gives no year, so the end of the parliament is assumed. No glide path is pledged and the deficit moves with the cycle, so only the final position is judged; intermediate years are shown for context.",
+    "alternatives": [
+      {
+        "metric": "OBR Economic and Fiscal Outlook judgement on whether the current budget is forecast to balance in the target year set by the Charter for Budget Responsibility",
+        "whyNotChosen": "A forecast of compliance is not the outcome the manifesto describes, and the target year was set after the election in the Charter, not in the pledge. Shown as context at each fiscal event."
+      },
+      {
+        "metric": "Current budget balance as a percentage of GDP",
+        "whyNotChosen": "Balance is a sign test (at or above zero), so the £ and %GDP measures give the same verdict; the £ figure is the headline ONS bulletin number."
+      }
+    ],
+    "collector": {
+      "status": "partial",
+      "ref": "feeds/tax/finances.js",
+      "note": "Fetches the ONS public sector finances bulletin and receipts series ANBV, but not the current budget series J5II."
+    }
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://www.government-transformation.com/hubfs/Labour%20Party%20Manifeto.pdf",
+    "on": "2026-12-13",
+    "notes": "Matched verbatim (whitespace-normalised) against pdftotext output of PDF page 19 of the 136-page copy downloaded from the 'against' URL; its text is word-for-word identical to the 13 June 2024 PDF recorded in documents/labour-manifesto-2024.json. labour.org.uk (bot challenge) and the Wayback copy (connection reset) could not be fetched from this environment."
+  }
+}
