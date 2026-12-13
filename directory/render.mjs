@@ -287,8 +287,8 @@ box-shadow:inset 0 1px 0 rgb(255 255 255/.6),inset 0 -1px 0 var(--lg-edge),inset
 .footer{margin-top:48px;padding:0 0 40px;font-size:.88rem;color:var(--muted)}
 .footer .lg{padding:28px;border-radius:28px;display:grid;gap:14px}@media(min-width:56rem){.footer .lg{grid-template-columns:2fr 1fr}}
 .footer p{margin:0;max-width:42rem}.footer a{color:var(--ink);font-weight:500}
-.top{position:fixed;right:16px;bottom:16px;z-index:20;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;text-decoration:none;font-size:1.2rem;opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .25s ease,transform .25s ease}
-.top.is-on{opacity:1;transform:none;pointer-events:auto}
+.top{position:fixed;right:16px;bottom:16px;z-index:20;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;text-decoration:none;font-size:1.2rem;opacity:0;visibility:hidden;transform:translateY(10px);pointer-events:none;transition:opacity .25s ease,transform .25s ease,visibility 0s .25s}
+.top.is-on{opacity:1;visibility:visible;transform:none;pointer-events:auto;transition:opacity .25s ease,transform .25s ease}
 .popular{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:22px 0 0;padding:0;list-style:none;font-size:.88rem;color:var(--muted)}
 .popular a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;text-decoration:none;color:var(--ink);font-weight:500}
 .filters-toggle{display:none}
@@ -398,7 +398,7 @@ ${GLASS_FILTER}
 ${body}
 <footer class="footer"><div class="wrap"><div class="lg">
   <p>public-data.org is an independent directory. It is not a government website and is not affiliated with any publisher listed. Every link goes to the publisher's own service; we do not copy, host or alter their data.</p>
-  <p>Spotted a broken link or a missing source? <a href="https://github.com/wilfgrainger/gov-pulse/issues/new?title=Directory%3A%20" rel="noopener">Tell us on GitHub</a>.</p>
+  <p>Spotted a broken link or a missing source? <a href="https://github.com/wilfgrainger/gov-pulse/issues/new?title=Directory%3A%20" rel="noopener noreferrer">Tell us on GitHub</a>.</p>
 </div></div></footer>
 ${script ? `<script>${script}</script>` : ""}
 </body>
@@ -484,7 +484,7 @@ export function renderHome(categories) {
     <nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">Jump to a topic</h2><ol>
       ${categories.map((c, i) => `<li data-toc="${escapeHtml(c.id)}" style="--hue:${HUES[i % HUES.length]}"><a class="lg" href="#${escapeHtml(c.id)}">${escapeHtml(c.title)}<span>${c.entries.length}</span></a></li>`).join("")}
     </ol></nav>
-    <div class="empty lg" id="empty" hidden><h2>Nothing matches that yet.</h2><p>Try a broader word or reset the filters, start with <a href="https://www.data.gov.uk/" rel="noopener">data.gov.uk</a>, or <a href="https://www.gov.uk/make-a-freedom-of-information-request" rel="noopener">make a freedom of information request</a>.</p></div>
+    <div class="empty lg" id="empty" hidden><h2>Nothing matches that yet.</h2><p>Try a broader word or reset the filters, start with <a href="https://www.data.gov.uk/" rel="noopener noreferrer">data.gov.uk</a>, or <a href="https://www.gov.uk/make-a-freedom-of-information-request" rel="noopener noreferrer">make a freedom of information request</a>.</p></div>
     ${categories.map(renderCategory).join("")}
 
     <section class="guide lg" id="how-to-use" aria-labelledby="h-guide">
@@ -503,8 +503,8 @@ export function renderHome(categories) {
       <p class="data__links"><a href="/directory.json" download>JSON</a><a href="/directory.csv" download>CSV</a></p>
     </section>
   </div>
-</main>
-<a class="top lg" id="top" href="#main" aria-label="Back to top">↑</a>`;
+<a class="top lg" id="top" href="#main" aria-label="Back to top">↑</a>
+</main>`;
 
   return page({ title, description, path: "/", body, script: SCRIPT.replace("__SYNONYMS__", JSON.stringify(SYNONYMS)), structuredData: structuredHome(categories, description) });
 }

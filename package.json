@@ -26,6 +26,7 @@
     "worker:deploy": "npx wrangler deploy --config worker/wrangler.toml",
     "worker:tail": "npx wrangler tail --config worker/wrangler.toml",
     "directory:build": "node directory/build.mjs",
+    "directory:check": "node directory/build.mjs && node tests/directory/browser-check.mjs",
     "build:prepare": "node scripts/generate-build-snapshot-module.mjs && node scripts/generate-social-cards.mjs",
     "test:release": "node scripts/release-smoke.mjs"
   },
