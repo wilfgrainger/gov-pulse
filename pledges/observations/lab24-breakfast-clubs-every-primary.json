@@ -1,0 +1,43 @@
+{
+  "pledge": "lab24-breakfast-clubs-every-primary",
+  "retrieved": "2026-12-13",
+  "done": false,
+  "events": [
+    {
+      "date": "2024-12-17",
+      "description": "The Children's Wellbeing Bill was introduced in the House of Commons.",
+      "evidence": "https://bills.parliament.uk/bills/3909"
+    },
+    {
+      "date": "2025-02-24",
+      "description": "DfE first published the list of schools on the free breakfast clubs programme (early adopter scheme, 750 schools, launched April 2025).",
+      "evidence": "https://www.gov.uk/government/publications/breakfast-clubs-early-adopters-schools-in-the-scheme"
+    },
+    {
+      "date": "2026-04-14",
+      "description": "DfE published guidance for phase 1 of the national rollout from April 2026: 2,000 further schools join the 750 early adopters in 2026 to 2027, backed by 80 million pounds.",
+      "evidence": "https://www.gov.uk/government/publications/free-breakfast-clubs-guidance-for-schools-and-trusts"
+    },
+    {
+      "date": "2026-04-29",
+      "description": "The Children's Wellbeing and Schools Act 2026 received Royal Assent; section 30 inserts section 551B into the Education Act 1996, the duty on relevant schools in England to secure free breakfast club provision for all qualifying primary pupils.",
+      "evidence": "https://www.legislation.gov.uk/ukpga/2026/21/enacted"
+    },
+    {
+      "date": "2026-07-08",
+      "description": "DfE published the free breakfast clubs grant for the 2026 to 2027 academic year.",
+      "evidence": "https://www.gov.uk/government/publications/free-breakfast-clubs-grant-2026-to-2027-academic-year"
+    },
+    {
+      "date": "2026-07-15",
+      "description": "Section 30 was brought into force only so far as it inserts section 551B(2) to (7); the explanatory note states section 551B(1), the duty itself, is not commenced.",
+      "evidence": "https://www.legislation.gov.uk/uksi/2026/803/made"
+    },
+    {
+      "date": "2026-10-19",
+      "description": "DfE published autumn 2026 upfront funding allocations for schools on the programme.",
+      "evidence": "https://www.gov.uk/government/publications/free-breakfast-clubs-grant-2026-to-2027-academic-year"
+    }
+  ],
+  "notes": "The statutory duty is not commenced: section 551B(1) of the Education Act 1996 (inserted by section 30 of the Children's Wellbeing and Schools Act 2026) is not in force as at 2026-12-13; only subsections (2) to (7) are (SI 2026/803; later commencement regulations SI 2026/933 and SI 2026/1165 do not commence the duty). Funding is allocated only to schools accepted onto the programme (750 early adopters plus 2,000 joining in 2026 to 2027, with further schools selected for September 2026), not to every state-funded primary school; DfE states the aim is a club in every state-funded school with primary-aged pupils and that more schools will be added. The Act also lets the Secretary of State exempt schools (section 551C); no exemption list was found. No DfE published count of schools running funded clubs was located. Remains: commence section 551B(1) and fund all state-funded primary schools in England."
+}

@@ -15,12 +15,12 @@
     "quote": "The current budget moves into balance, so that day-to-day costs are met by revenues"
   },
   "test": {
-    "metric": "Public sector current budget balance excluding public sector banks, financial year outturn (surplus positive; the negative of ONS series J5II)",
+    "metric": "Public sector current budget balance excluding public sector banks, financial year outturn (surplus positive; ONS series JW2T, which is signed negative for a deficit; equivalently the negative of DZLT)",
     "series": {
       "publisher": "Office for National Statistics",
       "title": "Public sector finances, UK",
       "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/latest",
-      "measure": "Public sector current budget deficit excluding public sector banks (J5II), sign reversed",
+      "measure": "Public sector current budget deficit excluding public sector banks (JW2T, CPNSA, signed as a balance: negative = deficit)",
       "unit": "£ billion",
       "frequency": "monthly release; judged on financial-year totals",
       "geography": "UK"
@@ -56,7 +56,7 @@
     "collector": {
       "status": "partial",
       "ref": "feeds/tax/finances.js",
-      "note": "Fetches the ONS public sector finances bulletin and receipts series ANBV, but not the current budget series J5II."
+      "note": "Fetches the ONS public sector finances bulletin and receipts series ANBV, but not the current budget series JW2T."
     }
   },
   "verification": {

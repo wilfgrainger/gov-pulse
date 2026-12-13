@@ -1,0 +1,35 @@
+{
+  "pledge": "lab24-clean-power-2030",
+  "retrieved": "2026-12-13",
+  "baselineDate": "2023-12-31",
+  "points": [
+    {
+      "period": "2023",
+      "date": "2023-12-31",
+      "value": 60.5,
+      "firstValue": 61.5,
+      "published": "2026-09-29",
+      "source": "https://assets.publishing.service.gov.uk/media/6aba6dd9a9c3d267bcccefb0/ET_5.1_SEP_26.xlsx",
+      "note": "First published as 61.5% (Energy Trends March 2024, 28 March 2024); DUKES 2024 gave 60.3%."
+    },
+    {
+      "period": "2024",
+      "date": "2024-12-31",
+      "value": 64.7,
+      "firstValue": 65.0,
+      "published": "2026-09-29",
+      "source": "https://assets.publishing.service.gov.uk/media/6aba6dd9a9c3d267bcccefb0/ET_5.1_SEP_26.xlsx",
+      "note": "First published as 65.0% (Energy Trends March 2025, 27 March 2025, https://www.gov.uk/government/statistics/energy-trends-march-2025)."
+    },
+    {
+      "period": "2025",
+      "date": "2025-12-31",
+      "value": 64.3,
+      "firstValue": 64.8,
+      "published": "2026-09-29",
+      "source": "https://assets.publishing.service.gov.uk/media/6aba6dd9a9c3d267bcccefb0/ET_5.1_SEP_26.xlsx",
+      "note": "Provisional. First published as 64.8% (Energy Trends March 2026, 2 April 2026, https://www.gov.uk/government/statistics/energy-trends-march-2026)."
+    }
+  ],
+  "notes": "Values: DESNZ Energy Trends table ET 5.1 (September 2026 edition, published 29 September 2026; next edition 17 December 2026), sheet 'Annual', Table 5d 'Low-carbon generation share' (all generating companies, UK; low carbon = wind, solar, hydro, bioenergy and nuclear), rounded to one decimal place from the spreadsheet's unrounded values. Calendar years only, the test's annual metric; quarterly shares in the same table (latest: Q2 2026 provisional 68.5%) are seasonal and not recorded as points. 2026 annual is due around March 2027. The register baseline (61.5%, Energy Trends March 2024) is the first estimate of 2023; latest vintage is 60.5%. UK series, while the pledge speaks of Britain: DESNZ's GB 'Clean Power 2030 metrics' (https://www.gov.uk/government/statistics/clean-power-2030-metrics) give 73.3% of GB generation from clean sources in 2025, reported as context only."
+}

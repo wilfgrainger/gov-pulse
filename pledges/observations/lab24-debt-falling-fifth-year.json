@@ -1,0 +1,56 @@
+{
+  "pledge": "lab24-debt-falling-fifth-year",
+  "retrieved": "2026-12-13",
+  "baselineDate": "2024-03-06",
+  "points": [
+    {
+      "period": "EFO Mar 2024",
+      "date": "2024-03-06",
+      "value": -0.3,
+      "published": "2024-03-06",
+      "source": "https://obr.uk/efo/economic-and-fiscal-outlook-march-2024/",
+      "note": "PSND ex BoE, 2027-28 to 2028-29: Table 5.1 'Change in public sector net debt (excluding the Bank of England) in fifth year: March 2024 forecast Met -0.3' (margin £8.9 billion); Table 4.14 levels 93.2% to 92.9%."
+    },
+    {
+      "period": "EFO Oct 2024",
+      "date": "2024-10-30",
+      "value": -0.5,
+      "published": "2024-10-30",
+      "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2024/",
+      "note": "PSNFL, 2028-29 to 2029-30 (fifth year): Table 7.1 'Change in public sector net financial liabilities in 2029-30: October 2024 forecast Met -0.5' (proposed new rule); Table 7.3 PSNFL year-on-year change 2029-30 -0.5. The rule still legislated then (PSND ex BoE falling in the fifth year) was forecast at +0.2, 'Not Met' (Table 7.4)."
+    },
+    {
+      "period": "EFO Mar 2025",
+      "date": "2025-03-26",
+      "value": -0.4,
+      "published": "2025-03-26",
+      "source": "https://obr.uk/efo/economic-and-fiscal-outlook-march-2025/",
+      "note": "PSNFL, 2028-29 to 2029-30 (fifth year): Table 7.1 'March 2025 forecast Met -0.4'; Table 7.3 PSNFL year-on-year change 2029-30 -0.4."
+    },
+    {
+      "period": "EFO Nov 2025",
+      "date": "2025-11-26",
+      "value": -0.8,
+      "published": "2025-11-26",
+      "source": "https://obr.uk/efo/economic-and-fiscal-outlook-november-2025/",
+      "note": "PSNFL, 2029-30 to 2030-31 (fifth year): Table 7.3 PSNFL year-on-year change 2030-31 -0.8. The rule's target year is fixed at 2029-30 (Table 7.1: -0.7)."
+    },
+    {
+      "period": "EFO Mar 2026",
+      "date": "2026-03-03",
+      "value": -1.0,
+      "published": "2026-03-03",
+      "source": "https://obr.uk/efo/economic-and-fiscal-outlook-march-2026/",
+      "note": "PSNFL, 2029-30 to 2030-31 (fifth year): Table 6.1 PSNFL year-on-year change 2030-31 -1.0 (2029-30: -0.8)."
+    },
+    {
+      "period": "EFO Oct 2026",
+      "date": "2026-10-28",
+      "value": -0.6,
+      "published": "2026-10-28",
+      "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+      "note": "PSNFL, 2030-31 to 2031-32 (fifth year): Table 7.3 PSNFL year-on-year change 2031-32 -0.6. Rule target year 2029-30: margin 0.7% of GDP (£24.4 billion), Table 7.1; Table 7.3 change 2029-30 -0.7."
+    }
+  ],
+  "notes": "One point per Economic and fiscal outlook since the baseline; date and published are the EFO publication date. Value = OBR's forecast change in the ratio of the targeted debt measure to GDP between the fourth and fifth forecast years, percentage points, read from the EFO's own tables on obr.uk (fiscal targets table and the 'Dashboard of balance sheet and fiscal affordability indicators', year-on-year change rows); no arithmetic of ours. The fifth year is counted from the EFO's current financial year (March 2024: 2028-29; October 2024 and March 2025: 2029-30; November 2025 and March 2026: 2030-31; October 2026: 2031-32). Measure: PSND ex BoE in March 2024; PSNFL from October 2024, when the government's new Charter moved the debt target to PSNFL falling by 2029-30, a fixed year rather than the rolling fifth year. From November 2025 the fifth year differs from the rule's target year, so the government's own rule and this test's literal 'fifth year of the forecast' diverge; each note gives both. OBR figures are rounded to 0.1 point; a 0.0 would count as not falling."
+}

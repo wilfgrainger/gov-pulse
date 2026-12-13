@@ -1,0 +1,7 @@
+{
+  "pledge": "pfc-infrastructure-decisions",
+  "retrieved": "2026-12-13",
+  "baselineDate": "2024-12-05",
+  "points": [],
+  "notes": "No point recorded: no official statistic of Planning Act 2008 development consent decisions since 9 July 2024 was found. The Planning Inspectorate publishes a case register (https://national-infrastructure-consenting.planninginspectorate.gov.uk), not a count, and a count derived from it would be our own tally. The government has published its own tallies in press releases, which the test lists as an alternative not chosen ('use if the government publishes an official tally with a stated definition'): 21 decisions in the first year of the Parliament (https://www.gov.uk/government/news/record-number-of-major-infrastructure-projects-green-lit, 22 September 2025) and 41 decisions 'since taking office' (https://www.gov.uk/government/news/fastest-infrastructure-building-in-a-generation-as-planning-rules-overhauled, 2 July 2026). Neither defines the count (refusals, Welsh projects, start date), so neither is recorded as a value. The 2 July 2026 release also gives the comparators the document left unquantified: 59 Development Consent Order decisions in the previous Parliament and 138 NSIP decisions since 2011. baselineDate is the end of the register's baseline period (5 December 2024)."
+}

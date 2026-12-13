@@ -1,0 +1,35 @@
+{
+  "pledge": "lab24-current-budget-balance",
+  "retrieved": "2026-12-13",
+  "baselineDate": "2024-03-31",
+  "points": [
+    {
+      "period": "FYE March 2024",
+      "date": "2024-03-31",
+      "value": -64.8,
+      "firstValue": -51.1,
+      "published": "2026-11-20",
+      "source": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/jw2t/pusf/data",
+      "note": "First estimate -51.1 (JW2T vintage released 23 April 2024, /previous/v105); the register baseline -51.3 is the June 2024 vintage."
+    },
+    {
+      "period": "FYE March 2025",
+      "date": "2025-03-31",
+      "value": -73.3,
+      "firstValue": -74.6,
+      "published": "2026-11-20",
+      "source": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/jw2t/pusf/data",
+      "note": "First estimate -74.6 (vintage released 23 April 2025, /previous/v117). The 20 November 2026 bulletin states FYE March 2026 was £25.9 billion less than FYE March 2025, consistent with this value."
+    },
+    {
+      "period": "FYE March 2026",
+      "date": "2026-03-31",
+      "value": -47.4,
+      "firstValue": -50.9,
+      "published": "2026-11-20",
+      "source": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/jw2t/pusf/data",
+      "note": "Bulletin of 20 November 2026: 'the public sector current budget deficit was £47.4 billion in the FYE March 2026'. First estimate -50.9 (vintage released 23 April 2026, /previous/v129)."
+    }
+  ],
+  "notes": "Series: ONS JW2T 'PS: Current Budget Deficit (excluding public sector banks): £m: CPNSA' (PUSF dataset), latest vintage released 20 November 2026 (next 22 December 2026). JW2T is signed as a balance (negative = deficit, positive = surplus), so it is the test metric as published; DZLT is the same series with the opposite sign. ONS publishes no financial-year aggregate in this time-series API (its 'years' are calendar years), so each financial-year value is the sum of JW2T's four quarterly values April to March (identical to the sum of the twelve monthly values), converted from £ million to £ billion and rounded to one decimal; FYE March 2026 matches the bulletin's £47.4 billion. firstValue is the same sum in the first vintage after the year ended (archived versions under https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/jw2t/pusf/previous/). FYE March 2024 has since been revised by £13.7 billion from the register baseline. FYE March 2027 is not complete (April to October 2026 so far: -72.9 in the same vintage, not a point)."
+}

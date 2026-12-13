@@ -59,7 +59,11 @@ export default {
     }
     const redirect = REDIRECTS[url.pathname];
     if (redirect) return new Response(null, { status: redirect[1], headers: { ...HEADERS, location: redirect[0] } });
-    const path = url.pathname === "/" ? "/index.html" : url.pathname;
+    // Directory pages (promises/<id>/index.html) serve at their trailing-slash URL, as on Pages.
+    if (!url.pathname.endsWith("/") && PAGES[url.pathname + "/index.html"]) {
+      return new Response(null, { status: 308, headers: { ...HEADERS, location: url.pathname + "/" + url.search } });
+    }
+    const path = url.pathname.endsWith("/") ? url.pathname + "index.html" : url.pathname;
     const page = PAGES[path];
     const served = page ?? PAGES["/404.html"];
     return new Response(request.method === "HEAD" ? null : served.body, {

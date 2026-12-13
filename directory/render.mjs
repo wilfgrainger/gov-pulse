@@ -179,7 +179,7 @@ box-shadow:inset 0 1px 0 rgb(255 255 255/.6),inset 0 -1px 0 var(--lg-edge),inset
 .brand{display:inline-flex;align-items:center;gap:10px;font:600 1.05rem/1 var(--serif);letter-spacing:-.01em;text-decoration:none;min-height:44px}
 .brand b{color:var(--accent);font-weight:600}
 .brand__mark{display:grid;place-items:center;width:30px;height:30px;border-radius:10px;background:conic-gradient(from 200deg,var(--accent),var(--accent-2),#f59e0b,var(--accent));color:#fff;font:700 1rem/1 var(--serif);box-shadow:inset 0 1px 0 rgb(255 255 255/.5)}
-.masthead nav{display:flex;gap:2px;flex-wrap:wrap}
+.masthead nav{display:flex;gap:2px;flex-wrap:nowrap}.brand span{white-space:nowrap}@media(max-width:26rem){.masthead nav a{padding:0 10px}.masthead .bar{padding-left:12px}}
 .masthead nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:.9rem;font-weight:500;color:var(--muted);text-decoration:none}
 .masthead nav a:hover{color:var(--ink);background:rgb(var(--lg-tint)/.6)}
 @media(max-width:34rem){.masthead nav a.opt{display:none}}
@@ -361,7 +361,7 @@ function jsonLd(value) {
   return JSON.stringify(value).replaceAll("<", "\\u003c");
 }
 
-function page({ title, description, path, body, script = "", structuredData = null, noindex = false }) {
+export function page({ title, description, path, body, script = "", structuredData = null, noindex = false, styles = "" }) {
   return `<!doctype html>
 <html lang="en-GB">
 <head>
@@ -385,7 +385,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" hr
 <meta name="theme-color" content="#070a12" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-${structuredData ? `<script type="application/ld+json">${jsonLd(structuredData)}</script>\n` : ""}<style>${STYLES}</style>
+${structuredData ? `<script type="application/ld+json">${jsonLd(structuredData)}</script>\n` : ""}<style>${STYLES}${styles}</style>
 </head>
 <body>
 <div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="grain" aria-hidden="true"></div>
@@ -393,7 +393,7 @@ ${GLASS_FILTER}
 <a class="skip" href="#main">Skip to the directory</a>
 <header class="masthead"><div class="wrap"><div class="bar lg lg--refract">
   <a class="brand" href="/"><span class="brand__mark" aria-hidden="true">p</span><span>public-data<b>.org</b></span></a>
-  <nav aria-label="Site"><a href="/#directory">Directory</a><a class="opt" href="/#how-to-use">How to use it</a><a class="opt" href="/#data">Get the list</a></nav>
+  <nav aria-label="Site"><a href="/#directory">Directory</a><a href="/promises/">Promises</a><a class="opt" href="/#how-to-use">How to use it</a><a class="opt" href="/#data">Get the list</a></nav>
 </div></div></header>
 ${body}
 <footer class="footer"><div class="wrap"><div class="lg">
@@ -546,18 +546,19 @@ export function scriptHashes(html) {
   return [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => `'sha256-${createHash("sha256").update(m[1]).digest("base64")}'`);
 }
 
-export function renderSite(categories) {
+export function renderSite(categories, extra = { files: {}, paths: [] }) {
   const data = renderData(categories);
   const home = renderHome(categories);
   const hashes = scriptHashes(home).join(" ");
   return {
     "index.html": home,
+    ...extra.files,
     "404.html": renderNotFound(),
     "favicon.svg": FAVICON_SVG,
     "directory.json": data.json,
     "directory.csv": data.csv,
     "robots.txt": `User-agent: *\nAllow: /\nSitemap: ${SITE_ORIGIN}/sitemap.xml\n`,
-    "sitemap.xml": `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${SITE_ORIGIN}/</loc><changefreq>monthly</changefreq></url></urlset>\n`,
+    "sitemap.xml": `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${SITE_ORIGIN}/</loc><changefreq>monthly</changefreq></url>${(extra.paths ?? []).map((p) => `<url><loc>${SITE_ORIGIN}${escapeHtml(p)}</loc><changefreq>weekly</changefreq></url>`).join("")}</urlset>\n`,
     // Old evidence-site paths and the directory alias land on the directory.
     _redirects: "/find-data / 301\n/find-data/ / 301\n/sources / 302\n/sources/ / 302\n",
     _headers: [

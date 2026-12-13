@@ -1,0 +1,18 @@
+{
+  "pledge": "lab24-smokefree-generation",
+  "retrieved": "2026-12-13",
+  "done": false,
+  "events": [
+    {
+      "date": "2024-11-05",
+      "description": "The Tobacco and Vapes Bill was introduced in the House of Commons.",
+      "evidence": "https://bills.parliament.uk/bills/3879"
+    },
+    {
+      "date": "2026-04-29",
+      "description": "The Tobacco and Vapes Act 2026 received Royal Assent; it prohibits the sale of tobacco to people born on or after 1 January 2009.",
+      "evidence": "https://www.legislation.gov.uk/ukpga/2026/18/enacted"
+    }
+  ],
+  "notes": "Not yet in force as at 2026-12-13. Under section 175(3) the age-of-sale provisions (sections 1, 2, 5, 6 and others) come into force on 1 January 2027. Supporting regulations SI 2026/996, 2026/1278 and 2026/1281 also take effect on 1 January 2027 (https://www.legislation.gov.uk/uksi/2026/996/made). The hospital opt-out cessation half is not tested."
+}

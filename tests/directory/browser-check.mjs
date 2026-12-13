@@ -217,6 +217,38 @@ for (const vp of viewports) {
   }
 }
 
+// 4. Promise tracker pages: every page loads cleanly, fits a phone and passes axe.
+{
+  const ctx = "promises";
+  const res = await fetch(`${base}/promises`, { redirect: "manual" });
+  check(ctx, res.status === 308 && res.headers.get("location") === "/promises/", `/promises did not redirect to /promises/ (${res.status} ${res.headers.get("location")})`);
+  const index = await fetch(`${base}/promises/`).then((r) => r.text());
+  const paths = ["/promises/", "/promises/method/", ...new Set([...index.matchAll(/href="(\/promises\/[a-z0-9-]+\/)"/g)].map((m) => m[1]))];
+  check(ctx, paths.length > 10, `expected every pledge to be linked from /promises/, found ${paths.length}`);
+  for (const path of paths) {
+    for (const vp of [{ width: 390, height: 844, isMobile: true, hasTouch: true }, { width: 1280, height: 800 }]) {
+      const colorScheme = path === "/promises/" || vp.width === 390 ? "dark" : "light";
+      const label = `${ctx} ${path} ${vp.width} ${colorScheme}`;
+      const { ctx: pctx, page, errors } = await open(label, { viewport: { width: vp.width, height: vp.height }, isMobile: vp.isMobile ?? false, hasTouch: vp.hasTouch ?? false, colorScheme }, path);
+      const overflow = await page.evaluate(() => [...document.querySelectorAll("main *")].filter((el) => !el.closest(".chart-scroll") && el.getBoundingClientRect().right > window.innerWidth + 1).slice(0, 3).map((el) => `${el.tagName.toLowerCase()}.${[...el.classList].join(".")}`));
+      for (const o of overflow) fail(label, `element wider than the viewport: ${o}`);
+      const tiny = await page.evaluate(() => [...new Set([...document.querySelectorAll("main p, main li, main td, main th, main dd, main dt, main .badge, main small")].filter((el) => el.textContent.trim() && parseFloat(getComputedStyle(el).fontSize) < 12).map((el) => `${el.tagName.toLowerCase()} ${getComputedStyle(el).fontSize}`))]);
+      for (const t of tiny) fail(label, `text under 12px: ${t}`);
+      for (const e of await errors()) fail(label, e);
+      await pctx.close();
+      if (axeSource) {
+        const actx = await browser.newContext({ viewport: { width: vp.width, height: vp.height }, colorScheme, bypassCSP: true, reducedMotion: "reduce" });
+        const apage = await actx.newPage();
+        await apage.goto(base + path);
+        await apage.addScriptTag({ content: axeSource });
+        const result = await apage.evaluate(async () => (await window.axe.run(document, { resultTypes: ["violations"] })).violations.map((v) => `${v.id} [${v.impact}] ${v.help}: ${v.nodes.slice(0, 3).map((n) => n.target.join(" ")).join("; ")}`));
+        for (const v of result) fail(`${label} axe`, v);
+        await actx.close();
+      }
+    }
+  }
+}
+
 await browser.close();
 server.close();
 

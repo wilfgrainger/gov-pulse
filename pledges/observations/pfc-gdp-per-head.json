@@ -1,0 +1,78 @@
+{
+  "pledge": "pfc-gdp-per-head",
+  "retrieved": "2026-12-13",
+  "baselineDate": "2024-06-30",
+  "points": [
+    {
+      "period": "2024 Q2",
+      "date": "2024-06-30",
+      "value": 10484,
+      "published": "2026-11-12",
+      "source": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihxw/pn2/data"
+    },
+    {
+      "period": "2024 Q3",
+      "date": "2024-09-30",
+      "value": 10493,
+      "published": "2026-11-12",
+      "source": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihxw/pn2/data"
+    },
+    {
+      "period": "2024 Q4",
+      "date": "2024-12-31",
+      "value": 10522,
+      "published": "2026-11-12",
+      "source": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihxw/pn2/data"
+    },
+    {
+      "period": "2025 Q1",
+      "date": "2025-03-31",
+      "value": 10577,
+      "published": "2026-11-12",
+      "source": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihxw/pn2/data"
+    },
+    {
+      "period": "2025 Q2",
+      "date": "2025-06-30",
+      "value": 10569,
+      "published": "2026-11-12",
+      "source": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihxw/pn2/data"
+    },
+    {
+      "period": "2025 Q3",
+      "date": "2025-09-30",
+      "value": 10583,
+      "published": "2026-11-12",
+      "source": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihxw/pn2/data"
+    },
+    {
+      "period": "2025 Q4",
+      "date": "2025-12-31",
+      "value": 10578,
+      "published": "2026-11-12",
+      "source": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihxw/pn2/data"
+    },
+    {
+      "period": "2026 Q1",
+      "date": "2026-03-31",
+      "value": 10641,
+      "published": "2026-11-12",
+      "source": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihxw/pn2/data"
+    },
+    {
+      "period": "2026 Q2",
+      "date": "2026-06-30",
+      "value": 10692,
+      "published": "2026-11-12",
+      "source": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihxw/pn2/data"
+    },
+    {
+      "period": "2026 Q3",
+      "date": "2026-09-30",
+      "value": 10763,
+      "published": "2026-11-12",
+      "source": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihxw/pn2/data"
+    }
+  ],
+  "notes": "All values from the latest ONS vintage of IHXW (PN2, GDP first quarterly estimate released 12 November 2026; next release 22 December 2026), chained volume measure at market prices with reference year 2024, GBP per head per quarter, seasonally adjusted. The register baseline (9,259 for 2024 Q2) is from the November 2024 vintage on an older basis; ONS has since re-referenced (2022, then 2023, then 2024) and revised the series, so compare quarters only within this vintage (2024 Q2 = 10,484 here). firstValue is omitted because first estimates were published on earlier reference years (archived at https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihxw/pn2/previous/v40 onwards); 2026 Q3 (10,763) is itself a first estimate."
+}

@@ -14,7 +14,9 @@ export const TYPES = ["measurable", "action", "vague"];
 export const GOVERNMENTS = ["uk", "scotland", "wales", "northern-ireland"];
 export const GEOGRAPHIES = ["UK", "GB", "England", "England and Wales", "Scotland", "Wales", "Northern Ireland"];
 export const COMPARATORS = [">=", "<=", "==", "increase", "decrease"];
-export const TRAJECTORIES = ["linear", "none"];
+// linear: straight path baseline→target; none: judged at the deadline only;
+// each-period: every published period must meet the target (annual flows, rate locks).
+export const TRAJECTORIES = ["linear", "none", "each-period"];
 export const COLLECTOR_STATES = ["existing", "partial", "missing"];
 export const LOCK_STATES = ["proposed", "locked"];
 
@@ -126,5 +128,58 @@ export function validateRegister({ documents, pledges }) {
     for (const r of p.related ?? []) if (!ID.test(r)) errors.push(`${where}: related ids must be kebab-case`);
   }
   for (const p of pledges) for (const r of p.related ?? []) if (!ids.has(r)) errors.push(`${p._file ?? p.id}: related pledge ${r} does not exist`);
+  return errors;
+}
+
+/**
+ * Observations: official values recorded against a pledge's locked test.
+ * pledges/observations/<pledge-id>.json
+ *   measurable: { pledge, retrieved, baselineDate, points: [{ period, date, value, published, source, note? }], notes? }
+ *   action:     { pledge, retrieved, done, events: [{ date, description, evidence }], notes? }
+ * `date` is the end of the period the value describes. Values are the latest
+ * published vintage; `firstValue` may record the first estimate when revised.
+ */
+export function loadObservations(root) {
+  const dir = join(root, "observations");
+  const out = {};
+  for (const f of readdirSync(dir).filter((x) => x.endsWith(".json")).sort()) out[f.replace(/\.json$/, "")] = { ...JSON.parse(readFileSync(join(dir, f), "utf8")), _file: `observations/${f}` };
+  return out;
+}
+
+export function validateObservations(observations, pledges) {
+  const errors = [];
+  const byId = new Map(pledges.map((p) => [p.id, p]));
+  for (const [id, o] of Object.entries(observations)) {
+    const where = o._file ?? id;
+    const p = byId.get(id);
+    if (!p) { errors.push(`${where}: no pledge ${id}`); continue; }
+    if (o.pledge !== id) errors.push(`${where}: pledge must equal the file name`);
+    if (!isDate(o.retrieved)) errors.push(`${where}: retrieved must be YYYY-MM-DD`);
+    if (p.type === "vague") errors.push(`${where}: vague pledges take no observations`);
+    if (p.type === "measurable") {
+      if (!isDate(o.baselineDate)) errors.push(`${where}: baselineDate (end of the baseline period) is required`);
+      if (!Array.isArray(o.points)) { errors.push(`${where}: points must be an array`); continue; }
+      const dates = new Set();
+      o.points.forEach((pt, i) => {
+        const w = `${where} points[${i}]`;
+        if (!text(pt.period)) errors.push(`${w}: period is required`);
+        if (!isDate(pt.date)) errors.push(`${w}: date must be YYYY-MM-DD`);
+        if (dates.has(pt.date)) errors.push(`${w}: duplicate date ${pt.date}`);
+        dates.add(pt.date);
+        if (typeof pt.value !== "number" || !Number.isFinite(pt.value)) errors.push(`${w}: value must be a finite number (omit the point if unavailable)`);
+        if (!isDate(pt.published)) errors.push(`${w}: published must be YYYY-MM-DD`);
+        if (!https(pt.source)) errors.push(`${w}: source must be https`);
+        if (pt.firstValue !== undefined && (typeof pt.firstValue !== "number" || !Number.isFinite(pt.firstValue))) errors.push(`${w}: firstValue must be a number`);
+      });
+    }
+    if (p.type === "action") {
+      if (typeof o.done !== "boolean") errors.push(`${where}: done must be true or false`);
+      if (!Array.isArray(o.events)) errors.push(`${where}: events must be an array`);
+      else o.events.forEach((e, i) => {
+        if (!isDate(e.date) || !text(e.description) || !https(e.evidence)) errors.push(`${where} events[${i}]: needs date, description and https evidence`);
+      });
+      if (o.done && !(o.events ?? []).length) errors.push(`${where}: done needs at least one evidenced event`);
+    }
+  }
   return errors;
 }

@@ -1,0 +1,25 @@
+{
+  "pledge": "lab24-1-5m-homes",
+  "retrieved": "2026-12-13",
+  "baselineDate": "2023-03-31",
+  "points": [
+    {
+      "period": "2024-25 (cumulative from 1 April 2024)",
+      "date": "2025-03-31",
+      "value": 208820,
+      "firstValue": 208600,
+      "published": "2026-11-26",
+      "source": "https://www.gov.uk/government/statistics/housing-supply-net-additional-dwellings-england-2025-to-2026/housing-supply-net-additional-dwellings-england-2025-to-2026",
+      "note": "2024-25 net additional dwellings, revised from 208,600 (first published 20 November 2025) to 208,820 in the 2025-26 release."
+    },
+    {
+      "period": "2024-25 to 2025-26 (cumulative)",
+      "date": "2026-03-31",
+      "value": 412510,
+      "published": "2026-11-26",
+      "source": "https://www.gov.uk/government/statistics/housing-supply-net-additional-dwellings-england-2025-to-2026/housing-supply-net-additional-dwellings-england-2025-to-2026",
+      "note": "208,820 (2024-25, revised) + 203,690 (2025-26, provisional)."
+    }
+  ],
+  "notes": "Cumulative method as the test defines it: the sum of MHCLG annual net additional dwellings outturn (Table 1 of the annual release, England, financial years from 2024-25), each year at its latest published value; the sum is plain addition of official figures. 2025-26 is provisional and may be revised in November 2027. baselineDate is the end of the 2022-23 baseline year (an annual-rate context figure; the cumulative tally starts at zero on 1 April 2024). The same release revises 2022-23 to 234,290 (register baseline 234,400 as first published) and 2023-24 to 221,410. 2026-27 outturn is due November 2027; MHCLG's in-year EPC-based estimates are not part of this test (see pfc-homes)."
+}

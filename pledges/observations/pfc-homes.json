@@ -1,0 +1,71 @@
+{
+  "pledge": "pfc-homes",
+  "retrieved": "2026-12-13",
+  "baselineDate": "2024-07-09",
+  "points": [
+    {
+      "period": "9 July 2024 to 23 March 2025",
+      "date": "2025-03-23",
+      "value": 142800,
+      "published": "2025-03-27",
+      "source": "https://www.gov.uk/government/statistics/housing-supply-indicators-of-new-supply-england-october-to-december-2024/housing-supply-indicators-of-new-supply-england-october-to-december-2024"
+    },
+    {
+      "period": "9 July 2024 to 15 June 2025",
+      "date": "2025-06-15",
+      "value": 186600,
+      "published": "2025-06-20",
+      "source": "https://www.gov.uk/government/statistics/housing-supply-indicators-of-new-supply-england-january-to-march-2025/housing-supply-indicators-of-new-supply-england-january-to-march-2025"
+    },
+    {
+      "period": "9 July 2024 to 14 September 2025",
+      "date": "2025-09-14",
+      "value": 231300,
+      "published": "2025-09-19",
+      "source": "https://www.gov.uk/government/statistics/housing-supply-indicators-of-new-supply-england-april-to-june-2025/housing-supply-indicators-of-new-supply-england-april-to-june-2025"
+    },
+    {
+      "period": "9 July 2024 to 9 November 2025",
+      "date": "2025-11-09",
+      "value": 275600,
+      "published": "2025-11-20",
+      "source": "https://www.gov.uk/government/statistics/housing-supply-net-additional-dwellings-england-2024-to-2025/housing-supply-net-additional-dwellings-england-2024-to-2025"
+    },
+    {
+      "period": "9 July 2024 to 11 January 2026",
+      "date": "2026-01-11",
+      "value": 309600,
+      "published": "2026-01-15",
+      "source": "https://www.gov.uk/government/statistics/housing-supply-indicators-of-new-supply-england-july-to-september-2025/housing-supply-indicators-of-new-supply-england-july-to-september-2025"
+    },
+    {
+      "period": "9 July 2024 to 15 March 2026",
+      "date": "2026-03-15",
+      "value": 342100,
+      "published": "2026-03-19",
+      "source": "https://www.gov.uk/government/statistics/housing-supply-indicators-of-new-supply-england-october-to-december-2025/housing-supply-indicators-of-new-supply-england-october-to-december-2025"
+    },
+    {
+      "period": "9 July 2024 to 14 June 2026",
+      "date": "2026-06-14",
+      "value": 392400,
+      "published": "2026-06-19",
+      "source": "https://www.gov.uk/government/statistics/housing-supply-indicators-of-new-supply-england-january-to-march-2026/housing-supply-indicators-of-new-supply-england-january-to-march-2026"
+    },
+    {
+      "period": "9 July 2024 to 20 September 2026",
+      "date": "2026-09-20",
+      "value": 437900,
+      "published": "2026-09-24",
+      "source": "https://www.gov.uk/government/statistics/housing-supply-indicators-of-new-supply-england-april-to-june-2026/housing-supply-indicators-of-new-supply-england-april-to-june-2026"
+    },
+    {
+      "period": "9 July 2024 to 22 November 2026",
+      "date": "2026-11-22",
+      "value": 478500,
+      "published": "2026-11-26",
+      "source": "https://www.gov.uk/government/statistics/housing-supply-net-additional-dwellings-england-2025-to-2026/housing-supply-net-additional-dwellings-england-2025-to-2026"
+    }
+  ],
+  "notes": "Each point is MHCLG's own published estimate of net additional dwellings in England 'between the start of Parliament, on 9 July 2024, and' the date of the latest weekly EPC lodgements, quoted exactly from the release named in source (quarterly 'Housing supply: indicators of new supply' releases and the annual 'net additional dwellings' releases). No arithmetic of ours: MHCLG computes the figure (2024-25 outturn, or estimate before outturn, adjusted to exclude homes delivered before 9 July 2024, plus new-build EPC lodgements less a demolitions adjustment for periods without outturn). These are Official Statistics, not Accredited; EPC-based components are rounded to the nearest 100 and are not revised retrospectively for earlier end dates, so each value is as published, and later releases replace the estimate rather than revise past points (e.g. the 2025-26 EPC estimate of 196,900 was replaced by outturn 203,690 in the 26 November 2026 release). No estimate was published before 27 March 2025 (the January 2025 indicators release has none). Points are irregular because MHCLG dates each estimate to its latest EPC week."
+}

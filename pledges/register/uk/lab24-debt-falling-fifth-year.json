@@ -30,7 +30,7 @@
       "period": "March 2024 EFO: 2027-28 to 2028-29",
       "source": "https://obr.uk/efo/economic-and-fiscal-outlook-march-2024/",
       "published": "2024-03-06",
-      "note": "Debt measure then targeted: public sector net debt excluding the Bank of England, forecast at 93.2% of GDP in 2027-28 and 92.9% in 2028-29 (OBR para 1.24; headroom £8.9 billion, para 1.25). Read from obr.uk via a fetch tool because obr.uk blocks scripted downloads; recheck on review. The manifesto does not name a debt measure; the government later moved the target to public sector net financial liabilities, so successive EFOs are not on one measure. UNCHECKED: value read from a summary of the OBR page (obr.uk blocks scripted downloads); confirm against the March 2024 EFO tables before locking."
+      "note": "Debt measure then targeted: public sector net debt excluding the Bank of England, forecast at 93.2% of GDP in 2027-28 and 92.9% in 2028-29. Checked on 2026-12-13 against the March 2024 EFO tables on obr.uk: Table 5.1 'Change in public sector net debt (excluding the Bank of England) in fifth year: March 2024 forecast Met -0.3', margin 0.3% of GDP / £8.9 billion; Table 4.14 (March 2024 forecast: 93.2 in 2027-28, 92.9 in 2028-29); paras 1.24-1.25 and 4.77. The manifesto does not name a debt measure; the government later moved the target to public sector net financial liabilities, so successive EFOs are not on one measure."
     },
     "target": {
       "comparator": "<=",

@@ -1,0 +1,28 @@
+{
+  "pledge": "lab24-vat-private-schools",
+  "retrieved": "2026-12-13",
+  "done": true,
+  "events": [
+    {
+      "date": "2025-01-01",
+      "description": "VAT began to apply to private school education, vocational training and boarding supplied on or after this date; sections 47 to 49 of the Finance Act 2025 are treated as in force from 30 October 2024.",
+      "evidence": "https://www.legislation.gov.uk/ukpga/2025/8/enacted"
+    },
+    {
+      "date": "2025-03-20",
+      "description": "The Finance Act 2025 received Royal Assent, removing the VAT exemption for private school fees (sections 47 to 49).",
+      "evidence": "https://www.legislation.gov.uk/ukpga/2025/8/enacted"
+    },
+    {
+      "date": "2025-04-01",
+      "description": "Removal of charitable rate relief applies to financial years beginning on or after 1 April 2025 (section 5 of the 2025 Act, effect provision in section 6).",
+      "evidence": "https://www.legislation.gov.uk/ukpga/2025/12/enacted"
+    },
+    {
+      "date": "2025-04-03",
+      "description": "The Non-Domestic Rating (Multipliers and Private Schools) Act 2025 received Royal Assent; section 5 removes charitable rate relief for private schools in England.",
+      "evidence": "https://www.legislation.gov.uk/ukpga/2025/12/enacted"
+    }
+  ],
+  "notes": "Both limbs are in law and in effect. Business rates relief removal applies to England only."
+}
