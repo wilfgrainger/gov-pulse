@@ -1,0 +1,64 @@
+{
+  "id": "lab24-dentistry-700000-urgent-appointments",
+  "government": "uk",
+  "title": "700,000 more urgent NHS dental appointments a year in England",
+  "topic": "health",
+  "geography": "England",
+  "type": "measurable",
+  "source": {
+    "document": "labour-manifesto-2024",
+    "location": "p. 99 (costed on p. 127)",
+    "quote": "Labour will tackle the immediate crisis with a rescue plan to provide 700,000 more urgent dental appointments and recruit new dentists to areas that need them most."
+  },
+  "test": {
+    "metric": "Additional urgent NHS dental courses of treatment in England per financial year, compared with the last full year before the pledge",
+    "series": {
+      "publisher": "NHS England",
+      "title": "NHS Dental Statistics for England",
+      "url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-dental-statistics",
+      "measure": "Courses of treatment in the urgent band delivered under NHS primary care dental contracts",
+      "unit": "courses of treatment",
+      "frequency": "annual",
+      "geography": "England"
+    },
+    "baseline": {
+      "value": null,
+      "period": "2022-23 (annual NHS Dental Statistics published in August 2023, the latest annual edition before 4 July 2024)",
+      "note": "Not fetched: digital.nhs.uk refused automated requests (HTTP 403) on 2026-12-13. Take the urgent courses of treatment figure for 2022-23 from the publisher. If 2023-24 is used instead (published after 4 July 2024) say so, because it is the year immediately before delivery began."
+    },
+    "target": {
+      "comparator": ">=",
+      "value": 700000,
+      "description": "At least 700,000 more urgent courses of treatment a year than the baseline year. The manifesto text says '700,000 more urgent dental appointments'; the costing table on p. 127 says '700,000 urgent appointments every year', so it is read as an annual flow."
+    },
+    "deadline": {
+      "date": "2029-07-09",
+      "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022 (s. 4: 'a Parliament dissolves at the beginning of the day that is the fifth anniversary of the day on which it first met'; the 59th Parliament first met on 9 July 2024). No date is stated; the costing treats it as an annual amount, so every financial year from 2025-26 to the end of the Parliament is tested."
+    },
+    "trajectory": "none",
+    "rationale": "Urgent courses of treatment are the official count closest to 'urgent dental appointments' and cover all NHS dental contracts in England. Ambiguities: (1) 'more' than what is not stated (we use the last full pre-pledge year); (2) an appointment is not the same as a course of treatment, and urgent care can also be delivered in NHS 111 and dental access centres outside this series; (3) NHS England's implementation (contract changes from April 2025 requiring dedicated urgent slots) may be reported on a different administrative count than the statistics.",
+    "alternatives": [
+      {
+        "metric": "NHS England management information on urgent dental appointments delivered under the 2025-26 contract changes",
+        "whyNotChosen": "Administrative data created after the pledge, with no pre-pledge baseline; keep as separate supporting evidence."
+      },
+      {
+        "metric": "Number of NHS dentists with NHS activity",
+        "whyNotChosen": "Tests the second half of the sentence (recruitment), not the appointments figure."
+      }
+    ],
+    "collector": {
+      "status": "missing"
+    }
+  },
+  "related": [],
+  "lock": {
+    "state": "proposed"
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://archive.org/download/labour-manifesto-ge-2024/Labour-Party-manifesto-2024.pdf",
+    "on": "2026-12-13",
+    "notes": "Matched word for word against the text layer (pdftotext -raw, story order) of the 8,128,701-byte, 136-page PDF (md5 bf109354ec82a520a0d8dd98b4c970ae; PDF metadata title 'Change  Labour Party Manifesto 2024', modified 2024-06-13) held by the Internet Archive item labour-manifesto-ge-2024; printed page numbers equal PDF page numbers. labour.org.uk and web.archive.org could not be reached from this environment on 2026-12-13."
+  }
+}

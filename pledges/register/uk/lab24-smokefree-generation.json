@@ -1,0 +1,28 @@
+{
+  "id": "lab24-smokefree-generation",
+  "government": "uk",
+  "title": "Ensure the next generation can never legally buy cigarettes",
+  "topic": "health",
+  "geography": "UK",
+  "type": "action",
+  "source": {
+    "document": "labour-manifesto-2024",
+    "location": "p. 102",
+    "quote": "Labour will ensure the next generation can never legally buy cigarettes and ensure all hospitals integrate ‘opt-out’ smoking cessation interventions into routine care."
+  },
+  "test": {
+    "doneWhen": "An Act of Parliament is in force making it an offence to sell tobacco to anyone born on or after a fixed date, so the age of sale rises every year.",
+    "evidence": "legislation.gov.uk (Tobacco and Vapes Bill as enacted, with commencement regulations); Hansard for Royal Assent.",
+    "notes": "Geography not stated in the manifesto; the Tobacco and Vapes Bill extends across the UK with devolved consent. The hospital opt-out cessation half of the sentence is not tested here."
+  },
+  "related": [],
+  "lock": {
+    "state": "proposed"
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://archive.org/download/labour-manifesto-ge-2024/Labour-Party-manifesto-2024.pdf",
+    "on": "2026-12-13",
+    "notes": "Matched word for word against the text layer (pdftotext -raw, story order) of the 8,128,701-byte, 136-page PDF (md5 bf109354ec82a520a0d8dd98b4c970ae; PDF metadata title 'Change  Labour Party Manifesto 2024', modified 2024-06-13) held by the Internet Archive item labour-manifesto-ge-2024; printed page numbers equal PDF page numbers. labour.org.uk and web.archive.org could not be reached from this environment on 2026-12-13."
+  }
+}

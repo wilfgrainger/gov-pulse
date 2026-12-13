@@ -1,0 +1,64 @@
+{
+  "id": "lab24-potholes-one-million-extra",
+  "government": "uk",
+  "title": "Fix an additional one million potholes a year in England",
+  "topic": "transport",
+  "geography": "England",
+  "type": "measurable",
+  "source": {
+    "document": "labour-manifesto-2024",
+    "location": "p. 33 (costed on p. 129)",
+    "quote": "We will fix an additional one million potholes across England in each year of the next parliament, funded by deferring the A27 bypass, which is poor value for money."
+  },
+  "test": {
+    "metric": "Potholes repaired by local highway authorities in England per financial year, compared with the last full year before the pledge",
+    "series": {
+      "publisher": "Department for Transport",
+      "title": "Local highway maintenance transparency reports",
+      "url": "https://www.gov.uk/government/publications/local-highways-maintenance-transparency-reports",
+      "measure": "Potholes filled or repaired as reported by each local highway authority",
+      "unit": "potholes",
+      "frequency": "annual",
+      "geography": "England"
+    },
+    "baseline": {
+      "value": null,
+      "period": "2023-24 financial year",
+      "note": "No national count of potholes repaired was published before 4 July 2024: DfT road condition statistics measure carriageway condition, not repairs. Council transparency reports began after the pledge and use differing local definitions of a pothole. Administrative data, not official statistics."
+    },
+    "target": {
+      "comparator": ">=",
+      "value": 1000000,
+      "description": "At least one million more potholes repaired in each financial year than in the baseline year, in every year of the Parliament."
+    },
+    "deadline": {
+      "date": "2029-07-09",
+      "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022 (s. 4: 'a Parliament dissolves at the beginning of the day that is the fifth anniversary of the day on which it first met'; the 59th Parliament first met on 9 July 2024). 'Each year of the next parliament': every financial year from 2025-26 is tested."
+    },
+    "trajectory": "none",
+    "rationale": "The DfT-required council reports are the only England-wide source that counts repairs. The test is weak and the page must say so: there is no pre-pledge national baseline; councils define and count potholes differently (depth and width thresholds, patching versus single repairs); and 'additional' is relative to an unpublished counterfactual.",
+    "alternatives": [
+      {
+        "metric": "DfT Road conditions in England (RDC0120 etc.)",
+        "whyNotChosen": "Official statistics, but they measure road condition, not potholes fixed."
+      },
+      {
+        "metric": "Asphalt Industry Alliance ALARM survey",
+        "whyNotChosen": "Industry survey extrapolated to England and Wales; not official."
+      }
+    ],
+    "collector": {
+      "status": "missing"
+    }
+  },
+  "related": [],
+  "lock": {
+    "state": "proposed"
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://archive.org/download/labour-manifesto-ge-2024/Labour-Party-manifesto-2024.pdf",
+    "on": "2026-12-13",
+    "notes": "Matched word for word against the text layer (pdftotext -raw, story order) of the 8,128,701-byte, 136-page PDF (md5 bf109354ec82a520a0d8dd98b4c970ae; PDF metadata title 'Change  Labour Party Manifesto 2024', modified 2024-06-13) held by the Internet Archive item labour-manifesto-ge-2024; printed page numbers equal PDF page numbers. labour.org.uk and web.archive.org could not be reached from this environment on 2026-12-13."
+  }
+}

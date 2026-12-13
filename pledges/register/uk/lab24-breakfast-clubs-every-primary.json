@@ -1,0 +1,28 @@
+{
+  "id": "lab24-breakfast-clubs-every-primary",
+  "government": "uk",
+  "title": "Free breakfast clubs in every primary school",
+  "topic": "education",
+  "geography": "England",
+  "type": "action",
+  "source": {
+    "document": "labour-manifesto-2024",
+    "location": "p. 84 (summary on p. 75; costed on p. 127)",
+    "quote": "Breakfast clubs improve behaviour, attendance, and learning. Labour will fund free breakfast clubs in every primary school, accessible to all children."
+  },
+  "test": {
+    "doneWhen": "Every state-funded primary school in England is funded and required to offer a free breakfast club open to all its pupils: the statutory duty is commenced for all primary schools and DfE funding is allocated to all of them, not only to early-adopter schools.",
+    "evidence": "Commencement regulations for the breakfast club duty on legislation.gov.uk (Children's Wellbeing and Schools Bill, as enacted); DfE funding allocations and guidance on GOV.UK; DfE published counts of schools running funded clubs. Exemptions granted to schools should be counted and reported, not ignored.",
+    "notes": "Kept as an action because no official series before the pledge counts schools offering free breakfast clubs. School funding is devolved, so England only."
+  },
+  "related": [],
+  "lock": {
+    "state": "proposed"
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://archive.org/download/labour-manifesto-ge-2024/Labour-Party-manifesto-2024.pdf",
+    "on": "2026-12-13",
+    "notes": "Matched word for word against the text layer (pdftotext -raw, story order) of the 8,128,701-byte, 136-page PDF (md5 bf109354ec82a520a0d8dd98b4c970ae; PDF metadata title 'Change  Labour Party Manifesto 2024', modified 2024-06-13) held by the Internet Archive item labour-manifesto-ge-2024; printed page numbers equal PDF page numbers. labour.org.uk and web.archive.org could not be reached from this environment on 2026-12-13."
+  }
+}
