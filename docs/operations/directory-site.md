@@ -7,9 +7,27 @@ removed.
 
 - Data: `app/lib/govDataDirectory.ts` (shared with the app's `/find-data/` page).
 - Renderer: `directory/render.mjs`, CLI `directory/build.mjs` (Node 24+).
-- Output: `directory/dist/` — `index.html`, `404.html`, `robots.txt`,
-  `sitemap.xml`, `_headers` (CSP, no third-party requests), `_redirects`.
-- Tests: `tests/unit/directorySite.test.ts`.
+- Output: `directory/dist/` — `index.html`, `404.html`, `favicon.svg`,
+  `og.png`, `apple-touch-icon.png`, `directory.json` and `directory.csv` (the
+  whole list as open data), `robots.txt`, `sitemap.xml`, `_headers` (HSTS, and a
+  CSP whose `script-src` is the SHA-256 of the one inline script, so no
+  third-party or injected script can run) and `_redirects`.
+- Share card and touch icon: committed PNGs in `directory/assets/`, drawn by
+  `directory/og.mjs` with Playwright Chromium. Rerun it when the brand or the
+  headline counts change (`CHROMIUM_PATH=/path/to/chromium node directory/og.mjs`
+  if the pinned browser is not installed).
+- Look: "liquid glass" surfaces ported from
+  [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass) (MIT;
+  the attribution sits in the page's CSS) to plain CSS. Chromium also gets an
+  SVG displacement filter for rim refraction on the masthead and finder. Every
+  glass surface keeps a tint opaque enough for 4.5:1 text contrast, and turns
+  solid under `prefers-reduced-transparency` and `prefers-contrast: more`.
+- Finder: search with synonyms and one-typo tolerance, nation, access route
+  (API, Download, Map, Dashboard, Request) and official-only filters, all kept in
+  the URL (`?q=&nation=&access=&official=1`).
+- Tests: `tests/unit/directorySite.test.ts`, `tests/unit/directoryWorker.test.ts`,
+  and `npm run directory:check` (builds, serves the Pages worker with its real
+  headers and drives it in Chromium: CSP, filters, layout, target sizes, axe).
 
 ## Deploy
 

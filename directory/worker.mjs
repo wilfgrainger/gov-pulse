@@ -11,6 +11,10 @@ const TYPES = {
   html: "text/html; charset=utf-8",
   txt: "text/plain; charset=utf-8",
   xml: "application/xml; charset=utf-8",
+  svg: "image/svg+xml",
+  json: "application/json; charset=utf-8",
+  csv: "text/csv; charset=utf-8",
+  png: "image/png",
 };
 
 export function parseHeaders(text) {
@@ -35,7 +39,9 @@ export function renderWorker(files) {
   const pages = {};
   for (const [name, body] of Object.entries(files)) {
     if (name.startsWith("_")) continue;
-    pages[`/${name}`] = { body, type: TYPES[name.split(".").pop()] ?? "application/octet-stream" };
+    const type = TYPES[name.split(".").pop()] ?? "application/octet-stream";
+    // Binary files (Buffer/Uint8Array) are embedded as base64 and decoded once at startup.
+    pages[`/${name}`] = typeof body === "string" ? { body, type } : { base64: Buffer.from(body).toString("base64"), type };
   }
   const headers = parseHeaders(files._headers ?? "");
   const redirects = parseRedirects(files._redirects ?? "");
@@ -43,6 +49,7 @@ export function renderWorker(files) {
 const PAGES = ${JSON.stringify(pages)};
 const HEADERS = ${JSON.stringify(headers)};
 const REDIRECTS = ${JSON.stringify(redirects)};
+for (const page of Object.values(PAGES)) if (page.base64) page.body = Uint8Array.from(atob(page.base64), (c) => c.charCodeAt(0));
 
 export default {
   async fetch(request) {
@@ -57,7 +64,7 @@ export default {
     const served = page ?? PAGES["/404.html"];
     return new Response(request.method === "HEAD" ? null : served.body, {
       status: page ? 200 : 404,
-      headers: { ...HEADERS, "content-type": served.type, "cache-control": "public, max-age=300" },
+      headers: { ...HEADERS, "content-type": served.type, "cache-control": page ? "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400" : "public, max-age=300" },
     });
   },
 };
