@@ -28,7 +28,8 @@
     "directory:build": "node directory/build.mjs",
     "directory:check": "node directory/build.mjs && node tests/directory/browser-check.mjs",
     "build:prepare": "node scripts/generate-build-snapshot-module.mjs && node scripts/generate-social-cards.mjs",
-    "test:release": "node scripts/release-smoke.mjs"
+    "test:release": "node scripts/release-smoke.mjs",
+    "pledges:check": "node scripts/check-pledges.mjs"
   },
   "dependencies": {
     "next": "^16.4.5",
