@@ -230,7 +230,7 @@ for (const vp of viewports) {
       const colorScheme = path === "/promises/" || vp.width === 390 ? "dark" : "light";
       const label = `${ctx} ${path} ${vp.width} ${colorScheme}`;
       const { ctx: pctx, page, errors } = await open(label, { viewport: { width: vp.width, height: vp.height }, isMobile: vp.isMobile ?? false, hasTouch: vp.hasTouch ?? false, colorScheme }, path);
-      const overflow = await page.evaluate(() => [...document.querySelectorAll("main *")].filter((el) => !el.closest(".chart-scroll") && el.getBoundingClientRect().right > window.innerWidth + 1).slice(0, 3).map((el) => `${el.tagName.toLowerCase()}.${[...el.classList].join(".")}`));
+      const overflow = await page.evaluate(() => [...document.querySelectorAll("main *")].filter((el) => !el.closest(".chart-scroll, .table-wrap") && el.getBoundingClientRect().right > window.innerWidth + 1).slice(0, 3).map((el) => `${el.tagName.toLowerCase()}.${[...el.classList].join(".")}`));
       for (const o of overflow) fail(label, `element wider than the viewport: ${o}`);
       const tiny = await page.evaluate(() => [...new Set([...document.querySelectorAll("main p, main li, main td, main th, main dd, main dt, main .badge, main small")].filter((el) => el.textContent.trim() && parseFloat(getComputedStyle(el).fontSize) < 12).map((el) => `${el.tagName.toLowerCase()} ${getComputedStyle(el).fontSize}`))]);
       for (const t of tiny) fail(label, `text under 12px: ${t}`);

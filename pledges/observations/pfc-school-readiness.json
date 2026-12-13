@@ -1,0 +1,29 @@
+{
+  "pledge": "pfc-school-readiness",
+  "retrieved": "2026-12-13",
+  "baselineDate": "2024-08-31",
+  "points": [
+    {
+      "period": "2023/24 academic year",
+      "date": "2024-08-31",
+      "value": 67.7,
+      "published": "2024-11-28",
+      "source": "https://explore-education-statistics.service.gov.uk/find-statistics/early-years-foundation-stage-profile-results/2023-24"
+    },
+    {
+      "period": "2024/25 academic year",
+      "date": "2025-08-31",
+      "value": 68.3,
+      "published": "2025-11-27",
+      "source": "https://explore-education-statistics.service.gov.uk/find-statistics/early-years-foundation-stage-profile-results/2024-25"
+    },
+    {
+      "period": "2025/26 academic year",
+      "date": "2026-08-31",
+      "value": 72.3,
+      "published": "2026-10-22",
+      "source": "https://explore-education-statistics.service.gov.uk/find-statistics/early-years-foundation-stage-profile-results/2025-26"
+    }
+  ],
+  "notes": "Percentage of children with a good level of development, England, all children (headline measure). Values checked on 2026-12-13 against the headline figures on each DfE release page and against the latest vintage in the EES API data set 'Headline measures by child characteristics' (version 1.1, published 22 October 2026, national, total): 67.677% (2023/24), 68.297% (2024/25), 72.308% (2025/26), so no revision to one decimal place. 2025/26 is the cohort assessed in summer 2026. The test's deadline cohort is 2027/28 (expected around late 2028). Comparable series starts in 2021/22 (65.2%)."
+}

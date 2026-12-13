@@ -37,10 +37,20 @@ editor settles them, records the reason in the pledge file and then locks it.
 10. **Living standards.** The paper names no comparison point; the proposed
    test is 2024 Q2 to 2029 Q2 within one vintage, which ONS revises heavily.
 
+## Series problems
+
+- **Neighbourhood police, manifesto version.** The 2023 baseline is not
+  comparable after the Home Office revalidated function data from 2024; the
+  pledge shows as unavailable (`seriesBreak`) until a comparable baseline is
+  chosen.
+- **40,000 appointments.** NHS England's "additional elective activity" series
+  appears to have stopped after the year to June 2025. A replacement series is
+  needed for later years.
+- **Potholes.** DfT publishes no national count; only council-level
+  transparency reports.
+
 ## Values still to confirm by hand
 
-- RTT 18-week baseline (`pfc-rtt-18-weeks`): NHS England blocks scripted
-  downloads.
 - Dental and mental health workforce baselines: NHS England Digital blocks
   scripted downloads.
 

@@ -1,0 +1,7 @@
+{
+  "pledge": "lab24-mental-health-8500-staff",
+  "retrieved": "2026-12-13",
+  "baselineDate": "2024-03-31",
+  "points": [],
+  "notes": "No point confirmed. NHS Workforce Statistics are published only by NHS England Digital (digital.nhs.uk and files.digital.nhs.uk), which refused automated requests on 2026-12-13 (HTTP 403, including via WebFetch); GOV.UK release pages link only to digital.nhs.uk, and the House of Commons Library also refused requests. baselineDate assumes the March 2024 reference month named in the register's baseline period. Context, not used as a value: a DHSC press release of 30 April 2026 ('Key target hit with 8,500 extra mental health workers in the NHS', gov.uk) says the pledge was met, measured 'since the end of June 2024', a later baseline than the register's; it quotes no series value. To fill: read the mental health services FTE (all staff groups, NHS trusts and core organisations) for each month from the NHS Workforce Statistics data tables by hand."
+}

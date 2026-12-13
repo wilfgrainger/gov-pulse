@@ -62,6 +62,12 @@ describe("pledge status", () => {
     expect(r.baselineFrom).toBe("latest-release");
   });
 
+  it("reports a series break as unavailable rather than judging across it", () => {
+    const r = computeStatus(pledge(rising), { ...obs([{ period: "p", date: "2027-01-01", value: 10 }]), seriesBreak: "Data withdrawn and revised." });
+    expect(r.status).toBe("unavailable");
+    expect(r.reason).toMatch(/withdrawn/);
+  });
+
   it("actions and vague pledges", () => {
     const action = { id: "a", type: "action", test: { doneWhen: "Act in force" } };
     expect(computeStatus(action, { done: true, events: [{ date: "2025-01-01", description: "x", evidence: "https://x" }] }).status).toBe("achieved");

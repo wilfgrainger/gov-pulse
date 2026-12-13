@@ -156,6 +156,7 @@ export function validateObservations(observations, pledges) {
     if (o.pledge !== id) errors.push(`${where}: pledge must equal the file name`);
     if (!isDate(o.retrieved)) errors.push(`${where}: retrieved must be YYYY-MM-DD`);
     if (p.type === "vague") errors.push(`${where}: vague pledges take no observations`);
+    if (o.seriesBreak !== undefined && !text(o.seriesBreak)) errors.push(`${where}: seriesBreak must explain the break`);
     if (p.type === "measurable") {
       if (!isDate(o.baselineDate)) errors.push(`${where}: baselineDate (end of the baseline period) is required`);
       if (!Array.isArray(o.points)) { errors.push(`${where}: points must be an array`); continue; }

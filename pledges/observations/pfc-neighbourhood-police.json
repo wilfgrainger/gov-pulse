@@ -1,0 +1,33 @@
+{
+  "pledge": "pfc-neighbourhood-police",
+  "retrieved": "2026-12-13",
+  "baselineDate": "2025-03-31",
+  "points": [
+    {
+      "period": "31 March 2025",
+      "date": "2025-03-31",
+      "value": 17174.9,
+      "published": "2026-07-22",
+      "source": "https://assets.publishing.service.gov.uk/media/6a58d9bf3ae256c99b702f1b/police-workforce-mar26-neighbourhood-policing-tables-220726.ods",
+      "note": "Programme baseline (Table NHP1 and NHP6, England and Wales: 17,174.95 FTE = 11,104.37 officers + 6,070.57 PCSOs). Fixed as first published in the 30 September 2025 release (28 January 2026)."
+    },
+    {
+      "period": "30 September 2025",
+      "date": "2025-09-30",
+      "value": 19535.9,
+      "firstValue": 19558.2,
+      "published": "2026-07-22",
+      "source": "https://assets.publishing.service.gov.uk/media/6a58d9bf3ae256c99b702f1b/police-workforce-mar26-neighbourhood-policing-tables-220726.ods",
+      "note": "Table NHP6 (latest vintage): 13,291.39 officers + 6,244.46 PCSOs, including trainees destined for neighbourhood roles. First published 28 January 2026 as 19,558.17 FTE (Table NHP3, police-workforce-sep25-neighbourhood-policing-tables-280126.ods); revised after South Yorkshire Police corrected a PCSO counting error (NHP6 note 7)."
+    },
+    {
+      "period": "31 March 2026",
+      "date": "2026-03-31",
+      "value": 20988.8,
+      "published": "2026-07-22",
+      "source": "https://assets.publishing.service.gov.uk/media/6a58d9bf3ae256c99b702f1b/police-workforce-mar26-neighbourhood-policing-tables-220726.ods",
+      "note": "Table NHP3: 14,598.73 officers + 6,390.03 PCSOs, of which 472 FTE in training destined for neighbourhood policing. Growth on baseline 3,813.8 FTE (Table NHP4)."
+    }
+  ],
+  "notes": "Home Office neighbourhood policing data tables (official statistics), England and Wales, FTE police officers and PCSOs in CIPFA POA function 1a plus those in training destined for neighbourhood roles. Read from the ODS files on assets.publishing.service.gov.uk on 2026-12-13. Values rounded to one decimal place from the unrounded table values. The register's baseline.value (17,175) matches the 31 March 2025 point. Next update (30 September 2026) is due January 2027. Special constables are not included (see the pledge's rationale)."
+}

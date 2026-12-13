@@ -22,9 +22,11 @@
       "geography": "England"
     },
     "baseline": {
-      "value": null,
+      "value": 58.5,
       "period": "September 2024 (latest month published before 5 December 2024)",
-      "note": "Not confirmed. NHS England's statistics pages returned an empty HTTP 202 response to automated retrieval from this environment on 2026-12-13, so the value could not be read from the publisher. Fill from the September 2024 RTT statistical press notice or full extract on the series page, with its publication date, before locking. The document gives no numeric starting value (Figure 5 is a chart only)."
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2024/11/Sep24-RTT-SPN-Publication-PDF-387K-05682.pdf",
+      "published": "2024-11-14",
+      "note": "NHS England, 'Statistical Press Notice: NHS referral to treatment (RTT) waiting times data, September 2024' (Thursday 14 November 2024): 'In 58.5% of cases the patient had been waiting up to 18 weeks' (main findings, including estimates for missing trusts). Read from the PDF on 2026-12-13. The value is unchanged in Table 2 of the March 2026 notice (14 May 2026). The October 2024 figure (58.9%) was published on 12 December 2024, after the document, so September 2024 remains the latest month published before 5 December 2024. The document gives no numeric starting value (Figure 5 is a chart only)."
     },
     "target": {
       "comparator": ">=",

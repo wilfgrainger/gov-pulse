@@ -64,6 +64,9 @@ export function computeStatus(pledge, obs) {
   const test = pledge.test;
   const unit = test.series?.unit;
   if (!obs || !obs.baselineDate) return { status: "unavailable", reason: "No official figures have been recorded against this test yet." };
+  // A break in the series (redefinition, withdrawn data) means the baseline and
+  // later figures cannot be compared: unavailable, never a misleading verdict.
+  if (obs.seriesBreak) return { status: "unavailable", reason: `The official series changed after the baseline, so progress cannot be judged fairly: ${obs.seriesBreak}` };
   // Revisions: when the latest release also publishes the baseline period,
   // compare like with like (same vintage) rather than with the first estimate.
   const sameVintage = (obs.points ?? []).find((p) => p.date === obs.baselineDate);

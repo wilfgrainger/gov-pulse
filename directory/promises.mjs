@@ -121,7 +121,7 @@ function renderTable(obs, unit) {
   const points = (obs?.points ?? []).slice().sort((a, b) => b.date.localeCompare(a.date));
   if (!points.length) return "";
   const revised = points.some((p) => typeof p.firstValue === "number");
-  return `<section class="panel lg" aria-labelledby="h-table"><h2 id="h-table">Every figure we use</h2><div class="table-wrap"><table>
+  return `<section class="panel lg" aria-labelledby="h-table"><h2 id="h-table">Every figure we use</h2><div class="table-wrap" tabindex="0" role="region" aria-label="Table of figures, scrolls sideways on small screens"><table>
 <thead><tr><th scope="col">Period</th><th scope="col">Value <small>(${e(unit)})</small></th>${revised ? '<th scope="col">First published as</th>' : ""}<th scope="col">Published</th><th scope="col">Source</th></tr></thead><tbody>
 ${points.map((p) => `<tr><td>${e(p.period)}${p.note ? `<br><small>${e(p.note)}</small>` : ""}</td><td class="num">${e(formatValue(p.value, unit))}</td>${revised ? `<td class="num">${typeof p.firstValue === "number" ? e(formatValue(p.firstValue, unit)) : "—"}</td>` : ""}<td class="num">${e(p.published)}</td><td><a href="${e(p.source)}" rel="noopener noreferrer">${e(new URL(p.source).hostname.replace(/^www\./, ""))}</a></td></tr>`).join("\n")}
 </tbody></table></div>${obs.notes ? `<p>${e(obs.notes)}</p>` : ""}</section>`;

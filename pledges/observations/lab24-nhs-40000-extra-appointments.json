@@ -1,0 +1,7 @@
+{
+  "pledge": "lab24-nhs-40000-extra-appointments",
+  "retrieved": "2026-12-13",
+  "baselineDate": "2024-06-30",
+  "points": [],
+  "notes": "No point confirmed. The series (NHS England, 'Additional elective operations, appointments and tests', official statistics from April 2025) is published only on england.nhs.uk and NHS England Digital, which blocked automated retrieval on 2026-12-13 (HTTP 202 empty / 403); GOV.UK release pages for each edition (to December 2024 through to June 2025) link only to the NHS England page. No figure was copied from press releases or secondary reports. Important for the test: per GOV.UK listings the last edition is 'to June 2025' (11 September 2025), and search snippets of the NHS England page indicate the publication was discontinued after the full 12 months since the election; NHS England's note 'Alternative sources of information on additional appointments' (england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/09/, read 2026-12-13) points users to HES Monthly Activity (Specific Acute ordinary and day case electives, first attendances seen) and diagnostic waiting times activity as proxies. So at most one test year (July 2024 to June 2025) exists in the chosen series; later years need an editor's decision on a replacement series. To fill: read the June 2025 v2 workbook from the Recovery of Elective Activity page by hand."
+}

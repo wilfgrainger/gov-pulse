@@ -13,18 +13,20 @@
   "test": {
     "metric": "Additional urgent NHS dental courses of treatment in England per financial year, compared with the last full year before the pledge",
     "series": {
-      "publisher": "NHS England",
+      "publisher": "NHS Business Services Authority",
       "title": "NHS Dental Statistics for England",
-      "url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-dental-statistics",
+      "url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
       "measure": "Courses of treatment in the urgent band delivered under NHS primary care dental contracts",
       "unit": "courses of treatment",
       "frequency": "annual",
       "geography": "England"
     },
     "baseline": {
-      "value": null,
+      "value": 3785951,
       "period": "2022-23 (annual NHS Dental Statistics published in August 2023, the latest annual edition before 4 July 2024)",
-      "note": "Not fetched: digital.nhs.uk refused automated requests (HTTP 403) on 2026-12-13. Take the urgent courses of treatment figure for 2022-23 from the publisher. If 2023-24 is used instead (published after 4 July 2024) say so, because it is the year immediately before delivery began."
+      "source": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_contract_national_overview_25_26_v001.xlsx",
+      "published": "2026-08-27",
+      "note": "Urgent band courses of treatment, England, 2022-23, latest vintage (Table_1a_i, NHS Dental Statistics for England 2025/26, NHSBSA, 27 August 2026). The edition named in the period (NHS England, August 2023) could not be read: digital.nhs.uk refused automated requests (HTTP 403) on 2026-12-13. Later editions agree to within two courses: 3,785,953 (NHSBSA, 22 August 2024) and 3,785,952 (28 August 2025). Replace with the August 2023 figure if an editor confirms it differs."
     },
     "target": {
       "comparator": ">=",
@@ -35,8 +37,8 @@
       "date": "2029-07-09",
       "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022 (s. 4: 'a Parliament dissolves at the beginning of the day that is the fifth anniversary of the day on which it first met'; the 59th Parliament first met on 9 July 2024). No date is stated; the costing treats it as an annual amount, so every financial year from 2025-26 to the end of the Parliament is tested."
     },
-    "trajectory": "none",
-    "rationale": "Urgent courses of treatment are the official count closest to 'urgent dental appointments' and cover all NHS dental contracts in England. Ambiguities: (1) 'more' than what is not stated (we use the last full pre-pledge year); (2) an appointment is not the same as a course of treatment, and urgent care can also be delivered in NHS 111 and dental access centres outside this series; (3) NHS England's implementation (contract changes from April 2025 requiring dedicated urgent slots) may be reported on a different administrative count than the statistics.",
+    "trajectory": "each-period",
+    "rationale": "Urgent courses of treatment are the official count closest to 'urgent dental appointments' and cover all NHS dental contracts in England. Ambiguities: (1) 'more' than what is not stated (we use the last full pre-pledge year); (2) an appointment is not the same as a course of treatment, and urgent care can also be delivered in NHS 111 and dental access centres outside this series; (3) NHS England's implementation (contract changes from April 2025 requiring dedicated urgent slots) may be reported on a different administrative count than the statistics. Trajectory is 'each-period' because the costing table says '700,000 urgent appointments every year': every financial year from 2025-26 must be at least 700,000 above the baseline year.",
     "alternatives": [
       {
         "metric": "NHS England management information on urgent dental appointments delivered under the 2025-26 contract changes",
