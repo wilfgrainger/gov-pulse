@@ -55,10 +55,12 @@ const docShort = (doc) => (doc.kind.includes("manifesto") ? `${doc.author} manif
 // Units are shown once beside each chart and table, so values carry only % or £.
 export function formatValue(value, unit = "") {
   if (typeof value !== "number" || !Number.isFinite(value)) return "Not available";
-  const n = Math.abs(value) >= 1000 ? Math.round(value).toLocaleString("en-GB") : (Math.round(value * 10) / 10).toLocaleString("en-GB", { maximumFractionDigits: 1 });
-  if (/^(percent|%)/i.test(unit)) return `${n}%`;
-  if (/^(£|gbp|pounds)/i.test(unit)) return `£${n}`;
-  return n;
+  const a = Math.abs(value);
+  const n = a >= 1000 ? Math.round(a).toLocaleString("en-GB") : (Math.round(a * 10) / 10).toLocaleString("en-GB", { maximumFractionDigits: 1 });
+  const sign = value < 0 ? "−" : "";
+  if (/^(percent|%)/i.test(unit)) return `${sign}${n}%`;
+  if (/^(£|gbp|pounds)/i.test(unit)) return `${sign}£${n}`;
+  return `${sign}${n}`;
 }
 
 function badge(status) {

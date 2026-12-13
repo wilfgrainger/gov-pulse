@@ -41,7 +41,17 @@ Check it with `node scripts/check-pledges.mjs` (also run by the unit tests).
 `not-measurable`. For `linear` trajectories, on/off track compares the latest
 official value with the straight line from baseline to target at the
 deadline, and the page shows both lines. `none` means only the final outcome
-is judged (for example, a target that legitimately back-loads).
+is judged (for example, a target that legitimately back-loads);
+`each-period` means every published period must meet the target (annual
+flows, rate locks).
+
+A target stated as a change ("8,500 more staff", "700,000 more a year") sets
+`target.relativeTo: "baseline"`, so the official total minus the baseline is
+judged, never the total itself. When the latest release also publishes the
+baseline period, that same-release value is used as the baseline. An
+observation file may declare `seriesBreak` (with the reason) when the series
+changed so that the baseline and later figures cannot be compared; the
+pledge is then shown as unavailable rather than judged.
 
 ## Files
 

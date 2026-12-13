@@ -29,14 +29,15 @@
     "target": {
       "comparator": ">=",
       "value": 8500,
-      "description": "At least 8,500 more FTE mental health staff than at baseline by the end of the Parliament ('through our first term')."
+      "description": "At least 8,500 more FTE mental health staff than at baseline by the end of the Parliament ('through our first term').",
+      "relativeTo": "baseline"
     },
     "deadline": {
       "date": "2029-07-09",
       "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022 (s. 4: 'a Parliament dissolves at the beginning of the day that is the fifth anniversary of the day on which it first met'; the 59th Parliament first met on 9 July 2024). 'Through our first term' read as by the end of this Parliament."
     },
     "trajectory": "linear",
-    "rationale": "NHS Workforce Statistics are the official monthly count of NHS staff in mental health services in England. Ambiguities: (1) the pledge does not say FTE or headcount, and NHS England does not publish headcount for this breakdown; (2) it says staff 'to treat children and adults', but the Labour costing assumed around 42% would be non-clinical support staff, so all-staff and clinical-only counts can differ; (3) net change can hide recruitment offset by leavers; (4) staff outside NHS trusts (GP practices, voluntary sector, local authorities) are not counted. Geography: NHS mental health is devolved and the costing adds Barnett consequentials, so this is an England pledge.",
+    "rationale": "NHS Workforce Statistics are the official monthly count of NHS staff in mental health services in England. Ambiguities: (1) the pledge does not say FTE or headcount, and NHS England does not publish headcount for this breakdown; (2) it says staff 'to treat children and adults', but the Labour costing assumed around 42% would be non-clinical support staff, so all-staff and clinical-only counts can differ; (3) net change can hide recruitment offset by leavers; (4) staff outside NHS trusts (GP practices, voluntary sector, local authorities) are not counted. Geography: NHS mental health is devolved and the costing adds Barnett consequentials, so this is an England pledge. The target is a change from the baseline, so it is judged on the official total minus the baseline (target.relativeTo), never on the total itself.",
     "alternatives": [
       {
         "metric": "Professionally qualified clinical staff in mental health services, FTE",

@@ -45,10 +45,12 @@ export function requiredAt(test, baselineDate, date) {
 }
 
 export function fmtValue(v, unit = "") {
-  const n = Math.abs(v) >= 1000 ? Math.round(v).toLocaleString("en-GB") : String(Math.round(v * 100) / 100);
-  if (/^(percent|%)/i.test(unit)) return `${n}%`;
-  if (/^(£|gbp|pounds)/i.test(unit)) return `£${n}`;
-  return n;
+  const a = Math.abs(v);
+  const n = a >= 1000 ? Math.round(a).toLocaleString("en-GB") : String(Math.round(a * 100) / 100);
+  const sign = v < 0 ? "−" : "";
+  if (/^(percent|%)/i.test(unit)) return `${sign}${n}%`;
+  if (/^(£|gbp|pounds)/i.test(unit)) return `${sign}£${n}`;
+  return `${sign}${n}`;
 }
 
 export function computeStatus(pledge, obs) {
@@ -75,21 +77,26 @@ export function computeStatus(pledge, obs) {
   if (!points.length) return { status: "unavailable", reason: "No official figure has been published since the baseline." };
   const latest = points.at(-1);
   const final = time(latest.date) >= time(test.deadline.date) - DAY;
-  const needsBaseline = ["increase", "decrease"].includes(test.target.comparator) || test.trajectory === "linear";
+  const relative = test.target.relativeTo === "baseline";
+  const needsBaseline = relative || ["increase", "decrease"].includes(test.target.comparator) || test.trajectory === "linear";
   if (needsBaseline && typeof baseline !== "number") return { status: "unavailable", reason: "The baseline figure is not confirmed, so progress cannot be judged.", latest };
 
   const base = { latest, baseline: baseline ?? null, baselineFrom: sameVintage ? "latest-release" : "register", target: test.target, deadline: test.deadline.date, points: points.length };
 
+  // relativeTo "baseline": the target is a change from the baseline (e.g. "700,000 more a year").
+  const judged = (v) => (relative ? v - baseline : v);
+  const change = (p) => (relative ? ` (${fmtValue(Math.abs(p.value - baseline), unit)} ${p.value >= baseline ? "above" : "below"} the baseline)` : "");
+
   if (test.trajectory === "each-period") {
-    const failing = points.filter((p) => !meets(p.value, test.target, baseline));
+    const failing = points.filter((p) => !meets(judged(p.value), test.target, baseline));
     if (failing.length) {
-      const list = failing.map((p) => p.period).join(", ");
+      const list = failing.map((p) => `${p.period}${change(p)}`).join(", ");
       return { ...base, status: final ? "missed" : "off-track", failing: failing.map((p) => p.period), reason: `The target (${test.target.description}) was not met in ${list}.` };
     }
-    return { ...base, status: final ? "achieved" : "on-track", reason: `Every published period so far meets the target (${test.target.description}).` };
+    return { ...base, status: final ? "achieved" : "on-track", reason: `Every published period so far meets the target (${test.target.description}). Latest: ${latest.period}${change(latest)}.` };
   }
 
-  const met = meets(latest.value, test.target, baseline);
+  const met = meets(judged(latest.value), test.target, baseline);
   if (final) return { ...base, status: met ? "achieved" : "missed", reason: `${latest.period}: ${fmtValue(latest.value, unit)} against a target of ${test.target.description}.` };
 
   if (test.trajectory === "linear" && test.target.value !== undefined && ["<=", ">=", "=="].includes(test.target.comparator)) {

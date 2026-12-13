@@ -29,14 +29,15 @@
     "target": {
       "comparator": ">=",
       "value": 1000000,
-      "description": "At least one million more potholes repaired in each financial year than in the baseline year, in every year of the Parliament."
+      "description": "At least one million more potholes repaired in each financial year than in the baseline year, in every year of the Parliament.",
+      "relativeTo": "baseline"
     },
     "deadline": {
       "date": "2029-07-09",
       "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022 (s. 4: 'a Parliament dissolves at the beginning of the day that is the fifth anniversary of the day on which it first met'; the 59th Parliament first met on 9 July 2024). 'Each year of the next parliament': every financial year from 2025-26 is tested."
     },
     "trajectory": "each-period",
-    "rationale": "The DfT-required council reports are the only England-wide source that counts repairs. The test is weak and the page must say so: there is no pre-pledge national baseline; councils define and count potholes differently (depth and width thresholds, patching versus single repairs); and 'additional' is relative to an unpublished counterfactual. Trajectory is 'each-period' because the pledge covers 'each year of the next parliament': every financial year must show at least one million more repairs than the baseline year.",
+    "rationale": "The DfT-required council reports are the only England-wide source that counts repairs. The test is weak and the page must say so: there is no pre-pledge national baseline; councils define and count potholes differently (depth and width thresholds, patching versus single repairs); and 'additional' is relative to an unpublished counterfactual. Trajectory is 'each-period' because the pledge covers 'each year of the next parliament': every financial year must show at least one million more repairs than the baseline year. The target is a change from the baseline, so it is judged on the official total minus the baseline (target.relativeTo), never on the total itself.",
     "alternatives": [
       {
         "metric": "DfT Road conditions in England (RDC0120 etc.)",

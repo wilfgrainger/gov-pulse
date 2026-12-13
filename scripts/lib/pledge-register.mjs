@@ -68,6 +68,8 @@ function checkMeasurable(test, where, errors) {
     if (!COMPARATORS.includes(t.comparator)) errors.push(`${where}: target.comparator must be one of ${COMPARATORS.join(", ")}`);
     if ([">=", "<=", "=="].includes(t.comparator) && (typeof t.value !== "number" || !Number.isFinite(t.value))) errors.push(`${where}: target.value must be a number for ${t.comparator}`);
     if (!text(t.description)) errors.push(`${where}: target.description is required`);
+    if (t.relativeTo !== undefined && t.relativeTo !== "baseline") errors.push(`${where}: target.relativeTo may only be "baseline"`);
+    if (t.relativeTo === "baseline" && !["<=", ">=", "=="].includes(t.comparator)) errors.push(`${where}: a relative target needs a numeric comparator`);
   }
   const d = test.deadline;
   if (!d || typeof d !== "object" || !isDate(d.date)) errors.push(`${where}: test.deadline.date (YYYY-MM-DD) is required`);

@@ -31,14 +31,15 @@
     "target": {
       "comparator": ">=",
       "value": 700000,
-      "description": "At least 700,000 more urgent courses of treatment a year than the baseline year. The manifesto text says '700,000 more urgent dental appointments'; the costing table on p. 127 says '700,000 urgent appointments every year', so it is read as an annual flow."
+      "description": "At least 700,000 more urgent courses of treatment a year than the baseline year. The manifesto text says '700,000 more urgent dental appointments'; the costing table on p. 127 says '700,000 urgent appointments every year', so it is read as an annual flow.",
+      "relativeTo": "baseline"
     },
     "deadline": {
       "date": "2029-07-09",
       "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022 (s. 4: 'a Parliament dissolves at the beginning of the day that is the fifth anniversary of the day on which it first met'; the 59th Parliament first met on 9 July 2024). No date is stated; the costing treats it as an annual amount, so every financial year from 2025-26 to the end of the Parliament is tested."
     },
     "trajectory": "each-period",
-    "rationale": "Urgent courses of treatment are the official count closest to 'urgent dental appointments' and cover all NHS dental contracts in England. Ambiguities: (1) 'more' than what is not stated (we use the last full pre-pledge year); (2) an appointment is not the same as a course of treatment, and urgent care can also be delivered in NHS 111 and dental access centres outside this series; (3) NHS England's implementation (contract changes from April 2025 requiring dedicated urgent slots) may be reported on a different administrative count than the statistics. Trajectory is 'each-period' because the costing table says '700,000 urgent appointments every year': every financial year from 2025-26 must be at least 700,000 above the baseline year.",
+    "rationale": "Urgent courses of treatment are the official count closest to 'urgent dental appointments' and cover all NHS dental contracts in England. Ambiguities: (1) 'more' than what is not stated (we use the last full pre-pledge year); (2) an appointment is not the same as a course of treatment, and urgent care can also be delivered in NHS 111 and dental access centres outside this series; (3) NHS England's implementation (contract changes from April 2025 requiring dedicated urgent slots) may be reported on a different administrative count than the statistics. Trajectory is 'each-period' because the costing table says '700,000 urgent appointments every year': every financial year from 2025-26 must be at least 700,000 above the baseline year. The target is a change from the baseline year, so it is judged on the official total minus the baseline (target.relativeTo), never on the total itself.",
     "alternatives": [
       {
         "metric": "NHS England management information on urgent dental appointments delivered under the 2025-26 contract changes",

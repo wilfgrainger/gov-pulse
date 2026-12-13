@@ -62,6 +62,13 @@ describe("pledge status", () => {
     expect(r.baselineFrom).toBe("latest-release");
   });
 
+  it("judges a relative target on the change from the baseline, not the total", () => {
+    const flow = { series: { unit: "count" }, trajectory: "each-period", baseline: { value: 3785951 }, target: { comparator: ">=", value: 700000, relativeTo: "baseline", description: "700,000 more a year" }, deadline: { date: "2029-07-09" } };
+    const r = computeStatus(pledge(flow), obs([{ period: "2025-26", date: "2026-03-31", value: 3966998 }], "2023-03-31"));
+    expect(r.status).toBe("off-track");
+    expect(r.reason).toMatch(/181,047 above the baseline/);
+  });
+
   it("reports a series break as unavailable rather than judging across it", () => {
     const r = computeStatus(pledge(rising), { ...obs([{ period: "p", date: "2027-01-01", value: 10 }]), seriesBreak: "Data withdrawn and revised." });
     expect(r.status).toBe("unavailable");
