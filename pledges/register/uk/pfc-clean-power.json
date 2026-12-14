@@ -57,7 +57,9 @@
       "status": "missing"
     }
   },
-  "related": [],
+  "related": [
+    "lab24-clean-power-2030"
+  ],
   "lock": {
     "state": "proposed"
   },
@@ -66,5 +68,12 @@
     "against": "https://assets.publishing.service.gov.uk/media/6751af4719e0c816d18d1df3/Plan_for_Change.pdf",
     "on": "2026-12-13",
     "notes": "Quote segments separated by ' … ' were each matched verbatim against pdftotext output of the PDF (sha256 f9f12342…b816); page numbers are the printed page numbers (PDF page in brackets)."
-  }
+  },
+  "decisions": [
+    {
+      "on": "2026-12-14",
+      "question": "Should this milestone be held to the manifesto's 100% zero-carbon promise?",
+      "decision": "No. This record tests the milestone on its own words (at least 95% low carbon generation by 2030). The manifesto's promise of zero-carbon electricity is tested separately at 100% and is not replaced by this milestone."
+    }
+  ]
 }

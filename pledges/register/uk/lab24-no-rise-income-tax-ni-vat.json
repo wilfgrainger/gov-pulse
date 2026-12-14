@@ -2,7 +2,8 @@
   "government": "uk",
   "related": [],
   "lock": {
-    "state": "proposed"
+    "state": "locked",
+    "on": "2026-12-14"
   },
   "id": "lab24-no-rise-income-tax-ni-vat",
   "title": "No increase in National Insurance, basic, higher or additional rates of Income Tax, or VAT",
@@ -15,13 +16,13 @@
     "quote": "Labour will not increase taxes on working people, which is why we will not increase National Insurance, the basic, higher, or additional rates of Income Tax, or VAT."
   },
   "test": {
-    "metric": "Number of the named headline rates set above their level in force on 4 July 2024: Income Tax basic (20%), higher (40%) and additional (45%) rates for England, Wales and Northern Ireland; VAT standard rate (20%); Class 1 employee main primary rate (8%); Class 1 employer secondary rate (13.8%); Class 4 self-employed main rate (6%)",
+    "metric": "Number of tax rises in force since 4 July 2024 that take money from working people, directly (a higher rate or a frozen threshold on their own income, savings, property or dividends) or indirectly (a rise on employers that official forecasts say passes through to wages or prices). Each counts only where the route to wallets is explained and sourced. The named headline rates (Income Tax 20/40/45%, VAT 20%, Class 1 employee 8% and employer 13.8%, Class 4 6%) are shown separately on the page.",
     "series": {
       "publisher": "HM Revenue and Customs",
       "title": "Rates and thresholds for employers; Rates and allowances: National Insurance contributions; VAT rates",
       "url": "https://www.gov.uk/government/publications/rates-and-allowances-national-insurance-contributions",
       "measure": "Statutory rates in force for each tax year, read from HMRC rates pages and the Finance Acts / National Insurance Contributions Acts",
-      "unit": "count of rates",
+      "unit": "count of tax rises",
       "frequency": "annual (tax year), plus any in-year change",
       "geography": "UK"
     },
@@ -35,14 +36,14 @@
     "target": {
       "comparator": "<=",
       "value": 0,
-      "description": "None of the named rates higher than on 4 July 2024 at any point before the end of the parliament"
+      "description": "No tax change since 4 July 2024 that takes money from working people, directly or indirectly, before the end of the parliament"
     },
     "deadline": {
       "date": "2029-07-09",
       "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022"
     },
     "trajectory": "each-period",
-    "rationale": "Rates in force are a published legal fact, so this is measurable rather than an action. The pledge names 'National Insurance' without qualification, so employer and self-employed main rates are included as written; the narrower 'working people' (employee-only) reading is recorded as an alternative and the page should show the components separately. Thresholds are excluded: the pledge is about rates, so threshold freezes are context, not a breach. Scottish Income Tax rates on non-savings income are set by the Scottish Parliament and are outside the UK government's pledge. Trajectory 'each-period': the pledge is a lock on rates for the whole Parliament, so every tax year (and any in-year change) must meet the target, not only the position at dissolution.",
+    "rationale": "Rates in force are a published legal fact, so this is measurable rather than an action. The pledge names 'National Insurance' without qualification, so employer and self-employed main rates are included as written; the narrower 'working people' (employee-only) reading is recorded as an alternative and the page should show the components separately. Thresholds are excluded: the pledge is about rates, so threshold freezes are context, not a breach. Scottish Income Tax rates on non-savings income are set by the Scottish Parliament and are outside the UK government's pledge. Trajectory 'each-period': the pledge is a lock on rates for the whole Parliament, so every tax year (and any in-year change) must meet the target, not only the position at dissolution. A rise in a rate the promise locks cannot be undone for the parliament, so the first breach settles the verdict (failureIsFinal).",
     "alternatives": [
       {
         "metric": "Employee-side rates only (Income Tax, VAT, Class 1 primary, Class 4)",
@@ -60,12 +61,25 @@
     "collector": {
       "status": "missing",
       "note": "No collector for statutory tax rates. feeds/tax collects receipts only."
-    }
+    },
+    "failureIsFinal": true
   },
   "verification": {
     "quoteVerified": true,
     "against": "https://www.government-transformation.com/hubfs/Labour%20Party%20Manifeto.pdf",
     "on": "2026-12-13",
     "notes": "Matched verbatim (whitespace-normalised) against pdftotext output of PDF page 21 of the 136-page copy downloaded from the 'against' URL; its text is word-for-word identical to the 13 June 2024 PDF recorded in documents/labour-manifesto-2024.json. labour.org.uk (bot challenge) and the Wayback copy (connection reset) could not be fetched from this environment."
-  }
+  },
+  "decisions": [
+    {
+      "on": "2026-12-14",
+      "question": "Does the rise in employer National Insurance count against 'will not increase National Insurance'?",
+      "decision": "Yes. The promise says National Insurance without qualification, and employer contributions are National Insurance. The rise from 6 April 2025 breaks it."
+    },
+    {
+      "on": "2026-12-14",
+      "question": "Which other tax changes count?",
+      "decision": "Every tax change since 4 July 2024 that takes money from working people's pockets, directly or indirectly, where the route can be explained and sourced. Each is listed with how it reaches wallets and its official source. Changes to the rates the promise names are marked as such."
+    }
+  ]
 }

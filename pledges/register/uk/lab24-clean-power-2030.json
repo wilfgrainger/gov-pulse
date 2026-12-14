@@ -4,7 +4,8 @@
     "pfc-clean-power"
   ],
   "lock": {
-    "state": "proposed"
+    "state": "locked",
+    "on": "2026-12-14"
   },
   "id": "lab24-clean-power-2030",
   "title": "Zero-carbon electricity by 2030",
@@ -64,5 +65,12 @@
     "against": "https://www.government-transformation.com/hubfs/Labour%20Party%20Manifeto.pdf",
     "on": "2026-12-13",
     "notes": "Matched verbatim (whitespace-normalised) against pdftotext output of PDF page 13 of the 136-page copy downloaded from the 'against' URL; its text is word-for-word identical to the 13 June 2024 PDF recorded in documents/labour-manifesto-2024.json. labour.org.uk (bot challenge) and the Wayback copy (connection reset) could not be fetched from this environment."
-  }
+  },
+  "decisions": [
+    {
+      "on": "2026-12-14",
+      "question": "The manifesto promised 'zero-carbon electricity by 2030'. In December 2024 the government defined its target as at least 95% clean power. Which is the test?",
+      "decision": "The promise is judged on its own words: fully zero-carbon (100%) electricity generation in 2030. The later 95% definition changes the target, so it is not substituted; it is tracked separately as the Plan for Change milestone."
+    }
+  ]
 }

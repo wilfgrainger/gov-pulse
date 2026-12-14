@@ -91,7 +91,9 @@ export function computeStatus(pledge, obs) {
     const failing = points.filter((p) => !meets(judged(p.value), test.target, baseline));
     if (failing.length) {
       const list = failing.map((p) => `${p.period}${change(p)}`).join(", ");
-      return { ...base, status: final ? "missed" : "off-track", failing: failing.map((p) => p.period), reason: `The target (${test.target.description}) was not met in ${list}.` };
+      // A broken lock ("will not raise X") cannot be repaired later: missed at once.
+      const settled = final || test.failureIsFinal === true;
+      return { ...base, status: settled ? "missed" : "off-track", failing: failing.map((p) => p.period), reason: `The target (${test.target.description}) was not met in ${list}.${test.failureIsFinal && !final ? " A breach cannot be undone, so the promise is already missed." : ""}` };
     }
     return { ...base, status: final ? "achieved" : "on-track", reason: `Every published period so far meets the target (${test.target.description}). Latest: ${latest.period}${change(latest)}.` };
   }

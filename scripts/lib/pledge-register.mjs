@@ -128,6 +128,13 @@ export function validateRegister({ documents, pledges }) {
     }
     if (p.type === "vague" && !text(p.test?.whyUntestable)) errors.push(`${where}: vague pledges need test.whyUntestable`);
     for (const r of p.related ?? []) if (!ID.test(r)) errors.push(`${where}: related ids must be kebab-case`);
+    // Editorial rulings: dated, with the question and the ruling, shown on the page.
+    if (p.decisions !== undefined && !Array.isArray(p.decisions)) errors.push(`${where}: decisions must be an array`);
+    (p.decisions ?? []).forEach((d, i) => {
+      if (!isDate(d.on) || !text(d.question) || !text(d.decision)) errors.push(`${where}: decisions[${i}] needs on, question and decision`);
+    });
+    if (p.lock?.state === "locked" && p.type === "measurable" && typeof p.test?.baseline?.value !== "number" && !p.test?.target?.relativeTo && p.test?.trajectory === "linear") errors.push(`${where}: cannot lock a linear test without a baseline value`);
+    if (p.test?.failureIsFinal !== undefined && (typeof p.test.failureIsFinal !== "boolean" || p.test.trajectory !== "each-period")) errors.push(`${where}: failureIsFinal is a boolean for each-period tests only`);
   }
   for (const p of pledges) for (const r of p.related ?? []) if (!ids.has(r)) errors.push(`${p._file ?? p.id}: related pledge ${r} does not exist`);
   return errors;
@@ -173,6 +180,17 @@ export function validateObservations(observations, pledges) {
         if (!isDate(pt.published)) errors.push(`${w}: published must be YYYY-MM-DD`);
         if (!https(pt.source)) errors.push(`${w}: source must be https`);
         if (pt.firstValue !== undefined && (typeof pt.firstValue !== "number" || !Number.isFinite(pt.firstValue))) errors.push(`${w}: firstValue must be a number`);
+      });
+    }
+    if (o.changes !== undefined) {
+      if (!Array.isArray(o.changes)) errors.push(`${where}: changes must be an array`);
+      else o.changes.forEach((c, i) => {
+        const w = `${where} changes[${i}]`;
+        for (const k of ["measure", "tax", "from", "to", "howItReachesWallets"]) if (!text(c[k])) errors.push(`${w}: ${k} is required`);
+        if (!isDate(c.announced) || !isDate(c.effective)) errors.push(`${w}: announced and effective must be YYYY-MM-DD`);
+        if (!["direct", "indirect"].includes(c.kind)) errors.push(`${w}: kind must be direct or indirect`);
+        if (!https(c.evidence)) errors.push(`${w}: evidence must be https`);
+        if (c.impactEvidence !== undefined && !https(c.impactEvidence)) errors.push(`${w}: impactEvidence must be https`);
       });
     }
     if (p.type === "action") {

@@ -24,7 +24,7 @@ figure.panel{margin:0}.unit{margin:-8px 0 8px;font-size:.85rem;color:var(--muted
 .counts b{font:400 1.8rem/1 var(--serif)}.counts span{font-size:.85rem;color:var(--muted)}
 .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;font:600 .82rem/1 var(--sans);background:var(--chip);border:1px solid var(--line);color:var(--ink);white-space:nowrap}
 .badge::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--st)}
-.st-achieved{--st:#15803d}.st-on-track{--st:#0d9488}.st-off-track{--st:#ea580c}.st-missed{--st:#b91c1c}.st-too-early{--st:#64748b}.st-not-yet{--st:#ca8a04}.st-unavailable{--st:#94a3b8}.st-not-measurable{--st:#7c3aed}
+.route-direct{--st:#b91c1c}.route-indirect{--st:#ca8a04}.st-achieved{--st:#15803d}.st-on-track{--st:#0d9488}.st-off-track{--st:#ea580c}.st-missed{--st:#b91c1c}.st-too-early{--st:#64748b}.st-not-yet{--st:#ca8a04}.st-unavailable{--st:#94a3b8}.st-not-measurable{--st:#7c3aed}
 .provisional{margin:18px 0 0;padding:14px 18px;border-radius:18px;font-size:.92rem;border-left:4px solid #ca8a04}
 .group{padding:40px 0 0}.group h2{font:400 clamp(1.5rem,3vw,2.1rem)/1.15 var(--serif);margin:0 0 6px;display:flex;align-items:center;gap:12px}
 .group>p{margin:0 0 18px;color:var(--muted)}
@@ -156,6 +156,22 @@ function renderEvents(obs) {
   return `<section class="panel lg" aria-labelledby="h-events"><h2 id="h-events">What has happened</h2><ol class="timeline">${events.map((ev) => `<li><time datetime="${e(ev.date)}">${e(ev.date)}</time><span>${e(ev.description)} <a href="${e(ev.evidence)}" rel="noopener noreferrer">Evidence</a></span></li>`).join("")}</ol>${obs.notes ? `<p>${e(obs.notes)}</p>` : ""}</section>`;
 }
 
+function renderDecisions(pledge) {
+  if (!pledge.decisions?.length) return "";
+  return `<section class="panel lg" aria-labelledby="h-dec"><h2 id="h-dec">Editorial rulings</h2><p>Where the promise's wording left a choice, the ruling is recorded here with its date, before or alongside the figures it affects.</p><dl class="facts">${pledge.decisions.map((d) => `<dt>${e(d.question)}</dt><dd>${e(d.decision)} <small>(${e(d.on)})</small></dd>`).join("")}</dl></section>`;
+}
+
+function renderChanges(obs) {
+  const changes = (obs?.changes ?? []).slice().sort((a, b) => a.effective.localeCompare(b.effective));
+  if (!changes.length) return "";
+  return `<section class="panel lg" aria-labelledby="h-changes"><h2 id="h-changes">What changed for working people</h2>
+<p>Every tax change since 4 July 2024 that reaches working people's pockets, with how it gets there. Direct changes alter a rate or charge someone pays; indirect ones reach pay or take-home income by another route, set out in each case.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Tax changes, scrolls sideways on small screens"><table>
+<thead><tr><th scope="col">From</th><th scope="col">Change</th><th scope="col">Route</th><th scope="col">How it reaches wallets</th><th scope="col">Source</th></tr></thead><tbody>
+${changes.map((c) => `<tr><td class="num">${e(c.effective)}<br><small>announced ${e(c.announced)}</small></td><td><strong>${e(c.tax)}: ${e(c.measure)}</strong><br>${e(c.from)} → ${e(c.to)}${c.namedInPledge ? "<br><small>Named in the promise</small>" : ""}</td><td><span class="badge route-${e(c.kind)}">${c.kind === "direct" ? "Direct" : "Indirect"}</span></td><td>${e(c.howItReachesWallets)}${c.impactNote ? `<br><small>${e(c.impactNote)}${c.impactEvidence ? ` <a href="${e(c.impactEvidence)}" rel="noopener noreferrer">Estimate</a>` : ""}</small>` : ""}</td><td><a href="${e(c.evidence)}" rel="noopener noreferrer">${e(new URL(c.evidence).hostname.replace(/^www\./, ""))}</a></td></tr>`).join("\n")}
+</tbody></table></div></section>`;
+}
+
 const PROVISIONAL = `<p class="provisional lg">Provisional: this test is still under editorial review and has not been locked. <a href="/promises/method/#provisional">What that means</a>.</p>`;
 
 function renderPledge(pledge, doc, status, obs, byId) {
@@ -173,6 +189,8 @@ function renderPledge(pledge, doc, status, obs, byId) {
   <div class="pledge">
     <blockquote class="quote lg"><p>“${e(pledge.source.quote)}”</p><footer><cite><a href="${e(doc.url)}" rel="noopener noreferrer">${e(doc.title)}</a></cite>, ${e(pledge.source.location)}. ${doc.archive ? `<a href="${e(doc.archive)}" rel="noopener noreferrer">Archived copy</a>.` : ""}</footer></blockquote>
     ${pledge.type === "measurable" ? renderChart(pledge, obs, unit) : ""}
+    ${renderDecisions(pledge)}
+    ${renderChanges(obs)}
     ${renderTest(pledge)}
     ${pledge.type === "measurable" ? renderTable(obs, unit) : renderEvents(obs)}
     ${related.length ? `<section class="panel lg" aria-labelledby="h-rel"><h2 id="h-rel">Related promises</h2><ul>${related.map((r) => `<li><a href="/promises/${e(r.id)}/">${e(r.title)}</a></li>`).join("")}</ul></section>` : ""}

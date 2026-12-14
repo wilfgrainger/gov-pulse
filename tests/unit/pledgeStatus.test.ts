@@ -69,6 +69,13 @@ describe("pledge status", () => {
     expect(r.reason).toMatch(/181,047 above the baseline/);
   });
 
+  it("a broken lock is missed at once when failure is final", () => {
+    const lock = { series: { unit: "count" }, trajectory: "each-period", failureIsFinal: true, baseline: { value: 0 }, target: { comparator: "<=", value: 0, description: "no rises" }, deadline: { date: "2029-07-09" } };
+    const r = computeStatus(pledge(lock), obs([{ period: "2025-26", date: "2025-04-06", value: 1 }], "2024-07-04"));
+    expect(r.status).toBe("missed");
+    expect(r.reason).toMatch(/cannot be undone/);
+  });
+
   it("reports a series break as unavailable rather than judging across it", () => {
     const r = computeStatus(pledge(rising), { ...obs([{ period: "p", date: "2027-01-01", value: 10 }]), seriesBreak: "Data withdrawn and revised." });
     expect(r.status).toBe("unavailable");
