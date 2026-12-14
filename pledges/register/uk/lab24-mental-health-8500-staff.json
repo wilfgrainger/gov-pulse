@@ -1,0 +1,65 @@
+{
+  "id": "lab24-mental-health-8500-staff",
+  "government": "uk",
+  "title": "8,500 additional NHS mental health staff in England",
+  "topic": "health",
+  "geography": "England",
+  "type": "measurable",
+  "source": {
+    "document": "labour-manifesto-2024",
+    "location": "p. 101 (costed on p. 127)",
+    "quote": "Labour will bring waiting times down and intervene earlier. We will recruit an additional 8,500 new staff to treat children and adults through our first term."
+  },
+  "test": {
+    "metric": "Change in full-time-equivalent NHS staff working in mental health services in England since the baseline",
+    "series": {
+      "publisher": "NHS England",
+      "title": "NHS Workforce Statistics (mental health workforce)",
+      "url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-workforce-statistics",
+      "measure": "Full-time-equivalent staff in NHS trusts and other core organisations working in mental health services (all staff groups)",
+      "unit": "FTE",
+      "frequency": "monthly",
+      "geography": "England"
+    },
+    "baseline": {
+      "value": null,
+      "period": "Latest monthly edition published before 4 July 2024 (expected to be the March 2024 reference month)",
+      "note": "Not fetched: digital.nhs.uk refused automated requests (HTTP 403) on 2026-12-13. Take the FTE mental health workforce figure from that edition. The government has said it measures from June 2024 (published after 4 July 2024); if that baseline is adopted, record it and say why."
+    },
+    "target": {
+      "comparator": ">=",
+      "value": 8500,
+      "description": "At least 8,500 more FTE mental health staff than at baseline by the end of the Parliament ('through our first term').",
+      "relativeTo": "baseline"
+    },
+    "deadline": {
+      "date": "2029-07-09",
+      "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022 (s. 4: 'a Parliament dissolves at the beginning of the day that is the fifth anniversary of the day on which it first met'; the 59th Parliament first met on 9 July 2024). 'Through our first term' read as by the end of this Parliament."
+    },
+    "trajectory": "linear",
+    "rationale": "NHS Workforce Statistics are the official monthly count of NHS staff in mental health services in England. Ambiguities: (1) the pledge does not say FTE or headcount, and NHS England does not publish headcount for this breakdown; (2) it says staff 'to treat children and adults', but the Labour costing assumed around 42% would be non-clinical support staff, so all-staff and clinical-only counts can differ; (3) net change can hide recruitment offset by leavers; (4) staff outside NHS trusts (GP practices, voluntary sector, local authorities) are not counted. Geography: NHS mental health is devolved and the costing adds Barnett consequentials, so this is an England pledge. The target is a change from the baseline, so it is judged on the official total minus the baseline (target.relativeTo), never on the total itself.",
+    "alternatives": [
+      {
+        "metric": "Professionally qualified clinical staff in mental health services, FTE",
+        "whyNotChosen": "Narrower than the pledge, which says 'new staff', and than the costing; show it alongside as a sensitivity."
+      },
+      {
+        "metric": "Mental Health Services Data Set waiting-time measures",
+        "whyNotChosen": "Tests the waiting-times aim in the preceding sentence, not the staffing number."
+      }
+    ],
+    "collector": {
+      "status": "missing"
+    }
+  },
+  "related": [],
+  "lock": {
+    "state": "proposed"
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://archive.org/download/labour-manifesto-ge-2024/Labour-Party-manifesto-2024.pdf",
+    "on": "2026-12-13",
+    "notes": "Matched word for word against the text layer (pdftotext -raw, story order) of the 8,128,701-byte, 136-page PDF (md5 bf109354ec82a520a0d8dd98b4c970ae; PDF metadata title 'Change  Labour Party Manifesto 2024', modified 2024-06-13) held by the Internet Archive item labour-manifesto-ge-2024; printed page numbers equal PDF page numbers. labour.org.uk and web.archive.org could not be reached from this environment on 2026-12-13."
+  }
+}

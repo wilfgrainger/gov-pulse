@@ -1,0 +1,42 @@
+{
+  "pledge": "lab24-dentistry-700000-urgent-appointments",
+  "retrieved": "2026-12-13",
+  "baselineDate": "2023-03-31",
+  "points": [
+    {
+      "period": "2022-23",
+      "date": "2023-03-31",
+      "value": 3785951,
+      "published": "2026-08-27",
+      "source": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_contract_national_overview_25_26_v001.xlsx",
+      "note": "Baseline year. 3,785,953 in the NHSBSA 2023/24 edition (22 August 2024) and 3,785,952 in the 2024/25 edition (28 August 2025). The first edition (NHS England, August 2023) could not be read (digital.nhs.uk 403)."
+    },
+    {
+      "period": "2023-24",
+      "date": "2024-03-31",
+      "value": 3674710,
+      "firstValue": 3674731,
+      "published": "2026-08-27",
+      "source": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_contract_national_overview_25_26_v001.xlsx",
+      "note": "First published 22 August 2024 (dental_national_overview_23_24_v001.xlsx)."
+    },
+    {
+      "period": "2024-25",
+      "date": "2025-03-31",
+      "value": 3658263,
+      "firstValue": 3658273,
+      "published": "2026-08-27",
+      "source": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_contract_national_overview_25_26_v001.xlsx",
+      "note": "First published 28 August 2025 (dental_contract_national_overview_24_25_v001.xlsx)."
+    },
+    {
+      "period": "2025-26",
+      "date": "2026-03-31",
+      "value": 3966998,
+      "published": "2026-08-27",
+      "source": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_contract_national_overview_25_26_v001.xlsx",
+      "note": "181,047 more than the 2022-23 baseline; also published in the statistical summary narrative (dental_narrative_2025_26_v001.html)."
+    }
+  ],
+  "notes": "Courses of treatment in the Urgent band, England, NHS primary care dental contracts, by financial year (Table_1a_i 'Count of courses of treatment by treatment band and financial year', NHS Dental Statistics for England 2025/26, NHS Business Services Authority, official statistics, published 27 August 2026). Since the 2023/24 edition the series has been produced by the NHSBSA, not NHS England; files read from nhsbsa-opendata on 2026-12-13. Values are levels; the test compares each financial year with the baseline year (target: at least 3,785,951 + 700,000 = 4,485,951). NHSBSA issued corrections on 9 September 2026 to table 7 of the narrative and table 3d of the geographical tables; Table_1a_i of the national overview is not affected."
+}

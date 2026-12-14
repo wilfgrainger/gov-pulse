@@ -1,0 +1,18 @@
+{
+  "pledge": "lab24-minimum-wage-cost-of-living-remit",
+  "retrieved": "2026-12-13",
+  "done": true,
+  "events": [
+    {
+      "date": "2024-07-30",
+      "description": "The Government issued an updated remit to the Low Pay Commission asking it to recommend a National Living Wage for April 2025 taking into account the cost of living, including expected inflation to March 2026.",
+      "evidence": "https://www.gov.uk/government/publications/national-minimum-wage-and-national-living-wage-updated-low-pay-commission-remit-2024"
+    },
+    {
+      "date": "2026-03-16",
+      "description": "A new remit for rates from April 2027 asked the LPC to consider the cost of living, including inflation forecasts between April 2027 and March 2028.",
+      "evidence": "https://www.gov.uk/government/publications/national-minimum-wage-and-national-living-wage-low-pay-commission-remit-2026"
+    }
+  ],
+  "notes": "The 2024 remit letter meets doneWhen. Whether earlier remits omitted the cost of living (the manifesto's 'for the first time') was not checked against previous remit letters. The age-band commitment is not covered."
+}

@@ -1,0 +1,23 @@
+{
+  "pledge": "lab24-nppf-mandatory-housing-targets",
+  "retrieved": "2026-12-13",
+  "done": true,
+  "events": [
+    {
+      "date": "2024-07-30",
+      "description": "MHCLG published for consultation a draft revised National Planning Policy Framework proposing to reverse the December 2023 changes to paragraph 61 and make the standard method the basis for housing need.",
+      "evidence": "https://www.gov.uk/government/consultations/proposed-reforms-to-the-national-planning-policy-framework-and-other-changes-to-the-planning-system"
+    },
+    {
+      "date": "2024-12-12",
+      "description": "MHCLG published the revised National Planning Policy Framework and the consultation response stating that a mandatory standard method is the first step to meeting housing need in full.",
+      "evidence": "https://www.gov.uk/government/consultations/proposed-reforms-to-the-national-planning-policy-framework-and-other-changes-to-the-planning-system"
+    },
+    {
+      "date": "2026-08-17",
+      "description": "MHCLG published a further revised National Planning Policy Framework, which requires housing need assessments to use the standard method in Annex D.",
+      "evidence": "https://www.gov.uk/guidance/national-planning-policy-framework"
+    }
+  ],
+  "notes": "Revised NPPF published about five months after the government took office (4 July 2024). The consultation response, not the framework text itself, was read to confirm the mandatory standard method; the December 2024 framework PDF was not retrieved. The 2026 framework (HO chapter) still requires the standard method."
+}

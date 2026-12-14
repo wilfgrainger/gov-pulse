@@ -1,0 +1,76 @@
+{
+  "government": "uk",
+  "related": [
+    "pfc-clean-power"
+  ],
+  "lock": {
+    "state": "locked",
+    "on": "2026-12-14"
+  },
+  "id": "lab24-clean-power-2030",
+  "title": "Zero-carbon electricity by 2030",
+  "topic": "energy",
+  "geography": "GB",
+  "type": "measurable",
+  "source": {
+    "document": "labour-manifesto-2024",
+    "location": "p. 13, mission 2 of 'Labour's five missions to rebuild Britain'; restated p. 51 'Clean power by 2030'",
+    "quote": "Make Britain a clean energy superpower to cut bills, create jobs and deliver security with cheaper, zero-carbon electricity by 2030, accelerating to net zero."
+  },
+  "test": {
+    "metric": "Share of electricity generation from low-carbon sources (renewables and nuclear), calendar year",
+    "series": {
+      "publisher": "Department for Energy Security and Net Zero",
+      "title": "Energy Trends: UK electricity",
+      "url": "https://www.gov.uk/government/statistics/electricity-section-5-energy-trends",
+      "measure": "Low carbon (renewables and nuclear) share of total electricity generation",
+      "unit": "percent",
+      "frequency": "quarterly, with annual totals",
+      "geography": "UK"
+    },
+    "baseline": {
+      "value": 61.5,
+      "period": "Calendar year 2023",
+      "source": "https://www.gov.uk/government/statistics/energy-trends-march-2024",
+      "published": "2024-03-28",
+      "note": "Energy Trends March 2024: 'Low carbon generation (renewables & nuclear) increased to a record high share of 61.5 per cent.' UK figure; Energy Trends June 2024 (27 June 2024) gives 61.7% for Q1 2024 only, not a full year."
+    },
+    "target": {
+      "comparator": ">=",
+      "value": 100,
+      "description": "Electricity generation fully zero-carbon ('zero-carbon electricity') in calendar year 2030"
+    },
+    "deadline": {
+      "date": "2030-12-31",
+      "basis": "Stated in the pledge ('by 2030'), read as the end of calendar year 2030; the annual figure is published about March 2031."
+    },
+    "trajectory": "linear",
+    "rationale": "The manifesto's own words are 'zero-carbon electricity by 2030' and 'a zero-carbon electricity system', so the target is taken literally as 100% of generation. The pledge geography is Britain (GB); DESNZ headline shares are UK-wide (Northern Ireland is in the separate all-island market), a mismatch the page must disclose until a GB series is adopted.",
+    "alternatives": [
+      {
+        "metric": "Clean Power 2030 definition: clean sources at least 95% of GB generation and at least 100% of GB demand (NESO advice, Clean Power 2030 Action Plan, December 2024)",
+        "whyNotChosen": "Defined by the government after the election, not in the pledge. Report it alongside, clearly labelled as the government's own later definition."
+      },
+      {
+        "metric": "Carbon intensity of GB electricity (gCO2/kWh)",
+        "whyNotChosen": "The pledge is framed as a source mix, and intensity needs a threshold the pledge does not give."
+      }
+    ],
+    "collector": {
+      "status": "missing"
+    }
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://www.government-transformation.com/hubfs/Labour%20Party%20Manifeto.pdf",
+    "on": "2026-12-13",
+    "notes": "Matched verbatim (whitespace-normalised) against pdftotext output of PDF page 13 of the 136-page copy downloaded from the 'against' URL; its text is word-for-word identical to the 13 June 2024 PDF recorded in documents/labour-manifesto-2024.json. labour.org.uk (bot challenge) and the Wayback copy (connection reset) could not be fetched from this environment."
+  },
+  "decisions": [
+    {
+      "on": "2026-12-14",
+      "question": "The manifesto promised 'zero-carbon electricity by 2030'. In December 2024 the government defined its target as at least 95% clean power. Which is the test?",
+      "decision": "The promise is judged on its own words: fully zero-carbon (100%) electricity generation in 2030. The later 95% definition changes the target, so it is not substituted; it is tracked separately as the Plan for Change milestone."
+    }
+  ]
+}

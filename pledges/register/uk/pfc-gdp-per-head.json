@@ -1,0 +1,79 @@
+{
+  "id": "pfc-gdp-per-head",
+  "government": "uk",
+  "title": "Higher GDP per capita by the end of the Parliament",
+  "topic": "economy",
+  "geography": "UK",
+  "type": "measurable",
+  "source": {
+    "document": "plan-for-change-2024",
+    "location": "p. 21 (PDF p. 23), 'Milestone this Parliament'; statistical source footnote 1, p. 44",
+    "quote": "Through the growth mission, the Government will deliver a milestone of higher living standards in every part of the United Kingdom by the end of the Parliament. We will measure headline progress against this milestone through higher Real Household Disposable Income (RHDI) per person and Gross Domestic Product (GDP) per capita by the end of the Parliament."
+  },
+  "test": {
+    "metric": "Gross domestic product per head, chained volume measure at market prices, seasonally adjusted (ONS CDID IHXW)",
+    "series": {
+      "publisher": "Office for National Statistics",
+      "title": "Gross domestic product (Average) per head, CVM market prices: SA (IHXW), GDP first quarterly estimate (PN2)",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihxw/pn2",
+      "measure": "GDP per head, chained volume measure at market prices, seasonally adjusted",
+      "unit": "GBP per head per quarter (chained volume measure)",
+      "frequency": "quarterly",
+      "geography": "UK"
+    },
+    "baseline": {
+      "value": 9259,
+      "period": "2024 Q2",
+      "source": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/ihxw/pn2/previous/v41",
+      "published": "2024-11-15",
+      "note": "Vintage current on 5 December 2024: IHXW (PN2) version released 15 November 2024 (GDP first quarterly estimate, Jul-Sep 2024). 2024 Q2 is the last full quarter before the Parliament first met; the same vintage gives 2024 Q3 = 9,252 and annual 2023 = 37,089. Values are revised, so the test compares both quarters within the latest vintage at the time of judging."
+    },
+    "target": {
+      "comparator": "increase",
+      "description": "GDP per head in 2029 Q2 higher than in 2024 Q2, both read from the same (latest) ONS vintage"
+    },
+    "deadline": {
+      "date": "2029-07-09",
+      "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022, s. 4 (dissolves 'at the beginning of the day' of the anniversary, so 8 July 2029 is the last full day). Checked against legislation.gov.uk and Hansard (Commons first sat to elect the Speaker on 9 July 2024). The document says 'by the end of the Parliament'."
+    },
+    "trajectory": "none",
+    "rationale": "The document names this series exactly: footnote 1 (p. 44) cites https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihxw/pn2 ('GDP per capita at chained volume measures market prices, seasonally adjusted'). No separate technical note was found. Directional target, so only the end-point is judged. Ambiguities: the document names no comparison point; 'higher … by the end of the Parliament' is read as the last full quarter before the Parliament ends (2029 Q2) against the last full quarter before it first met (2024 Q2). Figure 3 (p. 21) uses annual data to 2023, so an annual comparison (2023 or 2024 calendar year against 2028) is a defensible alternative. 'In every part of the United Kingdom' is tracked through regional GDP per head (p. 21, footnote 2) but no regional test is defined; this record tests the national headline only.",
+    "alternatives": [
+      {
+        "metric": "Annual GDP per head (IHXW annual), 2023 vs 2028",
+        "whyNotChosen": "Matches Figure 3's annual framing but does not reach the end of the Parliament; kept as a sensitivity check."
+      },
+      {
+        "metric": "GDP per head by ITL1 region (ONS regional economic activity by GDP)",
+        "whyNotChosen": "Cited in footnote 2 for tracking 'every part of the United Kingdom', but the document sets no regional threshold and the annual data lag by about two years; better reported alongside than used as the pass/fail test."
+      },
+      {
+        "metric": "IHXW from the Quarterly National Accounts dataset (UKEA)",
+        "whyNotChosen": "Same CDID; PN2 is the dataset the document cites. Either gives the same latest-vintage values once the quarter is fully published."
+      }
+    ],
+    "collector": {
+      "status": "missing"
+    }
+  },
+  "related": [
+    "pfc-rhdi-per-head"
+  ],
+  "lock": {
+    "state": "locked",
+    "on": "2026-12-14"
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://assets.publishing.service.gov.uk/media/6751af4719e0c816d18d1df3/Plan_for_Change.pdf",
+    "on": "2026-12-13",
+    "notes": "Quote segments separated by ' … ' were each matched verbatim against pdftotext output of the PDF (sha256 f9f12342…b816); page numbers are the printed page numbers (PDF page in brackets)."
+  },
+  "decisions": [
+    {
+      "on": "2026-12-14",
+      "question": "Higher than when?",
+      "decision": "GDP per person at the end of the parliament (2029 Q2) higher than at its start (2024 Q2), both read from the same, latest ONS release, so revisions apply to both ends alike. 'Higher living standards … by the end of the Parliament' names no other comparison point, so the start of the parliament is the natural one."
+    }
+  ]
+}

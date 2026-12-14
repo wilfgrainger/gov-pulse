@@ -1,0 +1,67 @@
+{
+  "id": "pfc-school-readiness",
+  "government": "uk",
+  "title": "75% of five-year-olds reach a good level of development by 2028",
+  "topic": "education",
+  "geography": "England",
+  "type": "measurable",
+  "source": {
+    "document": "plan-for-change-2024",
+    "location": "p. 37 (PDF p. 39), 'Milestone this Parliament'; overview p. 13 (PDF p. 15); footnote 7, p. 44",
+    "quote": "we have set a milestone of a record proportion of children starting school ready to learn. We will measure our progress through 75% of five-year-olds reaching a good level of development in the early years foundation stage assessment by 2028. … This is an increase from 67.7% currently, and would mean an additional 40,000 to 45,000 children a year hitting developmental goals. … Giving children the best start in life, with a record 75% of five-year-olds in England ready to learn when they start school."
+  },
+  "test": {
+    "metric": "Percentage of children achieving a good level of development (GLD) in the Early Years Foundation Stage Profile at the end of reception, England",
+    "series": {
+      "publisher": "Department for Education",
+      "title": "Early years foundation stage profile results",
+      "url": "https://explore-education-statistics.service.gov.uk/find-statistics/early-years-foundation-stage-profile-results",
+      "measure": "Percentage of children with a good level of development (expected level in the 12 early learning goals in communication and language, personal social and emotional development, physical development, literacy and mathematics)",
+      "unit": "percent",
+      "frequency": "annual (academic year)",
+      "geography": "England"
+    },
+    "baseline": {
+      "value": 67.7,
+      "period": "2023/24 academic year",
+      "source": "https://explore-education-statistics.service.gov.uk/find-statistics/early-years-foundation-stage-profile-results/2023-24",
+      "published": "2024-11-28",
+      "note": "The document's own starting point ('an increase from 67.7% currently'), matched to the DfE release (accredited official statistics). Data from 2021/22 onwards are not comparable with earlier years because the EYFS framework changed; there were no collections in 2019/20 or 2020/21."
+    },
+    "target": {
+      "comparator": ">=",
+      "value": 75,
+      "description": "75% or more of children reach a good level of development in the 2027/28 EYFS profile, England"
+    },
+    "deadline": {
+      "date": "2028-08-31",
+      "basis": "Stated in the milestone: 'by 2028'. Read as the 2027/28 EYFS profile cohort (assessed in the summer term 2028; the academic year ends 31 August 2028; DfE normally publishes in November). The July 2025 'Giving every child the best start in life' strategy repeats 'By 2028 … 75%'."
+    },
+    "trajectory": "linear",
+    "rationale": "The document names the measure exactly (GLD in the EYFS assessment; footnote 7 cites the DfE EYFSP release) and quotes the 2023/24 baseline. DfE's 'Giving every child the best start in life' (7 July 2025) restates the milestone as 75% reaching a good level of development 'by the end of reception' by 2028. No separate technical note was found. Ambiguities: 'by 2028' could also be read as results published in 2028 (which would be the same 2027/28 cohort) or the calendar year 2028 (no cohort is assessed after summer 2028 within that year), so the readings converge on 2027/28. 'Record proportion' is only meaningful on the post-2021/22 series; 'five-year-olds' are reception-year children, most of whom are 5 at assessment.",
+    "alternatives": [
+      {
+        "metric": "Percentage at the expected level in all 17 early learning goals",
+        "whyNotChosen": "A broader DfE headline, but the document names the good level of development."
+      },
+      {
+        "metric": "GLD gap for children eligible for free school meals",
+        "whyNotChosen": "Relevant to the opportunity mission but not part of this milestone."
+      }
+    ],
+    "collector": {
+      "status": "partial",
+      "ref": "app/components/EarlyYearsStats.tsx (shows the GLD rate from reviewed static values declared in feeds/early-years/feed.js; no automated collector)"
+    }
+  },
+  "related": [],
+  "lock": {
+    "state": "proposed"
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://assets.publishing.service.gov.uk/media/6751af4719e0c816d18d1df3/Plan_for_Change.pdf",
+    "on": "2026-12-13",
+    "notes": "Quote segments separated by ' … ' were each matched verbatim against pdftotext output of the PDF (sha256 f9f12342…b816); page numbers are the printed page numbers (PDF page in brackets)."
+  }
+}

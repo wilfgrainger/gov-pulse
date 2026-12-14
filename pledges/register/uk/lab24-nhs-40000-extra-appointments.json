@@ -1,0 +1,74 @@
+{
+  "id": "lab24-nhs-40000-extra-appointments",
+  "government": "uk",
+  "title": "40,000 more NHS operations, scans and appointments a week (2 million a year) in England",
+  "topic": "health",
+  "geography": "England",
+  "type": "measurable",
+  "source": {
+    "document": "labour-manifesto-2024",
+    "location": "p. 95 (costed on p. 127)",
+    "quote": "As a first step, in England we will deliver an extra two million NHS operations, scans, and appointments every year; that is 40,000 more appointments every week. We will do this by incentivising staff to carry out additional appointments out of hours."
+  },
+  "test": {
+    "metric": "Elective operations, outpatient appointments and diagnostic tests in England in each 12-month period of the parliament, compared with the 12 months to June 2024",
+    "series": {
+      "publisher": "NHS England",
+      "title": "Recovery of elective activity (management information); Additional elective operations, appointments and tests (official statistics)",
+      "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/recovery-of-elective_activity-mi/",
+      "measure": "Count of in-scope elective operations, outpatient appointments and diagnostic tests (scope limited to elective services consistent with consultant-led referral to treatment), working-day adjusted, 12 months compared with the same months a year earlier",
+      "unit": "count of activities",
+      "frequency": "monthly",
+      "geography": "England"
+    },
+    "baseline": {
+      "value": null,
+      "period": "12 months to June 2024 (July 2023 to June 2024), the year before the election",
+      "note": "No value was published before 4 July 2024: NHS England first published this series as management information in February 2025, built to measure this pledge. Record the published total for July 2023 to June 2024 from the same vintage as each test year, never an estimate."
+    },
+    "target": {
+      "comparator": ">=",
+      "value": 2000000,
+      "relativeTo": "baseline",
+      "description": "At least 2,000,000 more in-scope operations, appointments and tests than in July 2023 to June 2024, in each 12-month period of the parliament (40,000 a week x 50 weeks; the manifesto uses both figures). Meeting it once is not enough: the pledge says 'every year'."
+    },
+    "deadline": {
+      "date": "2029-07-09",
+      "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022 (s. 4: 'a Parliament dissolves at the beginning of the day that is the fifth anniversary of the day on which it first met'; the 59th Parliament first met on 9 July 2024). The pledge is a recurring annual flow with no end date; each 12-month period from July 2024 is tested, the last full one before dissolution being July 2028 to June 2029."
+    },
+    "trajectory": "each-period",
+    "rationale": "This is the series NHS England built to report this exact pledge (operations, appointments and scans, England, year-on-year). Ambiguities to state on the page: (1) 'extra' is measured against the previous year, not against the pre-existing growth trend, so normal growth in activity counts towards the target; (2) the manifesto says 'every year', but the government reported the pledge as delivered after the first year; (3) 40,000 a week x 52 = 2.08 million, so the weekly and annual figures are not exactly equal; (4) scope excludes activity outside consultant-led RTT and changes in processing of outpatient procedures have revised both baseline and current periods; (5) the manifesto ties it to out-of-hours working, which the series does not distinguish. Trajectory is 'each-period' because the manifesto says 'every year': each 12-month period must show at least 2 million more activities than the year before, so meeting it once is not enough.",
+    "alternatives": [
+      {
+        "metric": "RTT completed pathways (admitted and non-admitted clock stops), England",
+        "whyNotChosen": "Counts completed pathways, not individual operations, scans and appointments; one pathway can contain several of each."
+      },
+      {
+        "metric": "Hospital Episode Statistics elective admissions and outpatient attendances plus Diagnostic Imaging Dataset",
+        "whyNotChosen": "Published with a long lag and would need a scope defined by us rather than by the publisher; NHS England's dedicated series already combines these sources."
+      }
+    ],
+    "collector": {
+      "status": "partial",
+      "ref": "feeds/nhs/rtt.js and scripts/nhs-rtt-parser.mjs collect RTT admitted and non-admitted completions only; the NHS England additional elective activity series is not collected"
+    }
+  },
+  "related": [],
+  "lock": {
+    "state": "locked",
+    "on": "2026-12-14"
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://archive.org/download/labour-manifesto-ge-2024/Labour-Party-manifesto-2024.pdf",
+    "on": "2026-12-13",
+    "notes": "Matched word for word against the text layer (pdftotext -raw, story order) of the 8,128,701-byte, 136-page PDF (md5 bf109354ec82a520a0d8dd98b4c970ae; PDF metadata title 'Change  Labour Party Manifesto 2024', modified 2024-06-13) held by the Internet Archive item labour-manifesto-ge-2024; printed page numbers equal PDF page numbers. labour.org.uk and web.archive.org could not be reached from this environment on 2026-12-13."
+  },
+  "decisions": [
+    {
+      "on": "2026-12-14",
+      "question": "Extra compared with what, and in which years?",
+      "decision": "Every year of the parliament must have at least 2 million more operations, appointments and tests than the 12 months before the election (July 2023 to June 2024). 'Extra … every year' reads as extra on the level Labour inherited, kept up each year, not growth on the year before. All activity above that level counts, whatever the cause, because the series cannot separate it. Judged on the promise's own words as a voter read them when it was made; later redefinitions are recorded but do not replace them."
+    }
+  ]
+}

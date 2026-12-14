@@ -1,0 +1,53 @@
+{
+  "pledge": "lab24-rail-public-ownership",
+  "retrieved": "2026-12-13",
+  "done": false,
+  "events": [
+    {
+      "date": "2024-07-18",
+      "description": "The Passenger Railway Services (Public Ownership) Bill was introduced in the House of Commons.",
+      "evidence": "https://bills.parliament.uk/bills/3732"
+    },
+    {
+      "date": "2024-11-28",
+      "description": "The Passenger Railway Services (Public Ownership) Act 2024 received Royal Assent.",
+      "evidence": "https://www.legislation.gov.uk/ukpga/2024/25/enacted"
+    },
+    {
+      "date": "2025-05-25",
+      "description": "South Western Railway services transferred to public ownership under DfT Operator Limited.",
+      "evidence": "https://www.gov.uk/government/news/south-western-railway-services-transferred-to-public-ownership"
+    },
+    {
+      "date": "2025-07-20",
+      "description": "c2c services transferred to public ownership.",
+      "evidence": "https://www.gov.uk/government/news/c2c-services-transferred-to-public-ownership"
+    },
+    {
+      "date": "2025-10-12",
+      "description": "Greater Anglia services transferred to public ownership.",
+      "evidence": "https://www.gov.uk/government/news/greater-anglia-services-transferred-to-public-ownership"
+    },
+    {
+      "date": "2026-02-01",
+      "description": "West Midlands Trains (London Northwestern Railway and West Midlands Railway) services transferred to public ownership.",
+      "evidence": "https://www.gov.uk/government/news/west-midlands-trains-services-transferred"
+    },
+    {
+      "date": "2026-05-31",
+      "description": "Govia Thameslink Railway services (Thameslink, Southern, Great Northern, Gatwick Express) transferred to public ownership.",
+      "evidence": "https://www.gov.uk/government/news/gtr-services-transferred-to-public-ownership"
+    },
+    {
+      "date": "2026-09-20",
+      "description": "Chiltern Railways services transferred to public ownership; DfT states 10 of the 14 train operators contracted by DfT were then publicly owned.",
+      "evidence": "https://www.gov.uk/government/speeches/transfer-of-chiltern-railways-services-into-public-ownership"
+    },
+    {
+      "date": "2026-12-13",
+      "description": "Great Western Railway services are due to transfer to public ownership, announced as the 11th service to transfer (transfer date per DfT press release of 2026-12-11).",
+      "evidence": "https://www.gov.uk/government/news/platform-for-change-great-western-railway-moves-into-public-ownership"
+    }
+  ],
+  "notes": "Not complete. Transfers still to come per DfT: Avanti West Coast on 2027-03-07 (https://www.gov.uk/government/news/transport-secretary-to-nationalise-avanti-west-coast-services-at-first-opportunity) and East Midlands Railway on 2027-05-30 (https://www.gov.uk/guidance/great-british-railways); DfT expects completion by the end of 2027. DfT counts 14 contracted operators, 10 publicly owned by 2026-10-13 and GWR the 11th; the operators other than the transfers listed above (those already publicly owned before the programme, and any not yet scheduled, e.g. CrossCountry) were not itemised in the sources retrieved, so their status is unverified. The GWR transfer is dated 13 December 2026 (today) and rests on the pre-announcement, not a post-transfer notice. Compensation to outgoing operators: DfT accounts were not checked, so the no-compensation condition is unverified. Establishing Great British Railways (Railways Bill) is separate and not complete."
+}

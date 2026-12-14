@@ -1,0 +1,76 @@
+{
+  "id": "lab24-neighbourhood-police-13000",
+  "government": "uk",
+  "title": "13,000 additional neighbourhood police officers and PCSOs",
+  "topic": "crime",
+  "geography": "England and Wales",
+  "type": "measurable",
+  "source": {
+    "document": "labour-manifesto-2024",
+    "location": "p. 129 (costings table; Neighbourhood Policing Guarantee on pp. 64-65)",
+    "quote": "13,000 additional neighbourhood police and community PCSOs; and specialist domestic abuse advisers in 999 control rooms at peak times"
+  },
+  "test": {
+    "metric": "Full-time-equivalent police officers and PCSOs in the neighbourhood policing function, England and Wales",
+    "series": {
+      "publisher": "Home Office",
+      "title": "Police workforce, England and Wales",
+      "url": "https://www.gov.uk/government/collections/police-workforce-england-and-wales",
+      "measure": "FTE police officers (Table F1) plus FTE police community support officers (Table F3) recorded under function 1a 'Neighbourhood Policing', as at 31 March",
+      "unit": "FTE",
+      "frequency": "annual",
+      "geography": "England and Wales"
+    },
+    "baseline": {
+      "value": 17186.0,
+      "period": "31 March 2024",
+      "source": "https://assets.publishing.service.gov.uk/media/6a5f86b0f869f6a53d0c8986/open-data-table-police-workforce-functions-220726.ods",
+      "published": "2026-07-22",
+      "note": "Last count before the election (4 July 2024), read from the latest Home Office vintage (functions open data, published 22 July 2026), which revalidated 2024 onwards. 17,186.0 FTE officers and PCSOs in function 1a. The original 31 March 2023 figure (25,183.7) is not comparable after that revalidation."
+    },
+    "target": {
+      "comparator": ">=",
+      "value": 30186.0,
+      "description": "At least 13,000 more FTE neighbourhood officers and PCSOs than on 31 March 2024 (17,186.0 + 13,000) by the end of the Parliament."
+    },
+    "deadline": {
+      "date": "2029-07-09",
+      "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022 (s. 4: 'a Parliament dissolves at the beginning of the day that is the fifth anniversary of the day on which it first met'; the 59th Parliament first met on 9 July 2024). No date is stated in the manifesto."
+    },
+    "trajectory": "linear",
+    "rationale": "The Home Office police workforce statistics are the official count of officers and PCSOs by function in England and Wales, and the Police Efficiency and Collaboration programme that funds the pledge covers England and Wales. Ambiguities: (1) the manifesto text on p. 64 also counts special constables, who are not in Tables F1/F3; (2) functional coding varies between forces, so a change of coding can move officers into 'neighbourhood' without any extra patrol; (3) the Home Office later adopted its own Neighbourhood Policing Guarantee data collection with a 31 March 2024 baseline; (4) 'additional' could mean newly recruited or redeployed officers; this test counts the net stock in the function.",
+    "alternatives": [
+      {
+        "metric": "Home Office Neighbourhood Policing Guarantee neighbourhood workforce data",
+        "whyNotChosen": "Created after the pledge with a 31 March 2024 baseline; use as supporting evidence and compare."
+      },
+      {
+        "metric": "Headline police officer headcount/FTE (Table H1)",
+        "whyNotChosen": "Counts all officers, not neighbourhood roles; total numbers can rise while neighbourhood roles fall."
+      }
+    ],
+    "collector": {
+      "status": "missing"
+    }
+  },
+  "related": [
+    "pfc-neighbourhood-police"
+  ],
+  "lock": {
+    "state": "locked",
+    "on": "2026-12-14"
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://archive.org/download/labour-manifesto-ge-2024/Labour-Party-manifesto-2024.pdf",
+    "on": "2026-12-13",
+    "notes": "Matched word for word against the text layer (pdftotext -raw, story order) of the 8,128,701-byte, 136-page PDF (md5 bf109354ec82a520a0d8dd98b4c970ae; PDF metadata title 'Change  Labour Party Manifesto 2024', modified 2024-06-13) held by the Internet Archive item labour-manifesto-ge-2024; printed page numbers equal PDF page numbers. labour.org.uk and web.archive.org could not be reached from this environment on 2026-12-13."
+  },
+  "decisions": [
+    {
+      "on": "2026-12-14",
+      "question": "Which baseline is comparable?",
+      "decision": "31 March 2024, the last count before the election, read from the Home Office's revalidated series. The 2023 figure was never revalidated, so comparing it with later figures would overstate the shortfall. The manifesto names officers and PCSOs only, which is what this series counts."
+    }
+  ]
+}

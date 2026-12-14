@@ -1,0 +1,77 @@
+{
+  "government": "uk",
+  "related": [
+    "pfc-homes"
+  ],
+  "lock": {
+    "state": "locked",
+    "on": "2026-12-14"
+  },
+  "id": "lab24-1-5m-homes",
+  "title": "1.5 million new homes in England over the parliament",
+  "topic": "housing",
+  "geography": "England",
+  "type": "measurable",
+  "source": {
+    "document": "labour-manifesto-2024",
+    "location": "p. 36",
+    "quote": "Labour will get Britain building again, creating jobs across England, with 1.5 million new homes over the next parliament."
+  },
+  "test": {
+    "metric": "Cumulative net additional dwellings in England, summed over the financial years of the parliament (2024-25 to 2028-29)",
+    "series": {
+      "publisher": "Ministry of Housing, Communities and Local Government",
+      "title": "Housing supply: net additional dwellings, England",
+      "url": "https://www.gov.uk/government/collections/net-supply-of-housing",
+      "measure": "Net additional dwellings (new build completions plus conversions and change of use, minus demolitions), financial year",
+      "unit": "dwellings",
+      "frequency": "annual (published each November)",
+      "geography": "England"
+    },
+    "baseline": {
+      "value": 0,
+      "period": "Start of 2024-25 (1 April 2024), the start of the cumulative count",
+      "source": "https://www.gov.uk/government/statistics/housing-supply-net-additional-dwellings-england-2022-to-2023",
+      "published": "2023-11-29",
+      "note": "Zero is the defined start of a cumulative count, not a missing value. For context: 234,400 net additional dwellings in 2022-23, the latest year published before the election; 1.5 million needs an average of 300,000 a year."
+    },
+    "target": {
+      "comparator": ">=",
+      "value": 1500000,
+      "description": "At least 1,500,000 net additional dwellings in England, summed over 2024-25 to 2028-29"
+    },
+    "deadline": {
+      "date": "2029-07-09",
+      "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022. The five financial years 2024-25 to 2028-29 are used as the nearest whole-year match; the 2028-29 figure is not published until about November 2029, so the final verdict follows that release."
+    },
+    "trajectory": "linear",
+    "rationale": "Net additional dwellings is the most complete official measure of the housing stock added in England (the pledge says 'across England') and is the measure the government itself uses for this target. The baseline is an annual rate, not a point on the cumulative series, so a straight line from baseline to target is undefined; progress is shown as the cumulative total against an even 300,000-a-year pace for context, and only the final sum is judged. Pace (14 December 2026): judged against a straight path to 1.5 million, so a shortfall shows before the deadline rather than only at it.",
+    "alternatives": [
+      {
+        "metric": "Indicators of new build dwellings (starts and completions), quarterly",
+        "whyNotChosen": "Faster but incomplete (misses conversions and change of use, undercounts completions); useful as a leading indicator only."
+      },
+      {
+        "metric": "Energy Performance Certificates for new dwellings",
+        "whyNotChosen": "Administrative proxy, not the official supply statistic."
+      }
+    ],
+    "collector": {
+      "status": "missing",
+      "note": "feeds/house-price-index covers prices and rents, not supply."
+    }
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://www.government-transformation.com/hubfs/Labour%20Party%20Manifeto.pdf",
+    "on": "2026-12-13",
+    "notes": "Matched verbatim (whitespace-normalised) against pdftotext output of PDF page 36 of the 136-page copy downloaded from the 'against' URL; its text is word-for-word identical to the 13 June 2024 PDF recorded in documents/labour-manifesto-2024.json. labour.org.uk (bot challenge) and the Wayback copy (connection reset) could not be fetched from this environment."
+  },
+  "decisions": [
+    {
+      "on": "2026-12-14",
+      "question": "Which window counts for 1.5 million homes?",
+      "decision": "The manifesto said 'over the next parliament', so every financial year of the parliament counts (2024-25 to 2028-29): the official net additional dwellings series is annual, and its years are the closest whole-year match. The Plan for Change milestone sets its own count from 9 July 2024, and is judged separately on that. The two windows differ by about three months at each end. Judged on the promise's own words as a voter read them when it was made; later redefinitions are recorded but do not replace them."
+    }
+  ]
+}

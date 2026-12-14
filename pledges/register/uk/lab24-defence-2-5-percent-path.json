@@ -1,0 +1,28 @@
+{
+  "id": "lab24-defence-2-5-percent-path",
+  "government": "uk",
+  "title": "Set out the path to spending 2.5% of GDP on defence",
+  "topic": "defence",
+  "geography": "UK",
+  "type": "action",
+  "source": {
+    "document": "labour-manifesto-2024",
+    "location": "p. 15",
+    "quote": "Labour will conduct a Strategic Defence Review within our first year in government, and we will set out the path to spending 2.5 per cent of GDP on defence."
+  },
+  "test": {
+    "doneWhen": "The government publishes a path to 2.5% of GDP: a stated year by which defence spending will reach 2.5% of GDP, on a stated definition (NATO-qualifying expenditure), with funding set out in a fiscal event or spending review.",
+    "evidence": "Prime Minister or Chancellor statement to Parliament (Hansard); HM Treasury spending review and budget documents; MoD 'Defence departmental resources' and NATO 'Defence expenditure of NATO countries' for the outturn share of GDP.",
+    "notes": "The pledge commits only to setting out a path, with no date for reaching 2.5%, so it is an action, not a spending target; whether spending then reaches 2.5% would be a separate pledge. The Strategic Defence Review half of the sentence ('within our first year') is a separate action and is not tested here."
+  },
+  "related": [],
+  "lock": {
+    "state": "proposed"
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://archive.org/download/labour-manifesto-ge-2024/Labour-Party-manifesto-2024.pdf",
+    "on": "2026-12-13",
+    "notes": "Matched word for word against the text layer (pdftotext -raw, story order) of the 8,128,701-byte, 136-page PDF (md5 bf109354ec82a520a0d8dd98b4c970ae; PDF metadata title 'Change  Labour Party Manifesto 2024', modified 2024-06-13) held by the Internet Archive item labour-manifesto-ge-2024; printed page numbers equal PDF page numbers. labour.org.uk and web.archive.org could not be reached from this environment on 2026-12-13."
+  }
+}

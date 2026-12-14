@@ -1,0 +1,56 @@
+{
+  "pledge": "lab24-debt-falling-fifth-year",
+  "retrieved": "2026-12-14",
+  "baselineDate": "2024-03-06",
+  "points": [
+    {
+      "period": "EFO Mar 2024",
+      "date": "2024-03-06",
+      "value": -0.3,
+      "published": "2024-03-06",
+      "source": "https://obr.uk/efo/economic-and-fiscal-outlook-march-2024/",
+      "note": "PSND ex BoE, 2027-28 to 2028-29 (4th to 5th forecast year; 2023-24 = current year): levels 93.2% to 92.9%; Table 4.14 and Table A.9 (levels), Table 5.1 'Change in public sector net debt (excluding the Bank of England) in fifth year': March 2024 forecast 'Met', -0.3, margin 0.3% of GDP (GBP 8.9bn), probability 54%. OBR para 1.25: 'this rule is met by a margin of £8.9 billion (0.3 per cent of GDP)'. Unrounded xlsx not retrieved."
+    },
+    {
+      "period": "EFO Oct 2024",
+      "date": "2024-10-30",
+      "value": 0.2,
+      "published": "2024-10-30",
+      "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2024/",
+      "note": "PSND ex BoE, 2028-29 to 2029-30: levels 95.6% to 95.8%; Table A.9 and Table 7.3 (dashboard, y/y change 0.2); unrounded 95.61 to 95.77 (+0.17) in detailed forecast tables (aggregates) Table 6.13. Table 7.4 (legislated targets): October 2024 forecast 'Not Met', +0.2, margin -0.2% of GDP (-GBP 5.8bn), probability 49.7%. Para 7.28: 'The fiscal mandate is not met by a small margin of 0.2 per cent of GDP (£5.8 billion) in 2029-30.' Debt rule switched to PSNFL in the new Charter at this Budget."
+    },
+    {
+      "period": "EFO Mar 2025",
+      "date": "2025-03-26",
+      "value": 0.2,
+      "published": "2025-03-26",
+      "source": "https://obr.uk/efo/economic-and-fiscal-outlook-march-2025/",
+      "note": "PSND ex BoE, 2028-29 to 2029-30: levels 94.8% to 95.0%; Table A.9 (levels) and Table 7.3 dashboard (y/y change in ratio 0.2). OBR no longer assesses a PSND ex BoE target; para 1.18: 'Net debt excluding the Bank of England rises in every year of the forecast as a share of GDP.' Para 6.22: rises 'to 95.0 per cent of GDP in 2029-30'. Unrounded xlsx not retrieved (download blocked)."
+    },
+    {
+      "period": "EFO Nov 2025",
+      "date": "2025-11-26",
+      "value": 0.0,
+      "published": "2025-11-26",
+      "source": "https://obr.uk/efo/economic-and-fiscal-outlook-november-2025/",
+      "note": "PSND ex BoE, 2029-30 to 2030-31: levels 95.3% to 95.3%; Table A.9 (levels) and Table 7.3 dashboard (y/y change 0.0). OBR Table 7.3 commentary: 'All measures are falling by the end of the forecast, excluding PSND excluding Bank of England which is flat by the end of the forecast.' Para 6.26: rises 'to 95.3 per cent of GDP in 2030-31'. Not falling at 1dp; unrounded sign unconfirmed (aggregates xlsx download blocked). Debt target now PSNFL, fixed at 2029-30."
+    },
+    {
+      "period": "EFO Mar 2026",
+      "date": "2026-03-03",
+      "value": -0.2,
+      "published": "2026-03-03",
+      "source": "https://obr.uk/efo/economic-and-fiscal-outlook-march-2026/",
+      "note": "PSND ex BoE, 2029-30 to 2030-31: levels 94.5% to 94.3%; Table A.9 (levels) and Table 6.1 dashboard (y/y change -0.2); unrounded 94.54 to 94.30 (-0.24) in detailed forecast tables (aggregates) Table 6.13 (sheet carries a 16 June 2026 correction note about PSND cells; ex BoE row consistent with EFO). Para 5.21: 'peaking in 2029-30 at 94.5 per cent of GDP, then declining slightly to 94.3 per cent of GDP in 2030-31'. No formal OBR verdict on a PSND ex BoE rule."
+    },
+    {
+      "period": "EFO Oct 2026",
+      "date": "2026-10-28",
+      "value": -0.2,
+      "published": "2026-10-28",
+      "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+      "note": "PSND ex BoE, 2030-31 to 2031-32: levels 94.2% to 94.0%; Table A.9 (levels) and Table 7.3 dashboard (y/y change -0.2); unrounded 94.17 to 94.01 (-0.16) in detailed forecast tables (aggregates) Table 6.13. Para 6.26: peak 94.7% in 2028-29, 'then to decline to 94 per cent of GDP in the final year of the forecast'. Para 1.22: 'Debt on either measure is forecast to be no lower in 2031-32 than in the current year.' No formal OBR verdict on a PSND ex BoE rule."
+    }
+  ],
+  "notes": "Change in public sector net debt excluding the Bank of England (PSND ex BoE), % of GDP, between the fourth and fifth forecast years of each OBR Economic and Fiscal Outlook, as printed (rounded to 0.1). This is the measure the rule used when the promise was made (editor's ruling, 14 December 2026). From October 2024 the government's rule used public sector net financial liabilities instead; OBR said the switch added £21.5bn of headroom (October 2024 EFO, para 7.7). On that replacement measure the forecasts were: EFO Oct 2024 -0.5; EFO Mar 2025 -0.4; EFO Nov 2025 -0.8; EFO Mar 2026 -1.0; EFO Oct 2026 -0.6. November 2025 is flat at one decimal place; the unrounded sign could not be confirmed because obr.uk blocked the download."
+}

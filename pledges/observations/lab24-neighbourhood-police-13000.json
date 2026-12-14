@@ -1,0 +1,42 @@
+{
+  "pledge": "lab24-neighbourhood-police-13000",
+  "retrieved": "2026-12-13",
+  "baselineDate": "2024-03-31",
+  "points": [
+    {
+      "period": "31 March 2023",
+      "date": "2023-03-31",
+      "value": 25183.7,
+      "published": "2026-07-22",
+      "source": "https://assets.publishing.service.gov.uk/media/6a5f86b0f869f6a53d0c8986/open-data-table-police-workforce-functions-220726.ods",
+      "note": "18,679.11 officers + 6,504.61 PCSOs, function 1a. Same as the register baseline (Tables F1/F3, 2023 edition)."
+    },
+    {
+      "period": "31 March 2024",
+      "date": "2024-03-31",
+      "value": 17186.0,
+      "firstValue": 19634.0,
+      "published": "2026-07-22",
+      "source": "https://assets.publishing.service.gov.uk/media/6a5f86b0f869f6a53d0c8986/open-data-table-police-workforce-functions-220726.ods",
+      "note": "10,838.58 officers + 6,347.37 PCSOs. First published 24 July 2024 as 13,424.05 + 6,209.91 = 19,634.0 (Tables F1/F3, police-workforce-mar24-tables-240724.ods). The Home Office withdrew those function figures on 19 March 2025 ('out of date and should not be used') after an NPCC validation exercise found forces had misrecorded neighbourhood and response roles; the revised figure is far lower."
+    },
+    {
+      "period": "31 March 2025",
+      "date": "2025-03-31",
+      "value": 17176.5,
+      "firstValue": 17174.9,
+      "published": "2026-07-22",
+      "source": "https://assets.publishing.service.gov.uk/media/6a5f86b0f869f6a53d0c8986/open-data-table-police-workforce-functions-220726.ods",
+      "note": "11,107.37 officers + 6,069.14 PCSOs. First published 23 July 2025 (Tables F1/F3: 11,104.37 + 6,070.57); revised for North Yorkshire (open data note 22)."
+    },
+    {
+      "period": "31 March 2026",
+      "date": "2026-03-31",
+      "value": 20516.8,
+      "published": "2026-07-22",
+      "source": "https://assets.publishing.service.gov.uk/media/6a5f86b0f869f6a53d0c8986/open-data-table-police-workforce-functions-220726.ods",
+      "note": "14,248.73 officers + 6,268.03 PCSOs (equal to Tables F1/F3 of the 31 March 2026 release). Excludes trainees destined for neighbourhood roles, unlike the Home Office programme measure (20,988.8 FTE including 472 trainees)."
+    }
+  ],
+  "notes": "Sum of FTE police officers and FTE PCSOs with function subgroup 1a 'Neighbourhood Policing', England and Wales, as at 31 March, computed from the Home Office functions open data table (latest vintage, published 22 July 2026, which 'supersedes previously published data'). Read on 2026-12-13. Comparability warning: open data note 18 says the data validation exercise prompted by the December 2024 Neighbourhood Policing Guarantee caused 'revisions and improved data quality in the function dataset from March 2024 onwards', and that students in classroom training are no longer coded 1a. The 31 March 2023 baseline (25,183.7) was not revalidated, so the drop to 17,186.0 in 2024 is largely a recording change, not 8,000 fewer neighbourhood officers. Measured against the 2023 baseline, the 13,000 target (38,183.7) is not comparable with post-2024 data; an editor should decide the baseline before locking (see OPEN-QUESTIONS item 6)."
+}

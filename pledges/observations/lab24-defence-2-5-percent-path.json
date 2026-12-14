@@ -1,0 +1,28 @@
+{
+  "pledge": "lab24-defence-2-5-percent-path",
+  "retrieved": "2026-12-13",
+  "done": true,
+  "events": [
+    {
+      "date": "2025-02-25",
+      "description": "The Prime Minister announced defence spending will rise to 2.5% of GDP from April 2027, with an ambition of 3% in the next parliament.",
+      "evidence": "https://www.gov.uk/government/news/prime-minister-sets-out-biggest-sustained-increase-in-defence-spending-since-the-cold-war-protecting-british-people-in-new-era-for-national-security"
+    },
+    {
+      "date": "2025-03-26",
+      "description": "The Spring Statement 2025 document set out NATO-qualifying defence spending rising to 2.5% of GDP from April 2027, with the funding set out in the document.",
+      "evidence": "https://www.gov.uk/government/publications/spring-statement-2025-document"
+    },
+    {
+      "date": "2025-06-11",
+      "description": "Spending Review 2025 set out a path to 2.6% of GDP on defence by 2027, with an ambition of 3% in the next parliament.",
+      "evidence": "https://www.gov.uk/government/publications/spending-review-2025-document"
+    },
+    {
+      "date": "2026-06-30",
+      "description": "The Defence Investment Plan funding explainer set out NATO spending of 2.6% of GDP in 2026 to 27 and 2.7% in each year from 2027 to 28, with funding lines.",
+      "evidence": "https://www.gov.uk/government/publications/the-defence-investment-plan"
+    }
+  ],
+  "notes": "Judged only on the path being set out, per doneWhen: a stated year (April 2027), NATO-qualifying definition, and funding in fiscal events (Spring Statement 2025, Spending Review 2025) and the Defence Investment Plan. The Spring Statement and Spending Review figures were read from the published PDFs. Whether outturn reaches 2.5% is not tested here. The Hansard record of the 25 February 2025 statement was not retrieved."
+}

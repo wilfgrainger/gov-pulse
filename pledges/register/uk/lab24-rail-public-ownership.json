@@ -1,0 +1,28 @@
+{
+  "id": "lab24-rail-public-ownership",
+  "government": "uk",
+  "title": "Bring passenger railways into public ownership as contracts expire",
+  "topic": "transport",
+  "geography": "England",
+  "type": "action",
+  "source": {
+    "document": "labour-manifesto-2024",
+    "location": "p. 33",
+    "quote": "We will put passengers at the heart of the service by reforming the railways and bringing them into public ownership. We will do this as contracts with existing operators expire or are broken through a failure to deliver, without costing taxpayers a penny in compensation."
+  },
+  "test": {
+    "doneWhen": "Every passenger rail service contracted by the Department for Transport (franchise or National Rail Contract) is run by a publicly owned operator, and no compensation was paid to an outgoing operator for early termination.",
+    "evidence": "Passenger Railway Services (Public Ownership) legislation on legislation.gov.uk; DfT announcements and written statements on each transfer to DfT Operator / Great British Railways; DfT annual accounts for any termination compensation; ORR passenger rail usage statistics for the share of journeys on publicly owned operators.",
+    "notes": "Scope is DfT-contracted operators, which run mainly in England with some cross-border services; Welsh and Scottish operators were already publicly owned. Open access operators are expressly kept (p. 34). Establishing Great British Railways is a related but separate commitment."
+  },
+  "related": [],
+  "lock": {
+    "state": "proposed"
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://archive.org/download/labour-manifesto-ge-2024/Labour-Party-manifesto-2024.pdf",
+    "on": "2026-12-13",
+    "notes": "Matched word for word against the text layer (pdftotext -raw, story order) of the 8,128,701-byte, 136-page PDF (md5 bf109354ec82a520a0d8dd98b4c970ae; PDF metadata title 'Change  Labour Party Manifesto 2024', modified 2024-06-13) held by the Internet Archive item labour-manifesto-ge-2024; printed page numbers equal PDF page numbers. labour.org.uk and web.archive.org could not be reached from this environment on 2026-12-13."
+  }
+}

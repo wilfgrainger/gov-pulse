@@ -1,0 +1,28 @@
+{
+  "pledge": "lab24-great-british-energy",
+  "retrieved": "2026-12-13",
+  "done": true,
+  "events": [
+    {
+      "date": "2024-07-25",
+      "description": "The Great British Energy Bill was introduced in the House of Commons.",
+      "evidence": "https://bills.parliament.uk/bills/3738"
+    },
+    {
+      "date": "2024-10-10",
+      "description": "Great British Energy Group Limited was incorporated (company number SC825539), wholly owned by the Secretary of State for Energy Security and Net Zero.",
+      "evidence": "https://www.gov.uk/government/publications/great-british-energy-annual-report-and-accounts-2025-to-2026"
+    },
+    {
+      "date": "2025-05-15",
+      "description": "The Great British Energy Act 2025 received Royal Assent and came into force on the day it was passed; the company was designated as Great British Energy under section 1(1).",
+      "evidence": "https://www.legislation.gov.uk/ukpga/2025/16/enacted"
+    },
+    {
+      "date": "2026-09-14",
+      "description": "Great British Energy published its first annual report and accounts, covering incorporation to 31 March 2026.",
+      "evidence": "https://www.gov.uk/government/publications/great-british-energy-annual-report-and-accounts-2025-to-2026"
+    }
+  ],
+  "notes": "The annual report describes GBE as a publicly owned energy company operating as an arm's-length body sponsored by DESNZ. The 8.3 billion pound capitalisation commitment is a separate pledge and not assessed. Companies House register not separately retrieved; incorporation date taken from the annual report."
+}

@@ -1,0 +1,192 @@
+{
+  "pledge": "pfc-rtt-18-weeks",
+  "retrieved": "2026-12-13",
+  "baselineDate": "2024-09-30",
+  "points": [
+    {
+      "period": "September 2024",
+      "date": "2024-09-30",
+      "value": 58.5,
+      "published": "2026-05-14",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/05/Mar26-RTT-statistical-press-notice-PDF-545K-Dc1i9U.pdf"
+    },
+    {
+      "period": "October 2024",
+      "date": "2024-10-31",
+      "value": 58.9,
+      "published": "2026-05-14",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/05/Mar26-RTT-statistical-press-notice-PDF-545K-Dc1i9U.pdf"
+    },
+    {
+      "period": "November 2024",
+      "date": "2024-11-30",
+      "value": 59.2,
+      "published": "2026-05-14",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/05/Mar26-RTT-statistical-press-notice-PDF-545K-Dc1i9U.pdf",
+      "firstValue": 59.1,
+      "note": "First published as 59.1% in the November 2024 press notice (9 January 2025); 59.2% in Table 2 of the March 2026 notice, whose 18-week figures include estimates for missing providers."
+    },
+    {
+      "period": "December 2024",
+      "date": "2024-12-31",
+      "value": 58.9,
+      "published": "2026-05-14",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/05/Mar26-RTT-statistical-press-notice-PDF-545K-Dc1i9U.pdf"
+    },
+    {
+      "period": "January 2025",
+      "date": "2025-01-31",
+      "value": 58.9,
+      "published": "2026-05-14",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/05/Mar26-RTT-statistical-press-notice-PDF-545K-Dc1i9U.pdf"
+    },
+    {
+      "period": "February 2025",
+      "date": "2025-02-28",
+      "value": 59.2,
+      "published": "2026-05-14",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/05/Mar26-RTT-statistical-press-notice-PDF-545K-Dc1i9U.pdf"
+    },
+    {
+      "period": "March 2025",
+      "date": "2025-03-31",
+      "value": 59.8,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    },
+    {
+      "period": "April 2025",
+      "date": "2025-04-30",
+      "value": 59.7,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    },
+    {
+      "period": "May 2025",
+      "date": "2025-05-31",
+      "value": 60.9,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    },
+    {
+      "period": "June 2025",
+      "date": "2025-06-30",
+      "value": 61.5,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    },
+    {
+      "period": "July 2025",
+      "date": "2025-07-31",
+      "value": 61.3,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    },
+    {
+      "period": "August 2025",
+      "date": "2025-08-31",
+      "value": 61.0,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    },
+    {
+      "period": "September 2025",
+      "date": "2025-09-30",
+      "value": 61.8,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    },
+    {
+      "period": "October 2025",
+      "date": "2025-10-31",
+      "value": 61.8,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    },
+    {
+      "period": "November 2025",
+      "date": "2025-11-30",
+      "value": 61.8,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    },
+    {
+      "period": "December 2025",
+      "date": "2025-12-31",
+      "value": 61.5,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    },
+    {
+      "period": "January 2026",
+      "date": "2026-01-31",
+      "value": 61.5,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    },
+    {
+      "period": "February 2026",
+      "date": "2026-02-28",
+      "value": 62.6,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    },
+    {
+      "period": "March 2026",
+      "date": "2026-03-31",
+      "value": 65.3,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    },
+    {
+      "period": "April 2026",
+      "date": "2026-04-30",
+      "value": 65.0,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    },
+    {
+      "period": "May 2026",
+      "date": "2026-05-31",
+      "value": 65.6,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    },
+    {
+      "period": "June 2026",
+      "date": "2026-06-30",
+      "value": 65.8,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    },
+    {
+      "period": "July 2026",
+      "date": "2026-07-31",
+      "value": 65.4,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    },
+    {
+      "period": "August 2026",
+      "date": "2026-08-31",
+      "value": 65.2,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    },
+    {
+      "period": "September 2026",
+      "date": "2026-09-30",
+      "value": 65.8,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    },
+    {
+      "period": "October 2026",
+      "date": "2026-10-31",
+      "value": 65.8,
+      "published": "2026-12-10",
+      "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf"
+    }
+  ],
+  "notes": "Percentage of incomplete RTT pathways within 18 weeks, England, including NHS England's estimates for missing providers (the headline basis of the press notices). Read from Table 2 of NHS England's monthly RTT statistical press notices (PDFs downloaded from england.nhs.uk on 2026-12-13; the HTML statistics pages block scripted requests). September 2024 to February 2025 are taken from the March 2026 notice (14 May 2026), the latest notice whose Table 2 lists those months; March 2025 to October 2026 from the October 2026 notice (10 December 2026). Where both notices list a month (March 2025 to March 2026) the values agree. 'published' is the date of the notice cited, not first publication. Earlier notices (to March 2025) printed Table 2 without estimates for missing trusts; against the current basis only November 2024 differs (59.1% first published, 59.2% now). The September 2024 value (58.5%) is unchanged from its first publication on 14 November 2024. First values for other months were not checked individually. The 2.7-point rise between February and March 2026 is in the official series; the March 2026 notice's text gives no specific explanation for it (checked 2026-12-13). The RTT Overview Timeseries workbook (the collector's usual source) could not be downloaded because its listing page is blocked."
+}

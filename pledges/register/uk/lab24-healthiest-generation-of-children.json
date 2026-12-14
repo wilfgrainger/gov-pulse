@@ -1,0 +1,26 @@
+{
+  "id": "lab24-healthiest-generation-of-children",
+  "government": "uk",
+  "title": "Raise the healthiest generation of children in our history",
+  "topic": "health",
+  "geography": "UK",
+  "type": "vague",
+  "source": {
+    "document": "labour-manifesto-2024",
+    "location": "p. 95",
+    "quote": "So right at the core of our mission will be a bold new ambition to raise the healthiest generation of children in our history."
+  },
+  "test": {
+    "whyUntestable": "No measure, baseline, geography or date. 'Healthiest' could mean obesity, dental decay, mental health, mortality or vaccination, which can move in different directions, and 'in our history' sets no fixed comparison point. It becomes testable only if the government names indicators and a date (for example in a child health action plan)."
+  },
+  "related": [],
+  "lock": {
+    "state": "proposed"
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://archive.org/download/labour-manifesto-ge-2024/Labour-Party-manifesto-2024.pdf",
+    "on": "2026-12-13",
+    "notes": "Matched word for word against the text layer (pdftotext -raw, story order) of the 8,128,701-byte, 136-page PDF (md5 bf109354ec82a520a0d8dd98b4c970ae; PDF metadata title 'Change  Labour Party Manifesto 2024', modified 2024-06-13) held by the Internet Archive item labour-manifesto-ge-2024; printed page numbers equal PDF page numbers. labour.org.uk and web.archive.org could not be reached from this environment on 2026-12-13."
+  }
+}

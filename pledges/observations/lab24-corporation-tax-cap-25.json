@@ -1,0 +1,29 @@
+{
+  "pledge": "lab24-corporation-tax-cap-25",
+  "retrieved": "2026-12-13",
+  "baselineDate": "2024-07-04",
+  "points": [
+    {
+      "period": "Financial year 2024 (from 1 April 2024)",
+      "date": "2024-07-04",
+      "value": 25,
+      "published": "2026-04-01",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-corporation-tax/rates-and-allowances-corporation-tax"
+    },
+    {
+      "period": "Financial year 2025 (from 1 April 2025)",
+      "date": "2025-04-01",
+      "value": 25,
+      "published": "2026-04-01",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-corporation-tax/rates-and-allowances-corporation-tax"
+    },
+    {
+      "period": "Financial year 2026 (from 1 April 2026)",
+      "date": "2026-04-01",
+      "value": 25,
+      "published": "2026-04-01",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-corporation-tax/rates-and-allowances-corporation-tax"
+    }
+  ],
+  "notes": "HMRC 'Corporation Tax rates and allowances' (updated 1 April 2026), table 'Rates for Corporation Tax years starting 1 April': main rate (companies with profits over £250,000) 25% for 2024, 2025 and 2026. No in-year change. Budget 2026 (28 October 2026) keeps 'the headline rate at 25%' but raises the Bank Corporation Tax Surcharge from 3% to 6% from 1 January 2027 to 31 March 2028; the surcharge is a separate charge on banking companies, not the main rate, so it is outside this test (context for the page). baselineDate is the end of the baseline financial year 2024. FY2026's point is dated to the end of the financial year in progress; the rate for that year is set. Each point is dated from the day those rates took effect (the first point is the position on 4 July 2024), so no point carries a future date."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "lab24-mental-health-parity",
+  "government": "uk",
+  "title": "Give mental health the same attention and focus as physical health",
+  "topic": "health",
+  "geography": "England",
+  "type": "vague",
+  "source": {
+    "document": "labour-manifesto-2024",
+    "location": "p. 95",
+    "quote": "And, as a crucial part of that, we will reform the NHS to ensure we give mental health the same attention and focus as physical health."
+  },
+  "test": {
+    "whyUntestable": "'Attention and focus' has no defined measure. Possible proxies (mental health share of NHS spending under the Mental Health Investment Standard, or waiting-time standards matching physical health) are not named in the pledge, and choosing one would be our judgement, not the pledge's terms. Specific mental health pledges (8,500 staff, Mental Health Act reform) are tested separately."
+  },
+  "related": [],
+  "lock": {
+    "state": "proposed"
+  },
+  "verification": {
+    "quoteVerified": true,
+    "against": "https://archive.org/download/labour-manifesto-ge-2024/Labour-Party-manifesto-2024.pdf",
+    "on": "2026-12-13",
+    "notes": "Matched word for word against the text layer (pdftotext -raw, story order) of the 8,128,701-byte, 136-page PDF (md5 bf109354ec82a520a0d8dd98b4c970ae; PDF metadata title 'Change  Labour Party Manifesto 2024', modified 2024-06-13) held by the Internet Archive item labour-manifesto-ge-2024; printed page numbers equal PDF page numbers. labour.org.uk and web.archive.org could not be reached from this environment on 2026-12-13."
+  }
+}

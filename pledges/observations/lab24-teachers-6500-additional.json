@@ -1,0 +1,34 @@
+{
+  "pledge": "lab24-teachers-6500-additional",
+  "retrieved": "2026-12-13",
+  "baselineDate": "2023-11-30",
+  "points": [
+    {
+      "period": "November 2023",
+      "date": "2023-11-30",
+      "value": 468694.3,
+      "firstValue": 468693,
+      "published": "2026-06-04",
+      "source": "https://explore-education-statistics.service.gov.uk/find-statistics/school-workforce-in-england/2025",
+      "note": "Latest vintage from the 2025 release's time series table; first published 6 June 2024 as 468,693 (the register baseline)."
+    },
+    {
+      "period": "November 2024",
+      "date": "2024-11-30",
+      "value": 468279.3,
+      "firstValue": 468258,
+      "published": "2026-06-04",
+      "source": "https://explore-education-statistics.service.gov.uk/find-statistics/school-workforce-in-england/2025",
+      "note": "First published 5 June 2025 as 468,258 FTE (2024 release headline)."
+    },
+    {
+      "period": "November 2025",
+      "date": "2025-11-30",
+      "value": 466372.3,
+      "published": "2026-06-04",
+      "source": "https://explore-education-statistics.service.gov.uk/find-statistics/school-workforce-in-england/2025",
+      "note": "2025 release headline: 466,372 FTE of all school teachers."
+    }
+  ],
+  "notes": "FTE of all teachers (qualified and unqualified) in state-funded schools in England, School Workforce Census, November. Values from the time series table 'Teacher and support staff FTE in state-funded schools in England between 2010/11 and 2025/26' on the DfE 2025 release page (published 4 June 2026), read on 2026-12-13; first values from the 2023 and 2024 release headlines. 'date' uses the end of the census month (the census is taken on the first Thursday of November). Context, not used in the test: the 2025 release also reports 'FTE progress towards 6,500 additional teachers pledge 5,955', a government measure combining secondary schools, special schools and further education; this test counts all state-funded school teachers only (see OPEN-QUESTIONS item 4)."
+}

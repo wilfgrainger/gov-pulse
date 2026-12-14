@@ -1,0 +1,71 @@
+{
+  "pledge": "pfc-rhdi-per-head",
+  "retrieved": "2026-12-13",
+  "baselineDate": "2024-06-30",
+  "points": [
+    {
+      "period": "2024 Q2",
+      "date": "2024-06-30",
+      "value": 6455,
+      "published": "2026-09-30",
+      "source": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/crxx/ukea/data"
+    },
+    {
+      "period": "2024 Q3",
+      "date": "2024-09-30",
+      "value": 6538,
+      "published": "2026-09-30",
+      "source": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/crxx/ukea/data"
+    },
+    {
+      "period": "2024 Q4",
+      "date": "2024-12-31",
+      "value": 6635,
+      "published": "2026-09-30",
+      "source": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/crxx/ukea/data"
+    },
+    {
+      "period": "2025 Q1",
+      "date": "2025-03-31",
+      "value": 6603,
+      "published": "2026-09-30",
+      "source": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/crxx/ukea/data"
+    },
+    {
+      "period": "2025 Q2",
+      "date": "2025-06-30",
+      "value": 6568,
+      "published": "2026-09-30",
+      "source": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/crxx/ukea/data"
+    },
+    {
+      "period": "2025 Q3",
+      "date": "2025-09-30",
+      "value": 6504,
+      "published": "2026-09-30",
+      "source": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/crxx/ukea/data"
+    },
+    {
+      "period": "2025 Q4",
+      "date": "2025-12-31",
+      "value": 6562,
+      "published": "2026-09-30",
+      "source": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/crxx/ukea/data"
+    },
+    {
+      "period": "2026 Q1",
+      "date": "2026-03-31",
+      "value": 6511,
+      "published": "2026-09-30",
+      "source": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/crxx/ukea/data"
+    },
+    {
+      "period": "2026 Q2",
+      "date": "2026-06-30",
+      "value": 6577,
+      "published": "2026-09-30",
+      "source": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/crxx/ukea/data"
+    }
+  ],
+  "notes": "All values from the latest ONS vintage of CRXX (UKEA, Quarterly National Accounts released 30 September 2026; next release 22 December 2026), chained volume measure with reference year 2024, GBP per head per quarter, seasonally adjusted. The register baseline (5,954 for 2024 Q2) is from the September 2024 vintage on an older reference year; ONS has since re-referenced the series (to 2022 in March 2025, 2023 in September 2025, 2024 in September 2026) and revised it, so levels are not comparable across vintages; compare quarters only within this vintage (2024 Q2 = 6,455 here). firstValue is omitted because every quarter's first estimate was published on an earlier reference year; first estimates are in the archived versions at https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/crxx/ukea/previous/v33 onwards. 2026 Q3 RHDI is not yet published (due 22 December 2026)."
+}

@@ -1,0 +1,13 @@
+{
+  "pledge": "lab24-business-tax-roadmap",
+  "retrieved": "2026-12-13",
+  "done": true,
+  "events": [
+    {
+      "date": "2024-10-30",
+      "description": "HM Treasury published the Corporate Tax Roadmap alongside the Budget, setting out plans for Corporation Tax and a small number of other taxes over the course of the parliament, including capping the headline rate at 25%, retaining the small profits rate, permanent full expensing and R&D relief.",
+      "evidence": "https://www.gov.uk/government/publications/corporate-tax-roadmap-2024"
+    }
+  ],
+  "notes": "The document is titled the Corporate Tax Roadmap and covers Corporation Tax and a small number of other taxes rather than every business tax. Counted as meeting doneWhen because it sets out rates, reliefs and their direction for the parliament and is the Treasury's roadmap document; the register's evidence line names it. Whether it allows businesses to plan investments with confidence is not tested."
+}
