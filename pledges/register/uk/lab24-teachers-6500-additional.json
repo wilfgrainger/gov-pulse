@@ -59,12 +59,20 @@
   },
   "related": [],
   "lock": {
-    "state": "proposed"
+    "state": "locked",
+    "on": "2026-12-14"
   },
   "verification": {
     "quoteVerified": true,
     "against": "https://archive.org/download/labour-manifesto-ge-2024/Labour-Party-manifesto-2024.pdf",
     "on": "2026-12-13",
     "notes": "Matched word for word against the text layer (pdftotext -raw, story order) of the 8,128,701-byte, 136-page PDF (md5 bf109354ec82a520a0d8dd98b4c970ae; PDF metadata title 'Change  Labour Party Manifesto 2024', modified 2024-06-13) held by the Internet Archive item labour-manifesto-ge-2024; printed page numbers equal PDF page numbers. labour.org.uk and web.archive.org could not be reached from this environment on 2026-12-13."
-  }
+  },
+  "decisions": [
+    {
+      "on": "2026-12-14",
+      "question": "Gross recruits or a net increase, and does further education count?",
+      "decision": "A net increase in schools. 'An additional 6,500 new expert teachers' reads as 6,500 more teachers than before, not 6,500 hires that may only replace leavers. The manifesto set it among school policies; the government's later inclusion of further education is a redefinition and is not substituted."
+    }
+  ]
 }

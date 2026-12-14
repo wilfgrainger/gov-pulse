@@ -62,5 +62,12 @@
     "against": "https://assets.publishing.service.gov.uk/media/6751af4719e0c816d18d1df3/Plan_for_Change.pdf",
     "on": "2026-12-13",
     "notes": "Quote segments separated by ' … ' were each matched verbatim against pdftotext output of the PDF (sha256 f9f12342…b816); page numbers are the printed page numbers (PDF page in brackets)."
-  }
+  },
+  "decisions": [
+    {
+      "on": "2026-12-14",
+      "question": "What counts as a decision?",
+      "decision": "Every development consent decision under the Planning Act 2008, granted or refused, in England or Wales, from 9 July 2024 to the end of the parliament. The milestone says 'decisions', not approvals. The page 24 comparison with the previous parliament is context, not the test. No official count is published, so the status stays unavailable until one is: we do not count cases ourselves."
+    }
+  ]
 }

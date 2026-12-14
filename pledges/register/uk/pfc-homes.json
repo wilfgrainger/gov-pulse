@@ -37,8 +37,8 @@
       "date": "2029-07-09",
       "basis": "End of Parliament: automatic dissolution on the fifth anniversary of first meeting (9 July 2024), Dissolution and Calling of Parliament Act 2022, s. 4 (dissolves 'at the beginning of the day' of the anniversary, so 8 July 2029 is the last full day). Checked against legislation.gov.uk and Hansard (Commons first sat to elect the Speaker on 9 July 2024). The milestone says 'this Parliament'; MHCLG measures 'during the current parliament' from 9 July 2024."
     },
-    "trajectory": "none",
-    "rationale": "The document names net additional dwellings in England (p. 24; footnote 4 cites the MHCLG net supply of housing collection). MHCLG's own method for tracking this milestone (published in the net additional dwellings releases, e.g. 2025-26 release of 26 November 2026, section 'Estimating net additional dwellings since 1 April 2026') counts from 9 July 2024, removes pre-9-July 2024-25 deliveries using the weekly EPC profile, and estimates periods without outturn from new-build EPC lodgements less a 5-year average demolitions ratio. Those EPC-based figures are labelled official statistics, not accredited; the final judgement should use outturn net additions where available plus MHCLG's adjustment for the part-year at each end. Trajectory 'none' because the document itself expects delivery to back-load ('we expect the number of new homes to start rising significantly in the third year of the Parliament', p. 25). Ambiguities: net additional dwellings count conversions and changes of use, not only new builds ('building'); 'safe and decent' is not measured; financial-year outturn does not align with the Parliament, so the last months are an estimate until the 2029-30 outturn (around November 2030).",
+    "trajectory": "linear",
+    "rationale": "The document names net additional dwellings in England (p. 24; footnote 4 cites the MHCLG net supply of housing collection). MHCLG's own method for tracking this milestone (published in the net additional dwellings releases, e.g. 2025-26 release of 26 November 2026, section 'Estimating net additional dwellings since 1 April 2026') counts from 9 July 2024, removes pre-9-July 2024-25 deliveries using the weekly EPC profile, and estimates periods without outturn from new-build EPC lodgements less a 5-year average demolitions ratio. Those EPC-based figures are labelled official statistics, not accredited; the final judgement should use outturn net additions where available plus MHCLG's adjustment for the part-year at each end. Trajectory 'none' because the document itself expects delivery to back-load ('we expect the number of new homes to start rising significantly in the third year of the Parliament', p. 25). Ambiguities: net additional dwellings count conversions and changes of use, not only new builds ('building'); 'safe and decent' is not measured; financial-year outturn does not align with the Parliament, so the last months are an estimate until the 2029-30 outturn (around November 2030). Pace (14 December 2026): judged against a straight path to 1.5 million, so a shortfall shows before the deadline rather than only at it.",
     "alternatives": [
       {
         "metric": "Net additional dwellings for the five financial years 2024-25 to 2028-29",
@@ -61,12 +61,20 @@
     "pfc-infrastructure-decisions"
   ],
   "lock": {
-    "state": "proposed"
+    "state": "locked",
+    "on": "2026-12-14"
   },
   "verification": {
     "quoteVerified": true,
     "against": "https://assets.publishing.service.gov.uk/media/6751af4719e0c816d18d1df3/Plan_for_Change.pdf",
     "on": "2026-12-13",
     "notes": "Quote segments separated by ' … ' were each matched verbatim against pdftotext output of the PDF (sha256 f9f12342…b816); page numbers are the printed page numbers (PDF page in brackets)."
-  }
+  },
+  "decisions": [
+    {
+      "on": "2026-12-14",
+      "question": "Which window counts for 1.5 million homes?",
+      "decision": "The milestone's own words: net additional dwellings in England 'over the course of this Parliament', counted by the government's method from 9 July 2024. The manifesto promise is judged separately on financial years. Judged on the promise's own words as a voter read them when it was made; later redefinitions are recorded but do not replace them."
+    }
+  ]
 }

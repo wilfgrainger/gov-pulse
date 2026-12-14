@@ -60,12 +60,20 @@
     "pfc-gdp-per-head"
   ],
   "lock": {
-    "state": "proposed"
+    "state": "locked",
+    "on": "2026-12-14"
   },
   "verification": {
     "quoteVerified": true,
     "against": "https://assets.publishing.service.gov.uk/media/6751af4719e0c816d18d1df3/Plan_for_Change.pdf",
     "on": "2026-12-13",
     "notes": "Quote segments separated by ' … ' were each matched verbatim against pdftotext output of the PDF (sha256 f9f12342…b816); page numbers are the printed page numbers (PDF page in brackets)."
-  }
+  },
+  "decisions": [
+    {
+      "on": "2026-12-14",
+      "question": "Higher than when?",
+      "decision": "Real household disposable income per person at the end of the parliament (2029 Q2) higher than at its start (2024 Q2), both read from the same, latest ONS release, so revisions apply to both ends alike. 'Higher living standards … by the end of the Parliament' names no other comparison point, so the start of the parliament is the natural one."
+    }
+  ]
 }

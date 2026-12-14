@@ -11,7 +11,7 @@
     "quote": "As a first step, in England we will deliver an extra two million NHS operations, scans, and appointments every year; that is 40,000 more appointments every week. We will do this by incentivising staff to carry out additional appointments out of hours."
   },
   "test": {
-    "metric": "Additional elective operations, outpatient appointments and diagnostic tests in England in a 12-month period, compared with the same 12 months one year earlier",
+    "metric": "Elective operations, outpatient appointments and diagnostic tests in England in each 12-month period of the parliament, compared with the 12 months to June 2024",
     "series": {
       "publisher": "NHS England",
       "title": "Recovery of elective activity (management information); Additional elective operations, appointments and tests (official statistics)",
@@ -23,13 +23,14 @@
     },
     "baseline": {
       "value": null,
-      "period": "12 months to June 2024 (July 2023 to June 2024), the comparison year for the first year of the pledge",
-      "note": "No value was published before 4 July 2024: NHS England first published this series as management information in February 2025 (official statistics from June 2025, historic months in July 2025), built specifically to measure this pledge. The pledge counts a flow, so each test year's baseline is the preceding 12 months; record the published comparison-year total from NHS England, never an estimate."
+      "period": "12 months to June 2024 (July 2023 to June 2024), the year before the election",
+      "note": "No value was published before 4 July 2024: NHS England first published this series as management information in February 2025, built to measure this pledge. Record the published total for July 2023 to June 2024 from the same vintage as each test year, never an estimate."
     },
     "target": {
       "comparator": ">=",
       "value": 2000000,
-      "description": "At least 2,000,000 more in-scope operations, appointments and tests in each 12-month period than in the same 12 months a year earlier (40,000 a week x 50 weeks; the manifesto uses both figures). Tested for each year of the Parliament: the pledge says 'every year', so meeting it once is not enough."
+      "relativeTo": "baseline",
+      "description": "At least 2,000,000 more in-scope operations, appointments and tests than in July 2023 to June 2024, in each 12-month period of the parliament (40,000 a week x 50 weeks; the manifesto uses both figures). Meeting it once is not enough: the pledge says 'every year'."
     },
     "deadline": {
       "date": "2029-07-09",
@@ -54,12 +55,20 @@
   },
   "related": [],
   "lock": {
-    "state": "proposed"
+    "state": "locked",
+    "on": "2026-12-14"
   },
   "verification": {
     "quoteVerified": true,
     "against": "https://archive.org/download/labour-manifesto-ge-2024/Labour-Party-manifesto-2024.pdf",
     "on": "2026-12-13",
     "notes": "Matched word for word against the text layer (pdftotext -raw, story order) of the 8,128,701-byte, 136-page PDF (md5 bf109354ec82a520a0d8dd98b4c970ae; PDF metadata title 'Change  Labour Party Manifesto 2024', modified 2024-06-13) held by the Internet Archive item labour-manifesto-ge-2024; printed page numbers equal PDF page numbers. labour.org.uk and web.archive.org could not be reached from this environment on 2026-12-13."
-  }
+  },
+  "decisions": [
+    {
+      "on": "2026-12-14",
+      "question": "Extra compared with what, and in which years?",
+      "decision": "Every year of the parliament must have at least 2 million more operations, appointments and tests than the 12 months before the election (July 2023 to June 2024). 'Extra … every year' reads as extra on the level Labour inherited, kept up each year, not growth on the year before. All activity above that level counts, whatever the cause, because the series cannot separate it. Judged on the promise's own words as a voter read them when it was made; later redefinitions are recorded but do not replace them."
+    }
+  ]
 }

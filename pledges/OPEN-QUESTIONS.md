@@ -18,26 +18,20 @@ Recorded in each pledge file's `decisions` and shown on its page.
   zero-carbon by 2030, locked). The milestone's 95% is tracked separately and
   does not replace it.
 
+- **Principle for the rest:** each promise is judged on its own words as a
+  voter read them when it was made; later redefinitions are recorded but do
+  not replace them. Applied to homes (each document's own window; judged on
+  pace), teachers (net increase in schools), 40,000 appointments (every year
+  against the year before the election), police (manifesto: 31 March 2024
+  revalidated baseline; milestone: specials missing can only understate),
+  infrastructure decisions (granted or refused, England and Wales; no
+  official count yet) and living standards (2024 Q2 to 2029 Q2, same release).
+
 ## Definitions that change the verdict
 
-1. **1.5 million homes.** `lab24-1-5m-homes` counts financial years 2024-25 to
-   2028-29; `pfc-homes` counts from 9 July 2024 using MHCLG's milestone
-   method. Same number, two windows. Align them or explain the difference.
-2. **6,500 teachers.** Gross recruitment or a net increase? Schools only, or
-   including further education (the government later counted FE)?
-3. **40,000 appointments a week.** The NHS series counts normal growth in
-   activity as "extra", and "every year" means each year should be tested,
-   not only the first.
-4. **Neighbourhood police.** The Home Office measure excludes special
-   constables, whom the pledge names, and its baseline (31 March 2025)
-   postdates the milestone paper. The manifesto record uses 31 March 2023.
-5. **Infrastructure decisions.** The milestone paper gives two different
-   comparisons (p. 12 against p. 24) and does not say whether refusals or
-   Welsh projects count.
-6. **Debt rule moved.** From November 2025 the rule targets 2029-30, no longer
-   the fifth forecast year. The observations give both readings; choose one.
-7. **Living standards.** The paper names no comparison point; the proposed
-   test is 2024 Q2 to 2029 Q2 within one vintage, which ONS revises heavily.
+1. **Debt rule moved.** Settled in principle (judge "debt" as it was measured
+   when promised: PSND ex BoE in the fifth forecast year); figures for each
+   OBR forecast are still being collected.
 
 ## Series problems
 

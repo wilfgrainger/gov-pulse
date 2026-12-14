@@ -61,12 +61,20 @@
     "lab24-neighbourhood-police-13000"
   ],
   "lock": {
-    "state": "proposed"
+    "state": "locked",
+    "on": "2026-12-14"
   },
   "verification": {
     "quoteVerified": true,
     "against": "https://assets.publishing.service.gov.uk/media/6751af4719e0c816d18d1df3/Plan_for_Change.pdf",
     "on": "2026-12-13",
     "notes": "Quote segments separated by ' … ' were each matched verbatim against pdftotext output of the PDF (sha256 f9f12342…b816); page numbers are the printed page numbers (PDF page in brackets)."
-  }
+  },
+  "decisions": [
+    {
+      "on": "2026-12-14",
+      "question": "The Home Office measure leaves out special constables, whom the milestone names. What then?",
+      "decision": "The milestone counts officers, PCSOs and special constables from its 31 March 2025 baseline. The published measure leaves specials out, so it can only understate progress. The verdict stands while it shows on track or achieved. If it ever shows off track by less than the specials could make up, it is reported as unavailable until specials are published."
+    }
+  ]
 }

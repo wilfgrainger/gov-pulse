@@ -1,7 +1,7 @@
 {
   "pledge": "lab24-neighbourhood-police-13000",
   "retrieved": "2026-12-13",
-  "baselineDate": "2023-03-31",
+  "baselineDate": "2024-03-31",
   "points": [
     {
       "period": "31 March 2023",
@@ -38,6 +38,5 @@
       "note": "14,248.73 officers + 6,268.03 PCSOs (equal to Tables F1/F3 of the 31 March 2026 release). Excludes trainees destined for neighbourhood roles, unlike the Home Office programme measure (20,988.8 FTE including 472 trainees)."
     }
   ],
-  "notes": "Sum of FTE police officers and FTE PCSOs with function subgroup 1a 'Neighbourhood Policing', England and Wales, as at 31 March, computed from the Home Office functions open data table (latest vintage, published 22 July 2026, which 'supersedes previously published data'). Read on 2026-12-13. Comparability warning: open data note 18 says the data validation exercise prompted by the December 2024 Neighbourhood Policing Guarantee caused 'revisions and improved data quality in the function dataset from March 2024 onwards', and that students in classroom training are no longer coded 1a. The 31 March 2023 baseline (25,183.7) was not revalidated, so the drop to 17,186.0 in 2024 is largely a recording change, not 8,000 fewer neighbourhood officers. Measured against the 2023 baseline, the 13,000 target (38,183.7) is not comparable with post-2024 data; an editor should decide the baseline before locking (see OPEN-QUESTIONS item 6).",
-  "seriesBreak": "The Home Office withdrew its 2024 police function data after a validation exercise and revised it (2024: 19,634 to 17,186 FTE). The 31 March 2023 baseline was never revalidated, so it cannot be compared with figures from 2024 onwards. An editor must choose a comparable baseline before this pledge can be judged."
+  "notes": "Sum of FTE police officers and FTE PCSOs with function subgroup 1a 'Neighbourhood Policing', England and Wales, as at 31 March, computed from the Home Office functions open data table (latest vintage, published 22 July 2026, which 'supersedes previously published data'). Read on 2026-12-13. Comparability warning: open data note 18 says the data validation exercise prompted by the December 2024 Neighbourhood Policing Guarantee caused 'revisions and improved data quality in the function dataset from March 2024 onwards', and that students in classroom training are no longer coded 1a. The 31 March 2023 baseline (25,183.7) was not revalidated, so the drop to 17,186.0 in 2024 is largely a recording change, not 8,000 fewer neighbourhood officers. Measured against the 2023 baseline, the 13,000 target (38,183.7) is not comparable with post-2024 data; an editor should decide the baseline before locking (see OPEN-QUESTIONS item 6)."
 }
