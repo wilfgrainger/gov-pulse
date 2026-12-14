@@ -36,7 +36,7 @@
       "note": "Tax rises in force by 2026-12-14, each listed with its source under 'What changed for working people'."
     }
   ],
-  "notes": "Value = number of tax rises in force that take money from working people, directly or indirectly (editor's ruling, 14 December 2026). 39 changes are listed; 18 are legislated or announced but not yet in force and will be counted when they take effect. The OBR's estimate that 76% of the employer NI cost passes to employees through lower real wages is recorded on the employer NI entry, not counted separately. Excluded: cuts and freezes (fuel duty), default inflation uprating, Inheritance Tax, Corporation Tax and other business taxes with no official estimate of pass-through, the Plan 2 student loan freeze (not a tax), enforcement measures, and Scottish Income Tax rates (devolved). Not exhaustive: smaller relief and scope changes may be missing.",
+  "notes": "Value = number of tax rises in force that take money from working people, directly or indirectly (editor's ruling, 14 December 2026). 39 changes are listed; 18 are legislated or announced but not yet in force and will be counted when they take effect. The OBR's estimate that 76% of the employer NI cost passes to employees through lower real wages is recorded on the employer NI entry, not counted separately. Excluded: cuts and freezes (fuel duty), default inflation uprating, Corporation Tax and other business taxes with no official estimate of pass-through, the Plan 2 student loan freeze (not a tax), enforcement measures, and Scottish Income Tax rates (devolved). Not exhaustive: smaller relief and scope changes may be missing.",
   "changes": [
     {
       "id": "cgt-main-rates-18-24",

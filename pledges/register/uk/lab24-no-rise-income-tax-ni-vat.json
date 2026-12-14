@@ -80,6 +80,11 @@
       "on": "2026-12-14",
       "question": "Which other tax changes count?",
       "decision": "Every tax change since 4 July 2024 that takes money from working people's pockets, directly or indirectly, where the route can be explained and sourced. Each is listed with how it reaches wallets and its official source. Changes to the rates the promise names are marked as such."
+    },
+    {
+      "on": "2026-12-14",
+      "question": "Does Inheritance Tax count?",
+      "decision": "Yes. Inheritance Tax rises take money from working people's families: heirs receive less, and frozen thresholds and new charges on pensions and farms and businesses bring more estates into tax. Each change is listed with its route and source."
     }
   ]
 }

@@ -13,6 +13,7 @@ Recorded in each pledge file's `decisions` and shown on its page.
   from working people's pockets, directly or indirectly, where the route can
   be explained and sourced (savings, property and dividend income tax,
   threshold freezes and others included), each listed with its route.
+- **Inheritance Tax** counts against the same promise: heirs receive less.
 - **Clean power:** the manifesto promise is judged on its own words (100%
   zero-carbon by 2030, locked). The milestone's 95% is tracked separately and
   does not replace it.
