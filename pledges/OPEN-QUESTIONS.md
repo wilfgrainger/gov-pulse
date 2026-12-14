@@ -25,13 +25,15 @@ Recorded in each pledge file's `decisions` and shown on its page.
   against the year before the election), police (manifesto: 31 March 2024
   revalidated baseline; milestone: specials missing can only understate),
   infrastructure decisions (granted or refused, England and Wales; no
-  official count yet) and living standards (2024 Q2 to 2029 Q2, same release).
+  official count yet) and living standards (2024 Q2 to 2029 Q2, same release) and the debt rule
+  (PSND ex BoE, the measure in force when promised).
 
 ## Definitions that change the verdict
 
-1. **Debt rule moved.** Settled in principle (judge "debt" as it was measured
-   when promised: PSND ex BoE in the fifth forecast year); figures for each
-   OBR forecast are still being collected.
+None open. The debt rule is judged on PSND ex BoE in the fifth year of each
+OBR forecast (recorded on the pledge). Still to confirm by hand: whether
+November 2025's flat 0.0 was slightly up or down (obr.uk blocked the
+spreadsheet download).
 
 ## Series problems
 

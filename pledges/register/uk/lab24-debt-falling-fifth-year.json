@@ -2,7 +2,8 @@
   "government": "uk",
   "related": [],
   "lock": {
-    "state": "proposed"
+    "state": "locked",
+    "on": "2026-12-14"
   },
   "id": "lab24-debt-falling-fifth-year",
   "title": "Debt falling as a share of the economy by the fifth year of the forecast",
@@ -15,7 +16,7 @@
     "quote": "Debt must be falling as a share of the economy by the fifth year of the forecast."
   },
   "test": {
-    "metric": "OBR forecast change in the debt-to-GDP ratio between the fourth and fifth years of the forecast, at each Economic and Fiscal Outlook",
+    "metric": "OBR forecast change in public sector net debt excluding the Bank of England (PSND ex BoE), % of GDP, between the fourth and fifth years of the forecast, at each Economic and Fiscal Outlook",
     "series": {
       "publisher": "Office for Budget Responsibility",
       "title": "Economic and fiscal outlook",
@@ -34,8 +35,8 @@
     },
     "target": {
       "comparator": "<=",
-      "value": 0,
-      "description": "Debt (the measure the government's rule targets) forecast to be falling as a share of GDP in the fifth forecast year, i.e. a forecast change below zero, at the last EFO before the end of the parliament; a change of exactly 0.0 counts as not falling"
+      "value": -0.1,
+      "description": "PSND ex BoE forecast to fall as a share of GDP in the fifth forecast year (a printed change of -0.1 points or lower; 0.0 is not falling), at the last OBR forecast before the end of the parliament"
     },
     "deadline": {
       "date": "2029-07-09",
@@ -63,5 +64,12 @@
     "against": "https://www.government-transformation.com/hubfs/Labour%20Party%20Manifeto.pdf",
     "on": "2026-12-13",
     "notes": "Matched verbatim (whitespace-normalised) against pdftotext output of PDF page 19 of the 136-page copy downloaded from the 'against' URL; its text is word-for-word identical to the 13 June 2024 PDF recorded in documents/labour-manifesto-2024.json. labour.org.uk (bot challenge) and the Wayback copy (connection reset) could not be fetched from this environment."
-  }
+  },
+  "decisions": [
+    {
+      "on": "2026-12-14",
+      "question": "Which measure of debt, and which year, after the government changed its rule?",
+      "decision": "Debt as it was measured when the promise was made: public sector net debt excluding the Bank of England, falling in the fifth year of each forecast. In October 2024 the government switched its rule to public sector net financial liabilities, which the OBR said added £21.5bn of headroom, and from November 2025 fixed the target year at 2029-30. Both are shown for context and do not replace the promise's own words."
+    }
+  ]
 }
