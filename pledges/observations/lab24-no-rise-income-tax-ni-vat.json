@@ -14,7 +14,7 @@
     {
       "period": "2025-26",
       "date": "2025-04-06",
-      "value": 11,
+      "value": 12,
       "published": "2024-10-30",
       "source": "https://www.gov.uk/government/publications/autumn-budget-2024/autumn-budget-2024-html",
       "note": "Tax rises in force by 2025-04-06, each listed with its source under 'What changed for working people'."
@@ -22,7 +22,7 @@
     {
       "period": "2026-27",
       "date": "2026-04-06",
-      "value": 19,
+      "value": 22,
       "published": "2025-11-26",
       "source": "https://www.gov.uk/government/publications/budget-2025-document/budget-2025-html",
       "note": "Tax rises in force by 2026-04-06, each listed with its source under 'What changed for working people'."
@@ -30,13 +30,13 @@
     {
       "period": "2026-27 (to 14 December 2026)",
       "date": "2026-12-14",
-      "value": 21,
+      "value": 24,
       "published": "2026-10-28",
       "source": "https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html",
       "note": "Tax rises in force by 2026-12-14, each listed with its source under 'What changed for working people'."
     }
   ],
-  "notes": "Value = number of tax rises in force that take money from working people, directly or indirectly (editor's ruling, 14 December 2026). 39 changes are listed; 18 are legislated or announced but not yet in force and will be counted when they take effect. The OBR's estimate that 76% of the employer NI cost passes to employees through lower real wages is recorded on the employer NI entry, not counted separately. Excluded: cuts and freezes (fuel duty), default inflation uprating, Corporation Tax and other business taxes with no official estimate of pass-through, the Plan 2 student loan freeze (not a tax), enforcement measures, and Scottish Income Tax rates (devolved). Not exhaustive: smaller relief and scope changes may be missing.",
+  "notes": "Value = number of tax rises in force that take money from working people, directly or indirectly (editor's ruling, 14 December 2026). 46 changes are listed; 22 are legislated or announced but not yet in force and will be counted when they take effect. The OBR's estimate that 76% of the employer NI cost passes to employees through lower real wages is recorded on the employer NI entry, not counted separately. Excluded: cuts and freezes (fuel duty), default inflation uprating, Corporation Tax and other business taxes with no official estimate of pass-through, the Plan 2 student loan freeze (not a tax), enforcement measures, and Scottish Income Tax rates (devolved). Not exhaustive: smaller relief and scope changes may be missing.",
   "changes": [
     {
       "id": "cgt-main-rates-18-24",
@@ -173,6 +173,20 @@
       "impactNote": "HMRC tax information and impact note (rate and threshold together): yield +£23,770 million in 2025-26 rising to +£25,710 million in 2029-30. OBR Economic and fiscal outlook, October 2024, p.54: 'In 2025-26, the year it is introduced, we assume firms pass on 60 per cent of the higher costs to workers and consumers, via lower wages and higher prices, leaving 40 per cent to be absorbed by the employer in lower post-tax profits. Further adjustment takes place thereafter such that, from 2026-27 onwards, we assume, based on demand and supply elasticities for labour, that 76 per cent of the total cost is passed through lower real wages, leaving 24 per cent of the cost to affect profits. Of the long-run pass-through of this cost to employees' real wages, we assume four-fifths comes through lower nominal wages and one-fifth via higher prices.'"
     },
     {
+      "id": "iht-long-term-residence-test",
+      "announced": "2024-10-30",
+      "effective": "2025-04-06",
+      "tax": "Inheritance Tax",
+      "measure": "Domicile test for excluded (non-UK) property replaced with a long-term residence test",
+      "from": "Non-UK assets of non-UK-domiciled individuals, and of trusts they settled, outside Inheritance Tax",
+      "to": "Worldwide assets in scope for people who have been UK resident for at least 10 of the previous 20 tax years; excluded-property status of trusts follows the settlor's long-term residence",
+      "kind": "direct",
+      "namedInPledge": false,
+      "howItReachesWallets": "Long-term UK residents who were not UK-domiciled have their worldwide assets counted for Inheritance Tax, so their heirs receive less.",
+      "evidence": "https://www.legislation.gov.uk/ukpga/2025/8/section/44",
+      "impactEvidence": "https://www.gov.uk/government/publications/tax-changes-for-non-uk-domiciled-individuals"
+    },
+    {
       "id": "non-dom-regime-abolished",
       "announced": "2024-10-30",
       "effective": "2025-04-06",
@@ -259,6 +273,36 @@
       "impactNote": "HMRC tax information and impact note: Exchequer impact +£10 million in 2026-27, +£30 million in 2027-28, +£25 million a year from 2028-29 to 2030-31."
     },
     {
+      "id": "iht-apr-bpr-100-percent-cap",
+      "announced": "2024-10-30",
+      "effective": "2026-04-06",
+      "tax": "Inheritance Tax",
+      "measure": "100% agricultural and business property relief limited to a combined allowance; 50% relief above it (allowance raised from £1m to £2.5m on 23 December 2025 and made transferable between spouses at Budget 2025)",
+      "from": "100% relief on qualifying agricultural and business property with no upper limit",
+      "to": "100% relief on the first £2.5 million of combined qualifying property, 50% relief above it (effective Inheritance Tax rate 20% on the excess); unused allowance transferable to a spouse or civil partner; same £2.5 million allowance for trusts",
+      "kind": "direct",
+      "namedInPledge": false,
+      "howItReachesWallets": "Estates holding farms or business assets worth more than the allowance pay Inheritance Tax on half the value above it, so the family members who inherit the farm or business receive less or must pay the tax, which can be spread over 10 years interest-free.",
+      "evidence": "https://www.legislation.gov.uk/ukpga/2026/11/section/65",
+      "impactEvidence": "https://www.gov.uk/government/publications/changes-to-agricultural-property-relief-and-business-property-relief",
+      "impactNote": "HMRC tax information and impact note (updated 3 March 2026): 'the reforms are expected to result in up to 1,100 estates across the UK paying more Inheritance Tax in 2026 to 2027.' 'Of the 1,100 estates, up to 185 estates claiming agricultural property relief, including those also claiming business property relief, are expected to pay more Inheritance Tax in 2026 to 2027.' 'Of the 1,100 estates, up to 915 estates only claiming business property relief are expected to pay more Inheritance Tax in 2026 to 2027, of which around 700 of these are expected to only hold shares designated as ‘not listed’ on the markets of recognised stock exchanges.' The note states the estimates are static and 'should be viewed as a maximum'."
+    },
+    {
+      "id": "iht-bpr-not-listed-shares-50",
+      "announced": "2024-10-30",
+      "effective": "2026-04-06",
+      "tax": "Inheritance Tax",
+      "measure": "Business property relief on shares designated 'not listed' on recognised stock exchanges, such as AIM",
+      "from": "100%",
+      "to": "50% in all circumstances (also for qualifying shares on foreign exchanges that are not recognised stock exchanges)",
+      "kind": "direct",
+      "namedInPledge": false,
+      "howItReachesWallets": "Estates holding AIM and similar shares pay Inheritance Tax on half of their value, so the people who inherit them receive less.",
+      "evidence": "https://www.legislation.gov.uk/ukpga/2026/11/section/65",
+      "impactEvidence": "https://www.gov.uk/government/publications/changes-to-agricultural-property-relief-and-business-property-relief",
+      "impactNote": "HMRC tax information and impact note (updated 3 March 2026): 'the reforms are expected to result in up to 1,100 estates across the UK paying more Inheritance Tax in 2026 to 2027.' 'Of the 1,100 estates, up to 185 estates claiming agricultural property relief, including those also claiming business property relief, are expected to pay more Inheritance Tax in 2026 to 2027.' 'Of the 1,100 estates, up to 915 estates only claiming business property relief are expected to pay more Inheritance Tax in 2026 to 2027, of which around 700 of these are expected to only hold shares designated as ‘not listed’ on the markets of recognised stock exchanges.' The note states the estimates are static and 'should be viewed as a maximum'."
+    },
+    {
       "id": "starting-rate-for-savings-limit-freeze-2031",
       "announced": "2025-11-26",
       "effective": "2026-04-06",
@@ -337,6 +381,34 @@
       "namedInPledge": false,
       "howItReachesWallets": "Operators of higher-stake gaming machines pay more duty on their takings, which can be passed to players through payouts.",
       "evidence": "https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html"
+    },
+    {
+      "id": "cgt-badr-lifetime-limit-500k",
+      "announced": "2026-10-28",
+      "effective": "2027-04-06",
+      "tax": "Capital Gains Tax",
+      "measure": "Business Asset Disposal Relief lifetime limit cut from £1m to £500,000",
+      "from": "£1,000,000",
+      "to": "£500,000",
+      "kind": "direct",
+      "namedInPledge": false,
+      "howItReachesWallets": "People selling all or part of their own business pay the full Capital Gains Tax rate, instead of the relief rate, on gains above £500,000.",
+      "evidence": "https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html"
+    },
+    {
+      "id": "iht-unused-pensions-and-death-benefits",
+      "announced": "2024-10-30",
+      "effective": "2027-04-06",
+      "tax": "Inheritance Tax",
+      "measure": "Unused pension funds and pension death benefits included in the value of the estate",
+      "from": "Most unused pension funds and death benefits outside the estate",
+      "to": "Included in the estate; personal representatives report and pay the tax (death-in-service benefits and dependants' scheme pensions from defined benefit and collective money purchase arrangements excluded)",
+      "kind": "direct",
+      "namedInPledge": false,
+      "howItReachesWallets": "Pension money left at death counts towards the estate, so more estates pay Inheritance Tax or pay more, and the people who inherit the estate or the pension receive less.",
+      "evidence": "https://www.legislation.gov.uk/ukpga/2026/11/section/66",
+      "impactEvidence": "https://www.gov.uk/government/publications/inheritance-tax-unused-pension-funds-and-death-benefits",
+      "impactNote": "HMRC tax information and impact note: 'of around 213,000 estates with inheritable pension wealth in 2027 to 2028, 10,500 estates will have an Inheritance Tax liability where previously they would not. Approximately 38,500 estates will pay more Inheritance Tax than would previously have been the case. The average Inheritance Tax liability is expected to increase by around £34,000 when pension assets are included in the value of the estate.' Exchequer impact +£710 million in 2027-28, rising to +£1,665 million in 2030-31; the note says the estimates are static and 'should be viewed as a maximum'."
     },
     {
       "id": "property-income-rates-22-42-47",
@@ -505,6 +577,21 @@
       "impactNote": "OBR Economic and fiscal outlook, November 2025, Box 3.3, p.70: 'Overall, the freeze to the employer NICs secondary threshold is forecast to yield around £11 billion in 2030-31, of which £0.9 billion is from the freezes announced at this Budget.'"
     },
     {
+      "id": "iht-thresholds-freeze-2030",
+      "announced": "2024-10-30",
+      "effective": "2028-04-06",
+      "tax": "Inheritance Tax",
+      "measure": "Nil-rate band, residence nil-rate band and residence nil-rate band taper held to 5 April 2030",
+      "from": "£325,000 nil-rate band, £175,000 residence nil-rate band, £2 million taper start; due to rise with CPI from 6 April 2028",
+      "to": "Same amounts until 5 April 2030",
+      "kind": "indirect",
+      "namedInPledge": false,
+      "howItReachesWallets": "As asset values rise, more of an estate is above the frozen allowances and is taxed at 40%, so the people who inherit receive less.",
+      "evidence": "https://www.legislation.gov.uk/ukpga/2025/8/section/57",
+      "impactEvidence": "https://www.gov.uk/government/publications/inheritance-tax-nil-rate-band-and-residence-nil-rate-bands-from-6-april-2028",
+      "impactNote": "HMRC tax information and impact note: 'Compared to increasing the thresholds with Consumer Price Index, this policy is only forecast to increase the number of taxpaying estates by 1,400 in 2028 to 2029 and 2,900 in 2029 to 2030.' Exchequer impact +£110 million in 2028-29 and +£355 million in 2029-30."
+    },
+    {
       "id": "income-tax-thresholds-freeze-2031",
       "announced": "2025-11-26",
       "effective": "2028-04-06",
@@ -572,6 +659,21 @@
       "namedInPledge": false,
       "howItReachesWallets": "Employees who get a car through an employee car ownership scheme pay Income Tax on a company car benefit.",
       "evidence": "https://www.legislation.gov.uk/ukpga/2026/11/section/17"
+    },
+    {
+      "id": "iht-thresholds-freeze-2031",
+      "announced": "2025-11-26",
+      "effective": "2030-04-06",
+      "tax": "Inheritance Tax",
+      "measure": "Nil-rate band, residence nil-rate band, taper start and the 100% agricultural/business property relief allowance held for 2030-31",
+      "from": "Due to rise with CPI from 6 April 2030",
+      "to": "£325,000, £175,000, £2 million taper start and the relief allowance unchanged until 5 April 2031",
+      "kind": "indirect",
+      "namedInPledge": false,
+      "howItReachesWallets": "As asset values rise, more of an estate is above the frozen allowances and is taxed at 40%, so the people who inherit receive less.",
+      "evidence": "https://www.legislation.gov.uk/ukpga/2026/11/section/72",
+      "impactEvidence": "https://www.gov.uk/government/publications/inheritance-tax-thresholds",
+      "impactNote": "HMRC tax information and impact note: 'Compared to increasing the thresholds with the Consumer Price Index, this policy is forecast to increase the number of taxpaying estates in 2030 to 2031 by 2,100 and that the proportion of all UK deaths subject to IHT will rise by 0.3 percentage points in 2030 to 2031.' Exchequer impact +£130 million in 2030-31."
     }
   ]
 }
